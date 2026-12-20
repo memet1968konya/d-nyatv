@@ -1,9 +1,9 @@
 name: update
 on:
   push:
-    branches: [$default-branch]
+    branches: [main]
   schedule:
-    - cron: '0 2 * * *'
+    - cron: '17 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: read
