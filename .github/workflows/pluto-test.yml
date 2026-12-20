@@ -1,0 +1,38 @@
+name: Pluto TV kanal testi
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/pluto-test.yml']
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Tele 5 ve kontrol kanalı
+        run: |
+          python3 -u - <<'PY'
+          from urllib.request import urlopen, HTTPRedirectHandler,build_opener
+          from urllib.parse import urljoin,urlsplit
+          class Trace(HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  print('TEST',code,urlsplit(newurl).hostname)
+                  return super().redirect_request(req,fp,code,msg,headers,newurl)
+          opener=build_opener(Trace)
+          for label,url in [('Tele5-Worker','https://echo-tv.mehmetbahar196842.workers.dev/pluto-6b083805edfa1ae713a664d9.m3u8'),('Tele5','https://jmp2.uk/plu-6b083805edfa1ae713a664d9.m3u8'),('90210','https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8')]:
+              print('TEST',label)
+              try:
+                  for depth in range(4):
+                      with opener.open(url,timeout=10) as r:
+                          data=r.read(150000 if depth<2 else 4096)
+                          print('TEST',depth,r.status,urlsplit(r.url).hostname,r.headers.get_content_type(),len(data))
+                          if not data.startswith(b'#EXTM3U'):
+                              print('TEST TS',data[0:1]==b'G' and data[188:189]==b'G','mp4',data[4:8] in [b'ftyp',b'styp',b'moof'])
+                              break
+                          s=data.decode('utf8','ignore')
+                          print('TEST variants',s.count('#EXT-X-STREAM-INF'),'segments',s.count('#EXTINF'),'key', '#EXT-X-KEY' in s,'end','#EXT-X-ENDLIST' in s)
+                          links=[v for v in s.splitlines() if v and not v.startswith('#')]
+                          if not links:break
+                          url=urljoin(r.url,links[0] if '#EXT-X-STREAM-INF' in s else links[-2 if len(links)>1 else -1])
+              except Exception as e: print('TEST error',type(e).__name__,getattr(e,'code',0),urlsplit(url).hostname)
+          PY
