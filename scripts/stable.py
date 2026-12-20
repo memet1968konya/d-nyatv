@@ -77,6 +77,11 @@ for old in folder.glob('*.m3u'):
     old.unlink()
 for k,table in countryfiles.items():
     (folder/(k+'.m3u')).write_text('\n'.join(table)+'\n')
+pluto=root/'pluto/live.json'
+if pluto.exists():
+    for x in json.loads(pluto.read_text()):
+        m=re.fullmatch(r'/(pluto-([a-f0-9]{24}))\.m3u8',x.get('play',''))
+        if m:buckets.setdefault('p',{})[m[1]]='https://jmp2.uk/plu-'+m[2]+'.m3u8'
 for k in 'abcdefghijklmnopqrstuvwxyz0123456789':
     save(out/('name-'+k+'.json'),buckets.get(k,{}))
 (root/'sabit.m3u').write_text('\n'.join(lines)+'\n')

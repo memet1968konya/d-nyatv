@@ -67,6 +67,9 @@ for k,x in channels.items():
     if match:
         live[match].update(x)
     else:live[k]=x
+for key,x in live.items():
+    if not x.get('play') and re.fullmatch('[a-f0-9]{24}',key):
+        x['play']='/pluto-'+key+'.m3u8'
 catalog['live']=live
 folder=root/'pluto'
 folder.mkdir(exist_ok=True)
@@ -76,3 +79,10 @@ for kind,items in catalog.items():
     if not rows or (dest.exists() and len(rows)<len(json.loads(dest.read_text()))*.8):
         raise ValueError('Eksik '+kind)
     dest.write_text(json.dumps(rows,ensure_ascii=False,indent=1)+'\n')
+
+routes=root/'routes/name-p.json'
+table=json.loads(routes.read_text())
+for x in live.values():
+    m=re.fullmatch(r'/(pluto-([a-f0-9]{24}))\.m3u8',x.get('play',''))
+    if m:table[m[1]]='https://jmp2.uk/plu-'+m[2]+'.m3u8'
+routes.write_text(json.dumps(table,ensure_ascii=False,sort_keys=True,indent=1)+'\n')

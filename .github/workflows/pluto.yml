@@ -14,10 +14,22 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - name: HLS örnek kontrolü
+        run: |
+          python3 -u - <<'PY'
+          from urllib.request import urlopen
+          import json,urllib.parse
+          for u in ['https://i.mjh.nz/PlutoTV/de.m3u8']+['https://jmp2.uk/plu-'+x['logo'].split('/channels/')[1].split('/')[0]+'.m3u8' for x in json.load(open('playlists/pluto/live.json'))[::30]]:
+              try:
+                  with urlopen(u,timeout=6) as r:
+                      d=r.read(1500000)
+                      print('HLS',u,r.status,urllib.parse.urlsplit(r.url).hostname,d.startswith(b'#EXTM3U'),d.count(b'#EXTINF'),d.count(b'jmp2.uk'))
+              except Exception as e:print('HLS',u,type(e).__name__,getattr(e,'code',0))
+          PY
       - run: python3 scripts/pluto.py
       - name: Kataloğu güncelle
         run: |
-          git add -f playlists/pluto/*.json
+          git add -f playlists/pluto/*.json playlists/routes/name-p.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
