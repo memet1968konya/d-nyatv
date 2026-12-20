@@ -1,0 +1,45 @@
+name: Dünya TV M3U
+on:
+  schedule:
+    - cron: '7 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/playlist.yml']
+permissions:
+  contents: write
+concurrency: dunya-playlist
+jobs:
+  playlist:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tüm ülkelerin listesini al ve doğrula
+        run: |
+          mkdir -p playlists
+          curl -fsSL --retry 3 --max-time 90 https://iptv-org.github.io/iptv/index.country.m3u -o "$RUNNER_TEMP/dunya.m3u"
+          python3 - <<'PY'
+          import os, pathlib
+          dest = pathlib.Path('playlists/dunya.m3u')
+          data = (pathlib.Path(os.environ['RUNNER_TEMP']) / 'dunya.m3u').read_bytes()
+          lines = data.decode('utf-8-sig').splitlines()
+          n = sum(line.startswith('#EXTINF:') for line in lines)
+          urls = sum(bool(line.strip()) and not line.startswith('#') for line in lines)
+          old = dest.read_bytes().count(b'#EXTINF:') if dest.exists() else 0
+          if not lines or not lines[0].startswith('#EXTM3U') or n < max(1000, old * 0.75) or n != urls:
+              raise SystemExit(f'Geçersiz liste: {n} kayıt, {urls} bağlantı')
+          print(f'{n} yayın kaydı')
+          dest.write_bytes(data)
+          pathlib.Path('playlists/count.txt').write_text(f'{n}\n')
+          PY
+      - name: Değişen listeyi kaydet
+        run: |
+          git add -f playlists/dunya.m3u playlists/count.txt
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Dünya TV kanal listesini yenile [skip ci]'
+            git push origin HEAD:main
+          fi
