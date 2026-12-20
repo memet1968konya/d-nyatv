@@ -14,13 +14,64 @@ def walk(x):
 def objects(s):
     for js in re.findall(r'<script[^>]+type="application/json"[^>]*>(.*?)</script>',s,re.S):
         yield from walk(json.loads(js))
-for path in ['/gsa/shows/','/gsa/watch/live-tv/','/gsa/movies/category/crime/']:
-    s=page(path)
-    print('PLUTO',path,list(dict.fromkeys(re.findall(r'href="(/gsa/[^"]+)"',s)))[-10:])
-    seen=set()
+from pathlib import Path
+import re,json,html
+root=Path('playlists')
+live={}
+for slug in ['avusturya','almanya','isvicre']:
+    src=root/'countries'/(slug+'.m3u')
+    if not src.exists():continue
+    for line in src.read_text().splitlines():
+        if line.startswith('#EXTINF:'): info=line
+        if not line.startswith('https://echo-tv.'):continue
+        img=re.search(r'tvg-logo="(https://images.pluto.tv/channels/([0-9a-f]{24})/[^"]*)"',info)
+        if not img:continue
+        key=img[2]
+        route='/'+line.rsplit('/',1)[1]
+        name=info.split('",',1)[-1]
+        live[key]=dict(name=name,logo=img[1],url='https://pluto.tv/gsa/live-tv/'+key,play=route)
+
+catalog={'movies':{},'shows':{}}
+paths=['/gsa/movies/','/gsa/shows/','/gsa/watch/live-tv/','/gsa/sitemap/']
+queue=set(paths)
+channels={}
+for path in paths:
+    try:s=page(path)
+    except Exception as e:
+        print('PLUTO skip',path,str(e)[:80]);continue
+    for p in sorted(set(re.findall(r'href="(/gsa/(?:movies|shows)/category/[a-z0-9-]+/)"',s))):
+        if p not in queue and len(queue)<40:
+            queue.add(p);paths.append(p)
+    before=sum(map(len,catalog.values()))
     for x in objects(s):
-        if not any(k in x for k in ('name','title','slug','channels','items','channelId','seriesId','episodeId')):continue
-        k=tuple(x)
-        if k not in seen and len(k)<80:
-            seen.add(k)
-            if len(seen)>8:print('XSC',str(k)[:230],str({k:v for k,v in x.items() if k in ('_id','id','name','title','slug','type','href','channelId','seriesId')})[:145])
+        href=x.get('href') or ''
+        if not isinstance(href,str):continue
+        if x.get('channelName') and href:
+            if not channels:print('PLUTO channel',str({k:x.get(k) for k in ('originId','channelName','href','resolvedfilePathLogo','slug')})[:380])
+            key=str(x.get('originId') or x['id'])
+            channels[key]=dict(name=x['channelName'],logo=x.get('resolvedfilePathLogo') or '',url='https://pluto.tv/gsa/'+href[href.index('watch/'):] if 'watch/' in href else 'https://pluto.tv/gsa/watch/live-tv/')
+        m=re.fullmatch(r'/(?:gsa/|de/)?(movies|shows)/([^/?#]+)/?',href)
+        if not m or not isinstance(x.get('title'),str) or not x['title'] or m[2]=='category':continue
+        kind=m[1]
+        if not catalog[kind]:print('PLUTO item',str({k:x.get(k) for k in ('title','href','thumb','contentType')})[:350])
+        logo=x.get('thumb') or ''
+        catalog[kind][m[2]]=dict(name=x['title'],url='https://pluto.tv/gsa/'+kind+'/'+m[2]+'/',logo=logo if isinstance(logo,str) and logo.startswith('https://') else '')
+    print('PAGE',path,sum(map(len,catalog.values()))-before,len(channels))
+    time.sleep(.45)
+print('PLUTO counts',len(live),len(channels),len(live.keys() & channels.keys()),[len(x) for x in catalog.values()])
+def norm(s):return re.sub('[^a-z0-9]','',s.lower().replace(' (germany)',''))
+byname={norm(x['name']):k for k,x in live.items()}
+for k,x in channels.items():
+    match=k if k in live else byname.get(norm(x['name']))
+    if match:
+        live[match]['url']=x['url']
+    else:live[k]=x
+catalog['live']=live
+folder=root/'pluto'
+folder.mkdir(exist_ok=True)
+for kind,items in catalog.items():
+    dest=folder/(kind+'.json')
+    rows=sorted(items.values(),key=lambda x:x['name'].casefold())
+    if not rows or (dest.exists() and len(rows)<len(json.loads(dest.read_text()))*.8):
+        raise ValueError('Eksik '+kind)
+    dest.write_text(json.dumps(rows,ensure_ascii=False,indent=1)+'\n')
