@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/playlist.yml']
+    paths: ['.github/workflows/playlist.yml', 'scripts/stable.py']
 permissions:
   contents: write
 concurrency: dunya-playlist
@@ -34,9 +34,10 @@ jobs:
           dest.write_bytes(data)
           pathlib.Path('playlists/count.txt').write_text(f'{n}\n')
           PY
+      - run: python3 scripts/stable.py
       - name: Değişen listeyi kaydet
         run: |
-          git add -f playlists/dunya.m3u playlists/count.txt
+          git add -f playlists/dunya.m3u playlists/count.txt playlists/routes playlists/sabit.m3u
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
