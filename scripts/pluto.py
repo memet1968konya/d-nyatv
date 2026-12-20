@@ -14,16 +14,13 @@ def walk(x):
 def objects(s):
     for js in re.findall(r'<script[^>]+type="application/json"[^>]*>(.*?)</script>',s,re.S):
         yield from walk(json.loads(js))
-for path in ['/gsa/movies/','/gsa/shows/','/gsa/watch/live-tv/']:
+for path in ['/gsa/shows/','/gsa/watch/live-tv/','/gsa/movies/category/crime/']:
     s=page(path)
-    a=re.findall(r'<a [^>]*href="/gsa/(?:movies|shows|watch/live-tv)/[0-9a-f]{24}[^"]*"[^>]*>.*?</a>',s)
-    print('PLUTO',path,len(a),a[0][:420] if a else '')
-    if a:print('PLUTO',a[0][-410:])
+    print('PLUTO',path,list(dict.fromkeys(re.findall(r'href="(/gsa/[^"]+)"',s)))[-10:])
     seen=set()
     for x in objects(s):
-        if not any(k in x for k in ('name','title','slug','channels','items')):continue
+        if not any(k in x for k in ('name','title','slug','channels','items','channelId','seriesId','episodeId')):continue
         k=tuple(x)
-        if k not in seen and len(seen)<10:
+        if k not in seen and len(k)<80:
             seen.add(k)
-            print('SCHEMA',str(k)[:240],str({k:v for k,v in x.items() if k in ('_id','id','name','title','slug','type')})[:145])
-    print('PLUTO',len(seen),list(set(re.findall(r'href="(/gsa/[^"]*/category/[^"]+)"',s)))[:3])
+            if len(seen)>8:print('XSC',str(k)[:230],str({k:v for k,v in x.items() if k in ('_id','id','name','title','slug','type','href','channelId','seriesId')})[:145])
