@@ -1,0 +1,9 @@
+{
+ "8-la-marina-tv": "https://streaming005.gestec-video.com/hls/canal24.m3u8",
+ "8-tv-cadiz": "https://s.emisoras.tv:8081/sierradecadiz/index.m3u8",
+ "80s-rewind": "https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8",
+ "86": "https://sitv.ru/hls/s86.m3u8",
+ "88-stereo": "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8",
+ "8ntv": "https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8",
+ "8xm": "https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8"
+}

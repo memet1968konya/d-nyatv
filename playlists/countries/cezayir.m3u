@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-logo="https://i.imgur.com/507piHp.png" group-title="Algeria",4Kids TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/4kids-tv.m3u8
+#EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="Algeria",AL24 News
+https://echo-tv.mehmetbahar196842.workers.dev/al24-news.m3u8
+#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="Algeria",Amou Yazid TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/amou-yazid-tv.m3u8
+#EXTINF:-1 tvg-id="BahiaTV.dz@SD" tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="Algeria",Bahia TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bahia-tv.m3u8
+#EXTINF:-1 tvg-id="BerbereTV.fr@SD" tvg-logo="https://i.imgur.com/Uc2PAmL.png" group-title="Algeria",Berbere TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/berbere-tv.m3u8
+#EXTINF:-1 tvg-id="CNA.dz@SD" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Algeria",CNA (Algeria) (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/cna-algeria.m3u8
+#EXTINF:-1 tvg-id="EchoroukNews.dz@SD" tvg-logo="https://i.imgur.com/TNtjYcw.png" group-title="Algeria",Echorouk News (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/echorouk-news.m3u8
+#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="Algeria",Echorouk TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/echorouk-tv.m3u8
+#EXTINF:-1 tvg-id="ElBiladTV.dz@SD" tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="Algeria",El Bilad TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/el-bilad-tv.m3u8
+#EXTINF:-1 tvg-id="ElHayatTV.dz@SD" tvg-logo="https://i.imgur.com/C0s1I8w.png" group-title="Algeria",El Hayat TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/el-hayat-tv.m3u8
+#EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="Algeria",El-Heddaf TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/el-heddaf-tv.m3u8
+#EXTINF:-1 tvg-id="ElwataniaTV.dz@SD" tvg-logo="https://i.imgur.com/NKR8WFq.png" group-title="Algeria",Elwatania TV (1080i)
+https://echo-tv.mehmetbahar196842.workers.dev/elwatania-tv.m3u8
+#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="Algeria",Ennahar TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ennahar-tv.m3u8
+#EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-logo="https://i.imgur.com/wluVKm3.png" group-title="Algeria",One TV (Algeria) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/one-tv-algeria.m3u8
+#EXTINF:-1 tvg-id="QudsunaTV.ps@HD" tvg-logo="https://i.imgur.com/rzRs0ed.png" group-title="Algeria",Qudsuna TV (1080i)
+https://echo-tv.mehmetbahar196842.workers.dev/qudsuna-tv.m3u8
+#EXTINF:-1 tvg-id="StoryChannelTV.ma@SD" tvg-logo="https://i.imgur.com/ZBV6xph.png" group-title="Algeria",StoryChannel TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/storychannel-tv.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="Algeria",TV2 (Algeria) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv2-algeria.m3u8
+#EXTINF:-1 tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png" group-title="Algeria",TV3 (Algeria) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv3-algeria.m3u8

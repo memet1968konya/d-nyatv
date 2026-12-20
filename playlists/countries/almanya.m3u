@@ -1,0 +1,578 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="123tv.de@SD" tvg-logo="https://i.imgur.com/slSUDNX.png" group-title="Germany",1-2-3.tv (270p)
+https://echo-tv.mehmetbahar196842.workers.dev/1-2-3-tv.m3u8
+#EXTINF:-1 tvg-id="3sat.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" group-title="Germany",3sat
+https://echo-tv.mehmetbahar196842.workers.dev/3sat.m3u8
+#EXTINF:-1 tvg-id="90210.de@DACH" tvg-logo="https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoPNG.png" group-title="Germany",90210
+https://echo-tv.mehmetbahar196842.workers.dev/90210.m3u8
+#EXTINF:-1 tvg-id="AdriaMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/QoDpnKg.png" group-title="Germany",Adria Music Television
+https://echo-tv.mehmetbahar196842.workers.dev/adria-music-television.m3u8
+#EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="Germany",Adventure Earth (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/adventure-earth.m3u8
+#EXTINF:-1 tvg-id="AlexBerlin.de@SD" tvg-logo="https://i.imgur.com/eTmHk4e.png" group-title="Germany",Alex Berlin (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/alex-berlin.m3u8
+#EXTINF:-1 tvg-id="AllehassenChris.de@DACH" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" group-title="Germany",Alle hassen Chris
+https://echo-tv.mehmetbahar196842.workers.dev/alle-hassen-chris.m3u8
+#EXTINF:-1 tvg-id="AllgauTV.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960px-Allg%C3%A4u_TV_Logo_%282021%29.svg.png" group-title="Germany",Allgau TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/allgau-tv.m3u8
+#EXTINF:-1 tvg-id="AltenburgTV.de@SD" tvg-logo="https://i.imgur.com/3JriZGR.png" group-title="Germany",Altenburg TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/altenburg-tv.m3u8
+#EXTINF:-1 tvg-id="ANIMALKINGDOM.de@SD" tvg-logo="" group-title="Germany",ANIMAL KINGDOM (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/animal-kingdom.m3u8
+#EXTINF:-1 tvg-id="AnixePlus.de@SD" tvg-logo="https://i.imgur.com/hvGJ2oa.png" group-title="Germany",Anixe + (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/anixe.m3u8
+#EXTINF:-1 tvg-id="AnixeHDSerie.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Anixe_HD.svg/960px-Anixe_HD.svg.png" group-title="Germany",Anixe HD Serie (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/anixe-hd-serie.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" group-title="Germany",ARD-alpha (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ard-alpha.m3u8
+#EXTINF:-1 tvg-id="AristoTV.de@SD" tvg-logo="https://i.imgur.com/DLVjeno.png" group-title="Germany",Aristo TV (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/aristo-tv.m3u8
+#EXTINF:-1 tvg-id="arte.de@SD" tvg-logo="https://i.imgur.com/ecXMjNl.png" group-title="Germany",arte (Germany) (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/arte-germany.m3u8
+#EXTINF:-1 tvg-id="arte.de@HD" tvg-logo="https://i.imgur.com/ecXMjNl.png" group-title="Germany",arte (Germany) HD
+https://echo-tv.mehmetbahar196842.workers.dev/arte-germany-hd.m3u8
+#EXTINF:-1 tvg-id="AuctionHunters.de@DACH" tvg-logo="https://i.imgur.com/4SPOVN7.png" group-title="Germany",Auction Hunters (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/auction-hunters-germany.m3u8
+#EXTINF:-1 tvg-id="AugsburgTV.de@SD" tvg-logo="https://i.imgur.com/27AKMUL.png" group-title="Germany",Augsburg TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/augsburg-tv.m3u8
+#EXTINF:-1 tvg-id="AutenticHistory.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="Germany",Autentic History (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/autentic-history.m3u8
+#EXTINF:-1 tvg-id="AutenticTravel.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="Germany",Autentic Travel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/autentic-travel.m3u8
+#EXTINF:-1 tvg-id="Awkward.de@DACH" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="Germany",Awkward (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/awkward-germany.m3u8
+#EXTINF:-1 tvg-id="AXNBlack.de@SD" tvg-logo="https://i.imgur.com/Peo1QiZ.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",AXN Black (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/axn-black-germany.m3u8
+#EXTINF:-1 tvg-id="AXNWhite.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",AXN White (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/axn-white-germany.m3u8
+#EXTINF:-1 tvg-id="BadenTV.de@SD" tvg-logo="https://i.imgur.com/L6vE9Bz.png" group-title="Germany",Baden TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/baden-tv.m3u8
+#EXTINF:-1 tvg-id="BBCTravel.us@Germany" tvg-logo="https://i.imgur.com/QiuYWs9.png" group-title="Germany",BBC Travel
+https://echo-tv.mehmetbahar196842.workers.dev/bbc-travel.m3u8
+#EXTINF:-1 tvg-id="Becker.de@DACH" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png" group-title="Germany",Becker (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/becker-germany.m3u8
+#EXTINF:-1 tvg-id="BibelTV.de@SD" tvg-logo="https://i.imgur.com/RLwmrk3.png" group-title="Germany",Bibel TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/bibel-tv.m3u8
+#EXTINF:-1 tvg-id="BibelTVImpuls.de@SD" tvg-logo="https://i.imgur.com/k4tbW3W.png" group-title="Germany",Bibel TV Impuls (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/bibel-tv-impuls.m3u8
+#EXTINF:-1 tvg-id="BibelTVMusik.de@SD" tvg-logo="https://i.imgur.com/yIqOcP5.png" group-title="Germany",Bibel TV Musik (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/bibel-tv-musik.m3u8
+#EXTINF:-1 tvg-id="BIGBROTHERCLASSIC.de@DACH" tvg-logo="https://images.pluto.tv/channels/663e09e4b18d700008e48dcf/colorLogoPNG.png" group-title="Germany",BIG BROTHER CLASSIC
+https://echo-tv.mehmetbahar196842.workers.dev/big-brother-classic.m3u8
+#EXTINF:-1 tvg-id="BLKRegionalTV.de@SD" tvg-logo="https://i.imgur.com/JLgnPG1.png" group-title="Germany",BLK Regional TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/blk-regional-tv.m3u8
+#EXTINF:-1 tvg-id="BRFernsehen.de@Nord" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png" group-title="Germany",BR Fernsehen (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/br-fernsehen.m3u8
+#EXTINF:-1 tvg-id="BRFernsehen.de@Sud" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png" group-title="Germany",BR Fernsehen Sud (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/br-fernsehen-sud.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Germany",BTL TV (Netherlands) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Cartoon Network CEE Germany
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-germany.m3u8
+#EXTINF:-1 tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png" group-title="Germany",CC Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/cc-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="ChaosCity.us@Germany" tvg-logo="https://i.imgur.com/1UZNdRH.png" group-title="Germany",Chaos City
+https://echo-tv.mehmetbahar196842.workers.dev/chaos-city.m3u8
+#EXTINF:-1 tvg-id="CiraTV.de@SD" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="Germany",Cira TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cira-tv.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Germany",Comedy Central (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-germany.m3u8
+#EXTINF:-1 tvg-id="CuriosityChannel.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Curiosity_Channel_Logo_2023.svg/960px-Curiosity_Channel_Logo_2023.svg.png" group-title="Germany",Curiosity Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/curiosity-channel.m3u8
+#EXTINF:-1 tvg-id="DasErste.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png" group-title="Germany",Das Erste HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/das-erste-hd.m3u8
+#EXTINF:-1 tvg-id="DASDING908.de@SD" tvg-logo="https://i.imgur.com/BmklHs8.png" group-title="Germany",DASDING 90.8 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/dasding-90-8.m3u8
+#EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" group-title="Germany",DAZN Darts x Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-darts-x-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="Germany",DAZN Heldinnen x Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-heldinnen-x-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="DeluxeDance.de@SD" tvg-logo="https://i.imgur.com/Qu7t15Y.png" group-title="Germany",Deluxe Dance (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/deluxe-dance.m3u8
+#EXTINF:-1 tvg-id="DeluxeLounge.de@SD" tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="Germany",Deluxe Lounge (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/deluxe-lounge.m3u8
+#EXTINF:-1 tvg-id="DeluxeMusic.de@SD" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="Germany",Deluxe Music (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/deluxe-music.m3u8
+#EXTINF:-1 tvg-id="DeluxeRap.de@SD" tvg-logo="https://i.imgur.com/s3h67hx.png" group-title="Germany",Deluxe Rap (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/deluxe-rap.m3u8
+#EXTINF:-1 tvg-id="DieNeueZeitTV.ch@SD" tvg-logo="https://i.imgur.com/K3lvrog.png" group-title="Germany",Die Neue Zeit TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/die-neue-zeit-tv.m3u8
+#EXTINF:-1 tvg-id="DisneyTV.de@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217" group-title="Germany",Disney TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-tv.m3u8
+#EXTINF:-1 tvg-id="DMAX.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Germany",DMAX (Germany) (576p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany.m3u8
+#EXTINF:-1 tvg-id="DMAX.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Germany",DMAX (Germany) HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany-hd.m3u8
+#EXTINF:-1 tvg-id="DMF.de@SD" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="Germany",DMF (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/dmf.m3u8
+#EXTINF:-1 tvg-id="Dokusat.de@SD" tvg-logo="https://i.imgur.com/GadfTwF.png" group-title="Germany",Dokusat (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dokusat.m3u8
+#EXTINF:-1 tvg-id="DrakeJosh.de@DACH" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="Germany",Drake & Josh
+https://echo-tv.mehmetbahar196842.workers.dev/drake-josh.m3u8
+#EXTINF:-1 tvg-id="DW.de@Russian" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="Germany",DW Russian (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dw-russian.m3u8
+#EXTINF:-1 tvg-id="EchtJetztTV.de@SD" tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png" group-title="Germany",EchtJetzt TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/echtjetzt-tv.m3u8
+#EXTINF:-1 tvg-id="ErzTVStollberg.de@SD" tvg-logo="https://i.imgur.com/6FHl9B1.png" group-title="Germany",Erz-TV Stollberg (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/erz-tv-stollberg.m3u8
+#EXTINF:-1 tvg-id="Eurosport1.fr@Germany" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Germany",Eurosport 1 Germany
+https://echo-tv.mehmetbahar196842.workers.dev/eurosport-1-germany.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.fr@Germany" tvg-logo="https://i.imgur.com/f56dHgR.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Eurosport 2 Germany
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/eurosport-2-germany.m3u8
+#EXTINF:-1 tvg-id="EWTN.de@SD" tvg-logo="https://i.imgur.com/NXeygNk.png" group-title="Germany",EWTN (Germany) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ewtn-germany.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Germany",FIFA+ German (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fifa-german.m3u8
+#EXTINF:-1 tvg-id="Filstalwelle.de@SD" tvg-logo="https://i.imgur.com/19iKLvf.png" group-title="Germany",Filstalwelle (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/filstalwelle.m3u8
+#EXTINF:-1 tvg-id="FinestTV.de@SD" tvg-logo="https://i.imgur.com/1uoP10V.png" group-title="Germany",Finest TV (288p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/finest-tv.m3u8
+#EXTINF:-1 tvg-id="FolxMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/ze04puX.png" group-title="Germany",Folx Music Television
+https://echo-tv.mehmetbahar196842.workers.dev/folx-music-television.m3u8
+#EXTINF:-1 tvg-id="FrankenFernsehen.de@SD" tvg-logo="https://i.imgur.com/3pGGLLD.png" group-title="Germany",Franken Fernsehen (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/franken-fernsehen.m3u8
+#EXTINF:-1 tvg-id="GermanyShore.de@DACH" tvg-logo="https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoPNG.png" group-title="Germany",Germany Shore
+https://echo-tv.mehmetbahar196842.workers.dev/germany-shore.m3u8
+#EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="Germany",Grjngo Western Movies (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/grjngo-western-movies.m3u8
+#EXTINF:-1 tvg-id="Hamburg1.de@SD" tvg-logo="https://i.imgur.com/df3yY8W.png" group-title="Germany",Hamburg 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hamburg-1.m3u8
+#EXTINF:-1 tvg-id="Handystar.de@SD" tvg-logo="https://i.imgur.com/oMIygVf.png" group-title="Germany",Handystar (404p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/handystar.m3u8
+#EXTINF:-1 tvg-id="HGTV.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" group-title="Germany",HGTV (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/hgtv-germany.m3u8
+#EXTINF:-1 tvg-id="HopeChannelGerman.de@SD" tvg-logo="https://i.imgur.com/I9BbJR0.png" group-title="Germany",Hope Channel German (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hope-channel-german.m3u8
+#EXTINF:-1 tvg-id="HorseCountryTV.uk@SD" tvg-logo="https://i.imgur.com/1x6zYZr.png" group-title="Germany",Horse & Country TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/horse-country-tv.m3u8
+#EXTINF:-1 tvg-id="hrfernsehen.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" group-title="Germany",hr-fernsehen (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hr-fernsehen.m3u8
+#EXTINF:-1 tvg-id="hrfernsehen.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" group-title="Germany",hr-fernsehen HD
+https://echo-tv.mehmetbahar196842.workers.dev/hr-fernsehen-hd.m3u8
+#EXTINF:-1 tvg-id="HSE.de@SD" tvg-logo="https://i.imgur.com/IecRNCk.png" group-title="Germany",HSE (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hse.m3u8
+#EXTINF:-1 tvg-id="HSEExtra.de@SD" tvg-logo="https://i.imgur.com/nvMpbip.png" group-title="Germany",HSE Extra (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hse-extra.m3u8
+#EXTINF:-1 tvg-id="HSETrend.de@SD" tvg-logo="https://i.imgur.com/qwh2urX.png" group-title="Germany",HSE Trend (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/hse-trend.m3u8
+#EXTINF:-1 tvg-id="IcePilots.us@Germany" tvg-logo="https://i.imgur.com/F8GBYq3.png" group-title="Germany",Ice Pilots
+https://echo-tv.mehmetbahar196842.workers.dev/ice-pilots.m3u8
+#EXTINF:-1 tvg-id="iSTUFF.de@SD" tvg-logo="https://i.imgur.com/1V3UXVb.jpg" group-title="Germany",iSTUFF (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/istuff.m3u8
+#EXTINF:-1 tvg-id="Juwelo.de@SD" tvg-logo="https://i.imgur.com/vmX8Qin.png" group-title="Germany",Juwelo (Germany) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/juwelo-germany.m3u8
+#EXTINF:-1 tvg-id="kabeleins.de@SD" tvg-logo="https://i.imgur.com/6pulSHZ.png" group-title="Germany",kabel eins
+https://echo-tv.mehmetbahar196842.workers.dev/kabel-eins.m3u8
+#EXTINF:-1 tvg-id="kabeleinsDoku.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png" group-title="Germany",kabel eins Doku (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/kabel-eins-doku.m3u8
+#EXTINF:-1 tvg-id="Kanal12SprembergTV.de@SD" tvg-logo="https://i.ibb.co/1LzJz7Y/Channels4-profile-7.jpg" group-title="Germany",Kanal12 Spremberg TV (404p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal12-spremberg-tv.m3u8
+#EXTINF:-1 tvg-id="KaufBeiTV.de@SD" tvg-logo="https://i.imgur.com/CVJWiM0.png" group-title="Germany",KaufBei TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/kaufbei-tv.m3u8
+#EXTINF:-1 tvg-id="KiKA.de@SD" tvg-logo="https://i.imgur.com/vZdNp5S.png" group-title="Germany",KiKA (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kika.m3u8
+#EXTINF:-1 tvg-id="KiKA.de@HD" tvg-logo="https://i.imgur.com/vZdNp5S.png" group-title="Germany",KiKA HD
+https://echo-tv.mehmetbahar196842.workers.dev/kika-hd.m3u8
+#EXTINF:-1 tvg-id="KulturMD.de@SD" tvg-logo="https://i.imgur.com/io7cJ1Z.png" group-title="Germany",KulturMD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kulturmd.m3u8
+#EXTINF:-1 tvg-id="labor14.de@HD" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="Germany",labor14 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/labor14.m3u8
+#EXTINF:-1 tvg-id="Lausitzwelle.de@SD" tvg-logo="https://i.imgur.com/4kYF4bK.png" group-title="Germany",Lausitzwelle (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lausitzwelle.m3u8
+#EXTINF:-1 tvg-id="LightChannel.de@SD" tvg-logo="https://i.imgur.com/0OmBlfE.png" group-title="Germany",Light Channel (Germany) (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/light-channel-germany.m3u8
+#EXTINF:-1 tvg-id="LoveThePlanet.es@DE" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Germany",Love The Planet DE (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/love-the-planet-de.m3u8
+#EXTINF:-1 tvg-id="MagentaMusik360.de@SD" tvg-logo="https://i.imgur.com/R74gG7U.png" group-title="Germany",MagentaMusik 360 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/magentamusik-360.m3u8
+#EXTINF:-1 tvg-id="MCTV.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/c/ca/MC_TV_logosu.png" group-title="Germany",MC TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/mc-tv.m3u8
+#EXTINF:-1 tvg-id="McLeodsTochter.de@DACH" tvg-logo="https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png" group-title="Germany",McLeods Tochter
+https://echo-tv.mehmetbahar196842.workers.dev/mcleods-tochter.m3u8
+#EXTINF:-1 tvg-id="MDF1.de@SD" tvg-logo="https://i.imgur.com/IFGXK6u.png" group-title="Germany",MDF.1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mdf-1.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehen.de@Sachsen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="Germany",MDR Fernsehen (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/mdr-fernsehen.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehen.de@SachsenAnhalt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="Germany",MDR Fernsehen Sachsen Anhalt (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/mdr-fernsehen-sachsen-anhalt.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehen.de@Thuringen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="Germany",MDR Fernsehen Thuringen
+https://echo-tv.mehmetbahar196842.workers.dev/mdr-fernsehen-thuringen.m3u8
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de@SD" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="Germany",More Than Sports TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/more-than-sports-tv.m3u8
+#EXTINF:-1 tvg-id="MotorvisionPlus.de@SD" tvg-logo="https://i.imgur.com/5cs5GkJ.png" group-title="Germany",Motorvision+ (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/motorvision.m3u8
+#EXTINF:-1 tvg-id="Moviedome.us@Germany" tvg-logo="https://i.imgur.com/8c54ycg.png" group-title="Germany",Moviedome (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/moviedome.m3u8
+#EXTINF:-1 tvg-id="MTV.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Germany",MTV (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-germany.m3u8
+#EXTINF:-1 tvg-id="MunchenTV.de@SD" tvg-logo="https://i.imgur.com/lt7xNWW.png" group-title="Germany",Munchen TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/munchen-tv.m3u8
+#EXTINF:-1 tvg-id="N24Doku.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/N24Doku.svg/960px-N24Doku.svg.png" group-title="Germany",N24 Doku
+https://echo-tv.mehmetbahar196842.workers.dev/n24-doku.m3u8
+#EXTINF:-1 tvg-id="ntv.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png" group-title="Germany",n-tv
+https://echo-tv.mehmetbahar196842.workers.dev/n-tv.m3u8
+#EXTINF:-1 tvg-id="Nachrichten360.de@HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4300003MR_20251209T125847SQUARE.png" group-title="Germany",Nachrichten 360 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/nachrichten-360.m3u8
+#EXTINF:-1 tvg-id="Naruto.us@Germany" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="Germany",Naruto Germany (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/naruto-germany.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de@Hamburg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="Germany",NDR Fernsehen (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ndr-fernsehen.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de@MecklenburgVorpommern" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="Germany",NDR Fernsehen Mecklenburg Vorpommern (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ndr-fernsehen-mecklenburg-vorpommern.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de@Niedersachsen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="Germany",NDR Fernsehen Niedersachsen (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ndr-fernsehen-niedersachsen.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de@SchleswigHolstein" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="Germany",NDR Fernsehen Schleswig Holstein (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ndr-fernsehen-schleswig-holstein.m3u8
+#EXTINF:-1 tvg-id="NickJr.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Nick Jr. (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-germany.m3u8
+#EXTINF:-1 tvg-id="NickJrClub.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png" group-title="Germany",Nick Jr. Club (Germany) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-club-germany.m3u8
+#EXTINF:-1 tvg-id="NickComedyCentralPlus1.de@SD" tvg-logo="https://i.imgur.com/08ZUI9k.png" group-title="Germany",Nick/Comedy Central +1
+https://echo-tv.mehmetbahar196842.workers.dev/nick-comedy-central-1.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.de@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Germany",Nickelodeon (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-germany.m3u8
+#EXTINF:-1 tvg-id="NickelodeonClassics.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png" group-title="Germany",Nickelodeon Classics (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-classics.m3u8
+#EXTINF:-1 tvg-id="Nicktoons.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Nicktoons (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/nicktoons-germany.m3u8
+#EXTINF:-1 tvg-id="NiederbayernTV.de@SD" tvg-logo="https://i.imgur.com/9uaMgTk.png" group-title="Germany",Niederbayern TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/niederbayern-tv.m3u8
+#EXTINF:-1 tvg-id="NiederbayernTVDeggendorfStraubing.de@SD" tvg-logo="https://i.imgur.com/mAaIh3C.png" group-title="Germany",Niederbayern TV Deggendorf & Straubing (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/niederbayern-tv-deggendorf-straubing.m3u8
+#EXTINF:-1 tvg-id="NiederbayernTVLandshut.de@SD" tvg-logo="https://i.imgur.com/5sHzZAh.png" group-title="Germany",Niederbayern TV Landshut (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/niederbayern-tv-landshut.m3u8
+#EXTINF:-1 tvg-id="NiederbayernTVPassau.de@SD" tvg-logo="https://i.imgur.com/0wnFhNi.png" group-title="Germany",Niederbayern TV Passau (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/niederbayern-tv-passau.m3u8
+#EXTINF:-1 tvg-id="Nitro.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="Germany",Nitro
+https://echo-tv.mehmetbahar196842.workers.dev/nitro.m3u8
+#EXTINF:-1 tvg-id="noa4Hamburg.de@SD" tvg-logo="https://i.imgur.com/7A2LRKI.png" group-title="Germany",noa4 Hamburg (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/noa4-hamburg.m3u8
+#EXTINF:-1 tvg-id="noa4Norderstedt.de@SD" tvg-logo="https://i.imgur.com/941nrGb.png" group-title="Germany",noa4 Norderstedt (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/noa4-norderstedt.m3u8
+#EXTINF:-1 tvg-id="NordTV24.de@HD" tvg-logo="https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg" group-title="Germany",NordTV24 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nordtv24.m3u8
+#EXTINF:-1 tvg-id="NRWision.de@SD" tvg-logo="https://i.imgur.com/RkF2Kmx.png" group-title="Germany",NRWision (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nrwision.m3u8
+#EXTINF:-1 tvg-id="OberpfalzTV.de@SD" tvg-logo="https://i.imgur.com/ISI5KDd.png" group-title="Germany",Oberpfalz TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/oberpfalz-tv.m3u8
+#EXTINF:-1 tvg-id="OFTVOffenbach.de@SD" tvg-logo="https://i.imgur.com/WAcxCJr.png" group-title="Germany",OF-TV Offenbach (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/of-tv-offenbach.m3u8
+#EXTINF:-1 tvg-id="OK4.de@SD" tvg-logo="https://i.imgur.com/cUlMOlt.png" group-title="Germany",OK4 (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ok4.m3u8
+#EXTINF:-1 tvg-id="OK54.de@SD" tvg-logo="https://ok54.de/wp-content/uploads/2013/04/ok54_logo_schwarz.png" group-title="Germany",OK54 (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ok54.m3u8
+#EXTINF:-1 tvg-id="OKDessau.de@SD" tvg-logo="https://i.imgur.com/nx4Wc8l.png" group-title="Germany",OK Dessau (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-dessau.m3u8
+#EXTINF:-1 tvg-id="OKFlensburg.de@SD" tvg-logo="https://i.imgur.com/NPbfgQC.png" group-title="Germany",OK Flensburg (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/ok-flensburg.m3u8
+#EXTINF:-1 tvg-id="OKKaiserslautern.de@SD" tvg-logo="https://i.imgur.com/MRrETTh.png" group-title="Germany",OK Kaiserslautern (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-kaiserslautern.m3u8
+#EXTINF:-1 tvg-id="OKKassel.de@SD" tvg-logo="https://i.imgur.com/igZ9sx2.png" group-title="Germany",OK Kassel (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-kassel.m3u8
+#EXTINF:-1 tvg-id="OKKiel.de@SD" tvg-logo="https://i.imgur.com/eToHabX.png" group-title="Germany",OK Kiel (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/ok-kiel.m3u8
+#EXTINF:-1 tvg-id="OKMagdeburg.de@SD" tvg-logo="https://i.imgur.com/zftoymR.png" group-title="Germany",OK Magdeburg (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ok-magdeburg.m3u8
+#EXTINF:-1 tvg-id="OKMerseburgQuerfurt.de@SD" tvg-logo="https://i.imgur.com/QfzdESc.png" group-title="Germany",OK Merseburg-Querfurt (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-merseburg-querfurt.m3u8
+#EXTINF:-1 tvg-id="OKRheinMain.de@SD" tvg-logo="https://i.imgur.com/XsmPI4N.jpg" group-title="Germany",OK Rhein-Main (576p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-rhein-main.m3u8
+#EXTINF:-1 tvg-id="OKSalzwedel.de@SD" tvg-logo="https://i.imgur.com/jDmiTOS.png" group-title="Germany",OK Salzwedel (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-salzwedel.m3u8
+#EXTINF:-1 tvg-id="OKStendal.de@SD" tvg-logo="https://i.imgur.com/s9wo85l.png" group-title="Germany",OK Stendal (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ok-stendal.m3u8
+#EXTINF:-1 tvg-id="OKTrier.de@SD" tvg-logo="https://i.imgur.com/nq32HIs.png" group-title="Germany",OK Trier (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-trier.m3u8
+#EXTINF:-1 tvg-id="OKWeinstrasseNeustadt.de@SD" tvg-logo="https://i.imgur.com/bjTajXb.png" group-title="Germany",OK Weinstrasse Neustadt (432p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-weinstrasse-neustadt.m3u8
+#EXTINF:-1 tvg-id="OKWernigerode.de@SD" tvg-logo="https://i.imgur.com/3gQvhSy.png" group-title="Germany",OK Wernigerode (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ok-wernigerode.m3u8
+#EXTINF:-1 tvg-id="OKTVLudwigshafen.de@SD" tvg-logo="https://i.imgur.com/xiDeF8Y.png" group-title="Germany",OK-TV Ludwigshafen (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ok-tv-ludwigshafen.m3u8
+#EXTINF:-1 tvg-id="OneAdria.de@SD" tvg-logo="https://i.imgur.com/NYkMamU.png" group-title="Germany",One Adria
+https://echo-tv.mehmetbahar196842.workers.dev/one-adria.m3u8
+#EXTINF:-1 tvg-id="OneMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/dLgoKJ0.png" group-title="Germany",One Music Television
+https://echo-tv.mehmetbahar196842.workers.dev/one-music-television.m3u8
+#EXTINF:-1 tvg-id="Parlamentsfernsehen1.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Germany",Parlamentsfernsehen 1 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/parlamentsfernsehen-1.m3u8
+#EXTINF:-1 tvg-id="Parlamentsfernsehen2.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Germany",Parlamentsfernsehen 2 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/parlamentsfernsehen-2.m3u8
+#EXTINF:-1 tvg-id="Parlamentsfernsehen3.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Germany",Parlamentsfernsehen 3 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/parlamentsfernsehen-3.m3u8
+#EXTINF:-1 tvg-id="Parlamentsfernsehen4.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Germany",Parlamentsfernsehen 4 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/parlamentsfernsehen-4.m3u8
+#EXTINF:-1 tvg-id="phoenix.de@HD" tvg-logo="https://i.imgur.com/T1532t9.png" group-title="Germany",phoenix (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/phoenix.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAdultAnimation.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png" group-title="Germany",Pluto TV Adult Animation
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-adult-animation.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimals.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" group-title="Germany",Pluto TV Animals
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-animals.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoPNG.png" group-title="Germany",Pluto TV Britische Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-britische-serien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBudTerence.de@DACH" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" group-title="Germany",Pluto TV Bud & Terence (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-bud-terence-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCrime.de@DACH" tvg-logo="https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoPNG.png" group-title="Germany",Pluto TV Crime
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-crime.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDeutscheComedy.de@DACH" tvg-logo="https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png" group-title="Germany",Pluto TV Deutsche Comedy
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-deutsche-comedy.m3u8
+#EXTINF:-1 tvg-id="PlutoTVExplore.de@DACH" tvg-logo="https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoPNG.png" group-title="Germany",Pluto TV Explore
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-explore.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFood.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png" group-title="Germany",Pluto TV Food
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-food.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHaialarm.de@DACH" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" group-title="Germany",Pluto TV Haialarm
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-haialarm.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoPNG_1749796239058.png" group-title="Germany",Pluto TV Horror-Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-horror-serien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKultComedies.de@DACH" tvg-logo="https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoPNG.png" group-title="Germany",Pluto TV Kult Comedies
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-kult-comedies.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKultfilme.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dde47b63585b500099f74ec/colorLogoPNG.png" group-title="Germany",Pluto TV Kultfilme
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-kultfilme.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMovies.de@DACH" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png" group-title="Germany",Pluto TV Movies
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-movies.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMystery.de@DACH" tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoPNG.png" group-title="Germany",Pluto TV Mystery
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-mystery.m3u8
+#EXTINF:-1 tvg-id="PlutoTVNature.de@DACH" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png" group-title="Germany",Pluto TV Nature
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-nature.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de@DACH" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png" group-title="Germany",Pluto TV Polizeiserien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-polizeiserien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSerie.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png" group-title="Germany",Pluto TV Serie
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-serie.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSitcoms.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d767ab2b456c8cf265ce921/colorLogoPNG.png" group-title="Germany",Pluto TV Sitcoms
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-sitcoms.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSpace.de@DACH" tvg-logo="https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoPNG.png" group-title="Germany",Pluto TV Space (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-space-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStarTrek.de@DACH" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" group-title="Germany",Pluto TV Star Trek (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-star-trek-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de@DACH" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoPNG_1770896970638.png" group-title="Germany",Pluto TV Star Trek: Animation
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-star-trek-animation.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWestern.de@DACH" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="Germany",Pluto TV Western
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWesternSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png" group-title="Germany",Pluto TV Western Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-serien.m3u8
+#EXTINF:-1 tvg-id="ProSieben.de@SD" tvg-logo="https://i.imgur.com/zZOk3nh.png" group-title="Germany",ProSieben (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/prosieben.m3u8
+#EXTINF:-1 tvg-id="ProSiebenMaxx.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png" group-title="Germany",ProSieben Maxx (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/prosieben-maxx.m3u8
+#EXTINF:-1 tvg-id="PUNKTumFernsehen.de@SD" tvg-logo="https://i.imgur.com/3yamOmw.png" group-title="Germany",PUNKTum Fernsehen (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/punktum-fernsehen.m3u8
+#EXTINF:-1 tvg-id="QVC.de@SD" tvg-logo="https://i.imgur.com/EybRtsI.png" group-title="Germany",QVC (Germany) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/qvc-germany.m3u8
+#EXTINF:-1 tvg-id="QVCStyle.de@SD" tvg-logo="https://i.imgur.com/DwdkHGj.png" group-title="Germany",QVC Style (Germany) (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/qvc-style-germany.m3u8
+#EXTINF:-1 tvg-id="QVCZwei.de@SD" tvg-logo="https://i.imgur.com/f94kPed.png" group-title="Germany",QVC Zwei (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/qvc-zwei.m3u8
+#EXTINF:-1 tvg-id="Radio21TV.de@SD" tvg-logo="https://i.imgur.com/u8OhwI1.png" group-title="Germany",Radio 21 TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-21-tv.m3u8
+#EXTINF:-1 tvg-id="RadioBremenFernsehen.de@SD" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="Germany",Radio Bremen Fernsehen (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-bremen-fernsehen.m3u8
+#EXTINF:-1 tvg-id="RadioWeserTVBremen.de@SD" tvg-logo="" group-title="Germany",Radio Weser TV Bremen (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-weser-tv-bremen.m3u8
+#EXTINF:-1 tvg-id="RAN1.de@SD" tvg-logo="https://i.imgur.com/zRg2BEa.png" group-title="Germany",RAN1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ran1.m3u8
+#EXTINF:-1 tvg-id="rbbFernsehen.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png" group-title="Germany",rbb Fernsehen
+https://echo-tv.mehmetbahar196842.workers.dev/rbb-fernsehen.m3u8
+#EXTINF:-1 tvg-id="rbbFernsehen.de@Berlin" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png" group-title="Germany",rbb Fernsehen Berlin (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rbb-fernsehen-berlin.m3u8
+#EXTINF:-1 tvg-id="rbbFernsehen.de@Brandenburg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png" group-title="Germany",rbb Fernsehen Brandenburg (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rbb-fernsehen-brandenburg.m3u8
+#EXTINF:-1 tvg-id="RBW.de@SD" tvg-logo="https://i.imgur.com/A0UKdix.png" group-title="Germany",RBW (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rbw.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Germany",Red Bull TV DE (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/red-bull-tv-de.m3u8
+#EXTINF:-1 tvg-id="RegioTVBodensee.de@SD" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Germany",Regio TV Bodensee (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/regio-tv-bodensee.m3u8
+#EXTINF:-1 tvg-id="RegioTVStuttgart.de@SD" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Germany",Regio TV Stuttgart (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/regio-tv-stuttgart.m3u8
+#EXTINF:-1 tvg-id="RFH.de@SD" tvg-logo="https://i.imgur.com/8DZa7in.png" group-title="Germany",RFH (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rfh.m3u8
+#EXTINF:-1 tvg-id="RFO.de@SD" tvg-logo="https://i.imgur.com/902BHGL.png" group-title="Germany",RFO (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rfo.m3u8
+#EXTINF:-1 tvg-id="RiC.de@SD" tvg-logo="https://i.imgur.com/4wMZ8Em.png" group-title="Germany",RiC (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ric.m3u8
+#EXTINF:-1 tvg-id="RiCtoday.de@HD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/d/d8/RiC.today_%282021-.n.v.%29.png/revision/latest?cb=20250526154046" group-title="Germany",RiC.today
+https://echo-tv.mehmetbahar196842.workers.dev/ric-today.m3u8
+#EXTINF:-1 tvg-id="RockAntenne.de@SD" tvg-logo="https://i.imgur.com/nvFXRjH.png" group-title="Germany",Rock Antenne [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rock-antenne.m3u8
+#EXTINF:-1 tvg-id="RocklandTV.de@SD" tvg-logo="https://i.imgur.com/6ve1FTN.png" group-title="Germany",Rockland TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rockland-tv.m3u8
+#EXTINF:-1 tvg-id="RTDE.de@SD" tvg-logo="https://i.imgur.com/v1PIbB2.png" group-title="Germany",RT DE (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rt-de.m3u8
+#EXTINF:-1 tvg-id="RTL.de@SD" tvg-logo="https://i.imgur.com/94K94k2.png" group-title="Germany",RTL (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-germany.m3u8
+#EXTINF:-1 tvg-id="RTLSuper.de@HD" tvg-logo="https://i.imgur.com/KbdK8t9.png" group-title="Germany",RTL Super HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-super-hd.m3u8
+#EXTINF:-1 tvg-id="RTLZwei.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="Germany",RTL Zwei
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-zwei.m3u8
+#EXTINF:-1 tvg-id="RTLZwei.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="Germany",RTL Zwei HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-zwei-hd.m3u8
+#EXTINF:-1 tvg-id="RTLup.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" group-title="Germany",RTLup (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtlup.m3u8
+#EXTINF:-1 tvg-id="SaarlandFernsehen1.de@SD" tvg-logo="https://i.imgur.com/OodehFV.png" group-title="Germany",Saarland Fernsehen 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/saarland-fernsehen-1.m3u8
+#EXTINF:-1 tvg-id="SaarlandFernsehen2.de@SD" tvg-logo="https://i.imgur.com/Yv7j4ia.png" group-title="Germany",Saarland Fernsehen 2 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/saarland-fernsehen-2.m3u8
+#EXTINF:-1 tvg-id="SabrinaTotalverhext.de@DACH" tvg-logo="https://images.pluto.tv/channels/622f40c901d4b70007ad7609/colorLogoPNG.png" group-title="Germany",Sabrina: Total verhext!
+https://echo-tv.mehmetbahar196842.workers.dev/sabrina-total-verhext.m3u8
+#EXTINF:-1 tvg-id="SachsenEins.de@SD" tvg-logo="https://i.imgur.com/2EXNdd8.png" group-title="Germany",Sachsen Eins (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sachsen-eins.m3u8
+#EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de@SD" tvg-logo="https://i.imgur.com/4SEAbVf.png" group-title="Germany",Sachsen Fernsehen Chemnitz (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sachsen-fernsehen-chemnitz.m3u8
+#EXTINF:-1 tvg-id="SachsenFernsehenDresden.de@SD" tvg-logo="https://i.imgur.com/rnvprGj.png" group-title="Germany",Sachsen Fernsehen Dresden (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/sachsen-fernsehen-dresden.m3u8
+#EXTINF:-1 tvg-id="SachsenFernsehenLeipzig.de@SD" tvg-logo="https://i.imgur.com/easmJUw.png" group-title="Germany",Sachsen Fernsehen Leipzig (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sachsen-fernsehen-leipzig.m3u8
+#EXTINF:-1 tvg-id="SalveTV.de@SD" tvg-logo="https://i.imgur.com/GhKjHMG.png" group-title="Germany",Salve TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/salve-tv.m3u8
+#EXTINF:-1 tvg-id="SAT1Gold.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="Germany",SAT.1 Gold (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/sat-1-gold.m3u8
+#EXTINF:-1 tvg-id="Seenluft24.de@SD" tvg-logo="https://i.imgur.com/3TgBg9v.jpg" group-title="Germany",Seenluft24 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/seenluft24.m3u8
+#EXTINF:-1 tvg-id="SenderNeuJerusalem.de@SD" tvg-logo="" group-title="Germany",Sender Neu Jerusalem (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/sender-neu-jerusalem.m3u8
+#EXTINF:-1 tvg-id="sixx.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" group-title="Germany",sixx
+https://echo-tv.mehmetbahar196842.workers.dev/sixx.m3u8
+#EXTINF:-1 tvg-id="SkySportF1.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Sky Sport F1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-f1.m3u8
+#EXTINF:-1 tvg-id="SkySportGolf.de@SD" tvg-logo="https://i.imgur.com/nhhbHvs.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Sky Sport Golf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-golf.m3u8
+#EXTINF:-1 tvg-id="SkySportMix.de@SD" tvg-logo="https://i.imgur.com/erx02nr.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Sky Sport Mix
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-mix.m3u8
+#EXTINF:-1 tvg-id="SkySportNews.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/c/cc/Sky_Sport_News_2020.svg/960px-Sky_Sport_News_2020.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Sky Sport News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-news.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Sky Sport Tennis (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-tennis-germany.m3u8
+#EXTINF:-1 tvg-id="SkySportTopEvent.de@SD" tvg-logo="https://i.imgur.com/kQ6cVNx.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Sky Sport Top Event
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-top-event.m3u8
+#EXTINF:-1 tvg-id="SonnenklarTV.de@SD" tvg-logo="https://i.imgur.com/g4QeXwF.png" group-title="Germany",Sonnenklar TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sonnenklar-tv.m3u8
+#EXTINF:-1 tvg-id="SonusFM.de@SD" tvg-logo="https://i.imgur.com/h29rUcG.png" group-title="Germany",Sonus FM (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/sonus-fm.m3u8
+#EXTINF:-1 tvg-id="SophiaTV.de@SD" tvg-logo="https://i.imgur.com/1hNgHbB.png" group-title="Germany",Sophia TV (Germany) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/sophia-tv-germany.m3u8
+#EXTINF:-1 tvg-id="SophiaTVEspanol.de@SD" tvg-logo="https://i.imgur.com/T2JPCq2.png" group-title="Germany",Sophia TV Espanol (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/sophia-tv-espanol.m3u8
+#EXTINF:-1 tvg-id="SophiaTVFrancais.de@SD" tvg-logo="https://i.imgur.com/T2JPCq2.png" group-title="Germany",Sophia TV Francais (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/sophia-tv-francais.m3u8
+#EXTINF:-1 tvg-id="SouthParkButtersCollection.de@DACH" tvg-logo="https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png" group-title="Germany",South Park: Butters Collection (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/south-park-butters-collection-germany.m3u8
+#EXTINF:-1 tvg-id="SouthParkOriginalVersion.de@DACH" tvg-logo="https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png" group-title="Germany",South Park: Original Version
+https://echo-tv.mehmetbahar196842.workers.dev/south-park-original-version.m3u8
+#EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoPNG.png" group-title="Germany",SpongeBob Schwammkopf (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/spongebob-schwammkopf.m3u8
+#EXTINF:-1 tvg-id="Sport1.de@SD" tvg-logo="https://i.imgur.com/Tsjt7v9.png" group-title="Germany",Sport1 (Germany) (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/sport1-germany.m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png" group-title="Germany",SR Fernsehen (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/sr-fernsehen.m3u8
+#EXTINF:-1 tvg-id="SRF.de@SD" tvg-logo="https://i.imgur.com/92XNBmr.png" group-title="Germany",SRF (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/srf.m3u8
+#EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de@DACH" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" group-title="Germany",Star Trek: The Original Series (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/star-trek-the-original-series-germany.m3u8
+#EXTINF:-1 tvg-id="Strongman.us@Germany" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Germany",Strongman (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/strongman.m3u8
+#EXTINF:-1 tvg-id="SWR3VisualRadio.de@SD" tvg-logo="https://i.imgur.com/PxSgxRO.jpg" group-title="Germany",SWR 3 Visual Radio (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/swr-3-visual-radio.m3u8
+#EXTINF:-1 tvg-id="SWRFernsehenBadenWurttemberg.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" group-title="Germany",SWR Fernsehen Baden-Wurttemberg (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/swr-fernsehen-baden-wurttemberg.m3u8
+#EXTINF:-1 tvg-id="SWRFernsehenHD.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" group-title="Germany",SWR Fernsehen HD
+https://echo-tv.mehmetbahar196842.workers.dev/swr-fernsehen-hd.m3u8
+#EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" group-title="Germany",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/swr-fernsehen-rheinland-pfalz.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de@SD" tvg-logo="https://i.imgur.com/LH0Gctv.png" group-title="Germany",tagesschau24 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tagesschau24.m3u8
+#EXTINF:-1 tvg-id="TakeshisCastle.de@DACH" tvg-logo="https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoPNG.png" group-title="Germany",Takeshi's Castle
+https://echo-tv.mehmetbahar196842.workers.dev/takeshi-s-castle.m3u8
+#EXTINF:-1 tvg-id="TELE5.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png" group-title="Germany",TELE 5 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/tele-5.m3u8
+#EXTINF:-1 tvg-id="teltOwkanal.de@SD" tvg-logo="https://i.imgur.com/G0cImlU.png" group-title="Germany",teltOwkanal (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/teltowkanal.m3u8
+#EXTINF:-1 tvg-id="TerraMaterWILD.de@German" tvg-logo="https://i.imgur.com/EbMK3Ph.png" group-title="Germany",Terra Mater WILD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/terra-mater-wild.m3u8
+#EXTINF:-1 tvg-id="TheGrahamNortonShow.uk@SD" tvg-logo="https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png" group-title="Germany",The Graham Norton Show (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/the-graham-norton-show.m3u8
+#EXTINF:-1 tvg-id="TheLWordWennFrauenlieben.de@DACH" tvg-logo="https://images.pluto.tv/channels/68d2759a59fd82da3226492d/colorLogoPNG_1769617985920.png" group-title="Germany",The L Word – Wenn Frauen lieben
+https://echo-tv.mehmetbahar196842.workers.dev/the-l-word-wenn-frauen-lieben.m3u8
+#EXTINF:-1 tvg-id="TideTV.de@SD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tidetv.png" group-title="Germany",Tide TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tide-tv.m3u8
+#EXTINF:-1 tvg-id="TLC.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Germany",TLC (Germany) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/tlc-germany.m3u8
+#EXTINF:-1 tvg-id="TV38SudostNiedersachen.de@SD" tvg-logo="https://i.imgur.com/ob9JJPU.png" group-title="Germany",TV38 Sudost-Niedersachen (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv38-sudost-niedersachen.m3u8
+#EXTINF:-1 tvg-id="TVIngolstadt.de@SD" tvg-logo="https://i.imgur.com/Ymh11VV.png" group-title="Germany",TV Ingolstadt (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-ingolstadt.m3u8
+#EXTINF:-1 tvg-id="TVMainfranken.de@SD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tvmainfranken.png" group-title="Germany",TV Mainfranken (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-mainfranken.m3u8
+#EXTINF:-1 tvg-id="TVOberfranken.de@SD" tvg-logo="https://i.imgur.com/tjD9fX2.png" group-title="Germany",TV Oberfranken (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-oberfranken.m3u8
+#EXTINF:-1 tvg-id="TVA.de@SD" tvg-logo="https://i.imgur.com/Gg6d4Jb.png" group-title="Germany",TVA (Germany) (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tva-germany.m3u8
+#EXTINF:-1 tvg-id="TVRUS.de@SD" tvg-logo="https://i.imgur.com/2mJKi7g.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Germany",TVRUS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://echo-tv.mehmetbahar196842.workers.dev/tvrus.m3u8
+#EXTINF:-1 tvg-id="TVRUSPlus.de@HD" tvg-logo="https://i.postimg.cc/BQpQRvFS/tv-rus-plus.png" group-title="Germany",TVRUS+ (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvrus-2.m3u8
+#EXTINF:-1 tvg-id="Unserding.de@SD" tvg-logo="https://i.imgur.com/4j4MZTT.png" group-title="Germany",Unserding (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/unserding.m3u8
+#EXTINF:-1 tvg-id="VolksmusikTV.de@SD" tvg-logo="https://i.imgur.com/EsWuCJ3.png" group-title="Germany",Volksmusik TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/volksmusik-tv.m3u8
+#EXTINF:-1 tvg-id="VOX.de@SD" tvg-logo="https://i.imgur.com/QPcmfZb.png" group-title="Germany",VOX
+https://echo-tv.mehmetbahar196842.workers.dev/vox.m3u8
+#EXTINF:-1 tvg-id="Voxup.de@SD" tvg-logo="https://i.imgur.com/tUTspbW.png" group-title="Germany",Voxup (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/voxup.m3u8
+#EXTINF:-1 tvg-id="WDR1Live.de@SD" tvg-logo="https://i.imgur.com/RbqDMYx.png" group-title="Germany",WDR 1 Live (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-1-live.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Koln" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Aachen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Aachen (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-aachen.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Bielefeld" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Bielefeld (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-bielefeld.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Bonn" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Bonn (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-bonn.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Dortmund" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Dortmund (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-dortmund.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Duisburg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Duisburg (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-duisburg.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Dusseldorf" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Dusseldorf (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-dusseldorf.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Essen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Essen (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-essen.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Munster" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Munster (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-munster.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Siegen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Siegen (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-siegen.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Wuppertal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Wuppertal (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-wuppertal.m3u8
+#EXTINF:-1 tvg-id="WELT.de@SD" tvg-logo="https://i.imgur.com/s4TZoxx.png" group-title="Germany",WELT
+https://echo-tv.mehmetbahar196842.workers.dev/welt.m3u8
+#EXTINF:-1 tvg-id="WeltderWunderTV.de@SD" tvg-logo="https://i.imgur.com/DLXssJe.png" group-title="Germany",Welt der Wunder TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/welt-der-wunder-tv.m3u8
+#EXTINF:-1 tvg-id="WorldofFreesports.de@SD" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Germany",World of Freesports (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world-of-freesports.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us@Germany" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="Germany",World Poker Tour Germany
+https://echo-tv.mehmetbahar196842.workers.dev/world-poker-tour-germany.m3u8
+#EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-logo="https://i.imgur.com/rTBX6lS.png" group-title="Germany",YOL TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/yol-tv.m3u8
+#EXTINF:-1 tvg-id="ZDF.de@SD" tvg-logo="https://i.imgur.com/rtLb6m9.png" group-title="Germany",ZDF
+https://echo-tv.mehmetbahar196842.workers.dev/zdf.m3u8
+#EXTINF:-1 tvg-id="ZDF.de@HD" tvg-logo="https://i.imgur.com/rtLb6m9.png" group-title="Germany",ZDF HD (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/zdf-hd.m3u8
+#EXTINF:-1 tvg-id="ZDFinfo.de@SD" tvg-logo="https://i.imgur.com/vtq1IWp.png" group-title="Germany",ZDFinfo (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zdfinfo.m3u8
+#EXTINF:-1 tvg-id="ZDFneo.de@SD" tvg-logo="https://i.imgur.com/1JIIGgL.png" group-title="Germany",ZDFneo (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/zdfneo.m3u8
+#EXTINF:-1 tvg-id="ZeeOne.uk@German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="Germany",Zee One German (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zee-one-german.m3u8
+#EXTINF:-1 tvg-id="ZweiMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/RbdpCNf.png" group-title="Germany",Zwei Music Television
+https://echo-tv.mehmetbahar196842.workers.dev/zwei-music-television.m3u8

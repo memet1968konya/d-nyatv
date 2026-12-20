@@ -1,0 +1,40 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AngelTV.in@Nepal" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Nepal",Angel TV Nepal (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/angel-tv-nepal.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Nepal",BTL TV (Netherlands) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="CapitalTVHD.np@SD" tvg-logo="https://i.imgur.com/hb4bq1t.png" group-title="Nepal",Capital TV HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/capital-tv-hd.m3u8
+#EXTINF:-1 tvg-id="CapitalTVHD.np@HD" tvg-logo="https://i.imgur.com/hb4bq1t.png" group-title="Nepal",Capital TV HD HD
+https://echo-tv.mehmetbahar196842.workers.dev/capital-tv-hd-hd.m3u8
+#EXTINF:-1 tvg-id="DivyaDarshanTV.np@SD" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" group-title="Nepal",Divya Darshan TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/divya-darshan-tv.m3u8
+#EXTINF:-1 tvg-id="DivyaDarshanTV.np@HD" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" group-title="Nepal",Divya Darshan TV HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/divya-darshan-tv-hd.m3u8
+#EXTINF:-1 tvg-id="IndigenousTelevision.np@SD" tvg-logo="https://i.ibb.co/2MByL1X/indigenous-television.png" group-title="Nepal",Indigenous Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/indigenous-television.m3u8
+#EXTINF:-1 tvg-id="KantipurMax.np@SD" tvg-logo="https://i.imgur.com/EZUyzhG.jpg" group-title="Nepal",Kantipur Max [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/kantipur-max.m3u8
+#EXTINF:-1 tvg-id="KantipurTV.np@HD" tvg-logo="https://i.imgur.com/HEVo2Gc.png" group-title="Nepal",Kantipur TV
+https://echo-tv.mehmetbahar196842.workers.dev/kantipur-tv.m3u8
+#EXTINF:-1 tvg-id="KantipurTV.np@SD" tvg-logo="https://i.imgur.com/HEVo2Gc.png" group-title="Nepal",Kantipur TV SD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kantipur-tv-sd.m3u8
+#EXTINF:-1 tvg-id="MithilaNepalTV.np@SD" tvg-logo="https://i.ibb.co/CWn3fH9/1689333550464.jpg" group-title="Nepal",Mithila Nepal TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mithila-nepal-tv.m3u8
+#EXTINF:-1 tvg-id="MTV.in@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Nepal",MTV (India) (396p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-india.m3u8
+#EXTINF:-1 tvg-id="Nepal1.in@SD" tvg-logo="https://i.ibb.co/bMZpdbYJ/Nepal-1.png" group-title="Nepal",Nepal 1 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/nepal-1.m3u8
+#EXTINF:-1 tvg-id="Public4KTV.np@HD" tvg-logo="https://i.imgur.com/JxEzgDP.png" group-title="Nepal",Public 4K TV HD
+https://echo-tv.mehmetbahar196842.workers.dev/public-4k-tv-hd.m3u8
+#EXTINF:-1 tvg-id="RayTVHD.np@HD" tvg-logo="https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png" group-title="Nepal",Ray TV HD
+https://echo-tv.mehmetbahar196842.workers.dev/ray-tv-hd.m3u8
+#EXTINF:-1 tvg-id="RayTVHD.np@SD" tvg-logo="https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png" group-title="Nepal",Ray TV HD SD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/ray-tv-hd-sd.m3u8
+#EXTINF:-1 tvg-id="TVTodayJanakpur.np@SD" tvg-logo="https://i.imgur.com/5fZF69m.png" group-title="Nepal",TV Today Janakpur
+https://echo-tv.mehmetbahar196842.workers.dev/tv-today-janakpur.m3u8
+#EXTINF:-1 tvg-id="VisionBeats.in@SD" tvg-logo="https://i.imgur.com/lxR5FKh.png" group-title="Nepal",Vision Beats (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/vision-beats.m3u8
+#EXTINF:-1 tvg-id="YRFMusic.in@Nepal" tvg-logo="https://i.imgur.com/mxx05Z9.png" group-title="Nepal",YRF Music Nepal
+https://echo-tv.mehmetbahar196842.workers.dev/yrf-music-nepal.m3u8

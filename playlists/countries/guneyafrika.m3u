@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="1KZNTV.za@SD" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/6544bebaae.jpg" group-title="South Africa",1KZN TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/1kzn-tv.m3u8
+#EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-logo="https://i.imgur.com/mcNjuuO.png" group-title="South Africa",BOKTV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/boktv.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="South Africa",BTL TV (Netherlands) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="CapeTownTV.za@SD" tvg-logo="https://i.imgur.com/Y8FK1Kk.png" group-title="South Africa",Cape Town TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/cape-town-tv.m3u8
+#EXTINF:-1 tvg-id="CrimeandEvidence.za@SD" tvg-logo="https://i.imgur.com/xwGquEb.png" group-title="South Africa",Crime and Evidence (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/crime-and-evidence.m3u8
+#EXTINF:-1 tvg-id="etvNewsSport.za@SD" tvg-logo="https://i.imgur.com/lXMzsNM.png" group-title="South Africa",e.tv News & Sport (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/e-tv-news-sport.m3u8
+#EXTINF:-1 tvg-id="GNFTV.za@SD" tvg-logo="https://i.imgur.com/vCB7u0e.png" group-title="South Africa",GNF TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/gnf-tv.m3u8
+#EXTINF:-1 tvg-id="HomebaseTV.za@SD" tvg-logo="https://i.imgur.com/MaLNfJG.png" group-title="South Africa",Homebase TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/homebase-tv.m3u8
+#EXTINF:-1 tvg-id="LN24SA.za@SD" tvg-logo="https://i.imgur.com/Hg5YTwu.png" group-title="South Africa",LN24SA (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ln24sa.m3u8
+#EXTINF:-1 tvg-id="LoveworldSAT.ng@SD" tvg-logo="https://i.imgur.com/Fg65XCS.png" group-title="South Africa",LoveworldSAT (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/loveworldsat.m3u8
+#EXTINF:-1 tvg-id="NuViewTV.za@SD" tvg-logo="https://i.imgur.com/dYRJ7F0.png" group-title="South Africa",NuView TV (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/nuview-tv.m3u8
+#EXTINF:-1 tvg-id="RLWTV.za@SD" tvg-logo="https://i.imgur.com/VcwqoEF.png" group-title="South Africa",RLW TV (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rlw-tv.m3u8
+#EXTINF:-1 tvg-id="ROVTV.za@SD" tvg-logo="https://i.imgur.com/sbeuEYY.png" group-title="South Africa",ROV TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/rov-tv.m3u8
+#EXTINF:-1 tvg-id="SABC1.za@SD" tvg-logo="https://i.imgur.com/G8OXWe4.png" group-title="South Africa",SABC 1 (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/sabc-1.m3u8
+#EXTINF:-1 tvg-id="SABC2.za@SD" tvg-logo="https://i.imgur.com/rj6i9sn.png" group-title="South Africa",SABC 2 [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/sabc-2.m3u8
+#EXTINF:-1 tvg-id="SABC3.za@SD" tvg-logo="https://i.imgur.com/eEhLk1D.png" group-title="South Africa",SABC 3 (576i) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/sabc-3.m3u8
+#EXTINF:-1 tvg-id="SABCLehae.za@SD" tvg-logo="https://i.imgur.com/YhdnZHH.png" group-title="South Africa",SABC Lehae (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/sabc-lehae.m3u8
+#EXTINF:-1 tvg-id="SABCNews.za@SD" tvg-logo="https://i.imgur.com/liLta8j.png" group-title="South Africa",SABC News (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/sabc-news.m3u8
+#EXTINF:-1 tvg-id="SeraphimTV.za@SD" tvg-logo="https://i.imgur.com/MfeKk07.png" group-title="South Africa",Seraphim TV [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/seraphim-tv.m3u8
+#EXTINF:-1 tvg-id="SowetoTV.za@SD" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/654228e5b5.jpg" group-title="South Africa",Soweto TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/soweto-tv.m3u8
+#EXTINF:-1 tvg-id="Trigger.za@SD" tvg-logo="https://i.imgur.com/TrlrcWf.png" group-title="South Africa",Trigger
+https://echo-tv.mehmetbahar196842.workers.dev/trigger.m3u8
+#EXTINF:-1 tvg-id="TshwaneTV.za@SD" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/654a3ec660.png" group-title="South Africa",Tshwane TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/tshwane-tv.m3u8
+#EXTINF:-1 tvg-id="TVBRICSEnglish.in@SD" tvg-logo="https://i.imgur.com/8rKNuS6.png" group-title="South Africa",TV BRICS English (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-brics-english.m3u8

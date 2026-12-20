@@ -1,0 +1,75 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AgapeTV.sv@SD" tvg-logo="https://i.imgur.com/DsGmrnc.png" group-title="El Salvador",Agape TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/agape-tv.m3u8
+#EXTINF:-1 tvg-id="ArboldeVidaTV.sv@SD" tvg-logo="https://i.imgur.com/4sGDc4X.jpg" group-title="El Salvador",Arbol de Vida TV (240p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/arbol-de-vida-tv.m3u8
+#EXTINF:-1 tvg-id="AwapaSportsTV.sv@SD" tvg-logo="https://i.imgur.com/MNw5cJH.jpg" group-title="El Salvador",Awapa Sports TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/awapa-sports-tv.m3u8
+#EXTINF:-1 tvg-id="Canal2.sv@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Canal_2_TCS.png/960px-Canal_2_TCS.png" group-title="El Salvador",Canal 2 (El Salvador) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-2-el-salvador.m3u8
+#EXTINF:-1 tvg-id="Canal3Impresionante.sv@SD" tvg-logo="https://i.imgur.com/mdfiWG9.png" group-title="El Salvador",Canal 3 Impresionante (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-3-impresionante.m3u8
+#EXTINF:-1 tvg-id="Canal6.sv@SD" tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="El Salvador",Canal 6 (El Salvador) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-6-el-salvador.m3u8
+#EXTINF:-1 tvg-id="Canal10.sv@SD" tvg-logo="https://i.imgur.com/y2ppMnY.png" group-title="El Salvador",Canal 10 (El Salvador) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-10-el-salvador.m3u8
+#EXTINF:-1 tvg-id="Canal11TuTV.sv@SD" tvg-logo="https://i.imgur.com/itqQEux.png" group-title="El Salvador",Canal 11 TuTV (349p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-11-tutv.m3u8
+#EXTINF:-1 tvg-id="Canal15ElZamorano.sv@SD" tvg-logo="https://i.imgur.com/op13ujg.png" group-title="El Salvador",Canal 15 El Zamorano [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canal-15-el-zamorano.m3u8
+#EXTINF:-1 tvg-id="Canal65.sv@SD" tvg-logo="https://i.imgur.com/P15QovY.png" group-title="El Salvador",Canal 65 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canal-65.m3u8
+#EXTINF:-1 tvg-id="CanalTRV.sv@SD" tvg-logo="https://i.imgur.com/g5QKQ2E.png" group-title="El Salvador",Canal TRV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-trv.m3u8
+#EXTINF:-1 tvg-id="El15TV.sv@SD" tvg-logo="https://i.imgur.com/LsrCVy3.jpg" group-title="El Salvador",El 15 TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/el-15-tv.m3u8
+#EXTINF:-1 tvg-id="ElCaminoTV.sv@SD" tvg-logo="https://i.imgur.com/ZSktjGB.png" group-title="El Salvador",El Camino TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/el-camino-tv.m3u8
+#EXTINF:-1 tvg-id="ElimTV.sv@SD" tvg-logo="https://i.imgur.com/payIg0N.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36" group-title="El Salvador",Elim TV (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/elim-tv.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@ElSalvador" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="El Salvador",FOX Central ElSalvador (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fox-central-elsalvador.m3u8
+#EXTINF:-1 tvg-id="GSGTV.sv@SD" tvg-logo="https://i.imgur.com/Naj8yUN.png" group-title="El Salvador",GSG TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/gsg-tv.m3u8
+#EXTINF:-1 tvg-id="JFVTV.sv@SD" tvg-logo="https://i.imgur.com/SrmI6nU.jpeg" group-title="El Salvador",JFV TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/jfv-tv.m3u8
+#EXTINF:-1 tvg-id="JosueTV.sv@SD" tvg-logo="https://i.imgur.com/LNWGe1D.jpg" group-title="El Salvador",Josue TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/josue-tv.m3u8
+#EXTINF:-1 tvg-id="LegislativeAssemblyofElSalvador.sv@SD" tvg-logo="https://i.imgur.com/OBuiCyb.png" group-title="El Salvador",Legislative Assembly of El Salvador (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/legislative-assembly-of-el-salvador.m3u8
+#EXTINF:-1 tvg-id="MegavisionCanal19.sv@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b8/Canal_19%27s_logo_%28Second_Era%29_in_2002.png" group-title="El Salvador",Megavision Canal 19 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/megavision-canal-19.m3u8
+#EXTINF:-1 tvg-id="MegavisionCanal21.sv@SD" tvg-logo="https://i.imgur.com/HbdYU9k.png" group-title="El Salvador",Megavision Canal 21 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/megavision-canal-21.m3u8
+#EXTINF:-1 tvg-id="MorazanTV.sv@SD" tvg-logo="https://i.imgur.com/Yh1lFZH.jpeg" group-title="El Salvador",Morazan TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/morazan-tv.m3u8
+#EXTINF:-1 tvg-id="Quantum.sv@HD" tvg-logo="https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png" group-title="El Salvador",Quantum (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/quantum.m3u8
+#EXTINF:-1 tvg-id="RTVCanal57.sv@SD" tvg-logo="https://i.imgur.com/tnOGWqL.png" group-title="El Salvador",RTV Canal 57 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtv-canal-57.m3u8
+#EXTINF:-1 tvg-id="SolTV.sv@SD" tvg-logo="https://i.imgur.com/jaBxxpt.png" group-title="El Salvador",SolTV (El Salvador) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/soltv-el-salvador.m3u8
+#EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="El Salvador",TL+ (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tl.m3u8
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" group-title="El Salvador",TL+ Santa Ana (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tl-santa-ana.m3u8
+#EXTINF:-1 tvg-id="TribunaTV.sv@SD" tvg-logo="https://i.imgur.com/C5vHpd0.png" group-title="El Salvador",Tribuna TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tribuna-tv.m3u8
+#EXTINF:-1 tvg-id="TVCRET.sv@SD" tvg-logo="https://i.imgur.com/ChonoKb.png" group-title="El Salvador",TV CRET (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-cret.m3u8
+#EXTINF:-1 tvg-id="TVGetsemani.sv@SD" tvg-logo="https://i.imgur.com/C9SJCcE.jpg" group-title="El Salvador",TV Getsemani (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-getsemani.m3u8
+#EXTINF:-1 tvg-id="TVLeondeJuda.sv@SD" tvg-logo="https://i.imgur.com/ZUCppwi.png" group-title="El Salvador",TV Leon de Juda (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-leon-de-juda.m3u8
+#EXTINF:-1 tvg-id="TVCNetwork.sv@SD" tvg-logo="https://i.imgur.com/S1xiWB3.png" http-referrer="https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75" group-title="El Salvador",TVC Network (720p) [Not 24/7]
+#EXTVLCOPT:http-referrer=https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75
+https://echo-tv.mehmetbahar196842.workers.dev/tvc-network.m3u8
+#EXTINF:-1 tvg-id="TVCa.sv@SD" tvg-logo="https://i.imgur.com/uPWWtCA.png" group-title="El Salvador",TVCa (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvca.m3u8
+#EXTINF:-1 tvg-id="TVMElSalvador.sv@SD" tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="El Salvador",TVM El Salvador [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tvm-el-salvador.m3u8
+#EXTINF:-1 tvg-id="TVOCanal23.sv@SD" tvg-logo="https://i.imgur.com/nsXXEUZ.png" group-title="El Salvador",TVO Canal 23 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvo-canal-23.m3u8
+#EXTINF:-1 tvg-id="WOWTV.sv@SD" tvg-logo="https://i.imgur.com/dHxaWyp.png" group-title="El Salvador",WOW TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/wow-tv.m3u8

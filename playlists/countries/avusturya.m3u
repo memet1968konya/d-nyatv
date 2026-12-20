@@ -1,0 +1,206 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="3sat.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" group-title="Austria",3sat
+https://echo-tv.mehmetbahar196842.workers.dev/3sat.m3u8
+#EXTINF:-1 tvg-id="90210.de@DACH" tvg-logo="https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoPNG.png" group-title="Austria",90210
+https://echo-tv.mehmetbahar196842.workers.dev/90210.m3u8
+#EXTINF:-1 tvg-id="AllehassenChris.de@DACH" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" group-title="Austria",Alle hassen Chris
+https://echo-tv.mehmetbahar196842.workers.dev/alle-hassen-chris.m3u8
+#EXTINF:-1 tvg-id="AntenneKaernten.at@SD" tvg-logo="https://i.imgur.com/nUKFDsb.jpeg" group-title="Austria",Antenne Kaernten (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/antenne-kaernten.m3u8
+#EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" tvg-logo="https://i.imgur.com/qnappvd.jpeg" group-title="Austria",Antenne Steiermark (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/antenne-steiermark.m3u8
+#EXTINF:-1 tvg-id="AntenneVorarlberg.at@SD" tvg-logo="https://i.imgur.com/GW750Zc.png" group-title="Austria",Antenne Vorarlberg (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/antenne-vorarlberg.m3u8
+#EXTINF:-1 tvg-id="arte.de@SD" tvg-logo="https://i.imgur.com/ecXMjNl.png" group-title="Austria",arte (Germany) (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/arte-germany.m3u8
+#EXTINF:-1 tvg-id="arte.de@HD" tvg-logo="https://i.imgur.com/ecXMjNl.png" group-title="Austria",arte (Germany) HD
+https://echo-tv.mehmetbahar196842.workers.dev/arte-germany-hd.m3u8
+#EXTINF:-1 tvg-id="ATV.at@HD" tvg-logo="https://i.imgur.com/1pA0Tid.png" group-title="Austria",ATV (Austria) HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/atv-austria-hd.m3u8
+#EXTINF:-1 tvg-id="AuctionHunters.de@DACH" tvg-logo="https://i.imgur.com/4SPOVN7.png" group-title="Austria",Auction Hunters (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/auction-hunters-germany.m3u8
+#EXTINF:-1 tvg-id="Awkward.de@DACH" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="Austria",Awkward (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/awkward-germany.m3u8
+#EXTINF:-1 tvg-id="AXNBlack.de@SD" tvg-logo="https://i.imgur.com/Peo1QiZ.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Austria",AXN Black (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/axn-black-germany.m3u8
+#EXTINF:-1 tvg-id="Becker.de@DACH" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png" group-title="Austria",Becker (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/becker-germany.m3u8
+#EXTINF:-1 tvg-id="BIGBROTHERCLASSIC.de@DACH" tvg-logo="https://images.pluto.tv/channels/663e09e4b18d700008e48dcf/colorLogoPNG.png" group-title="Austria",BIG BROTHER CLASSIC
+https://echo-tv.mehmetbahar196842.workers.dev/big-brother-classic.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Austria",BTL TV (Netherlands) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Austria",Cartoon Network CEE Germany
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-germany.m3u8
+#EXTINF:-1 tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png" group-title="Austria",CC Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/cc-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Austria",Comedy Central (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-germany.m3u8
+#EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" group-title="Austria",DAZN Darts x Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-darts-x-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="Austria",DAZN Heldinnen x Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-heldinnen-x-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="DMAX.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Austria",DMAX (Germany) (576p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany.m3u8
+#EXTINF:-1 tvg-id="DMAX.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Austria",DMAX (Germany) HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany-hd.m3u8
+#EXTINF:-1 tvg-id="DrakeJosh.de@DACH" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="Austria",Drake & Josh
+https://echo-tv.mehmetbahar196842.workers.dev/drake-josh.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Austria",FIFA+ German (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fifa-german.m3u8
+#EXTINF:-1 tvg-id="FS1Salzburg.at@SD" tvg-logo="https://i.imgur.com/74gMaPK.png" group-title="Austria",FS1 Salzburg (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/fs1-salzburg.m3u8
+#EXTINF:-1 tvg-id="GermanyShore.de@DACH" tvg-logo="https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoPNG.png" group-title="Austria",Germany Shore
+https://echo-tv.mehmetbahar196842.workers.dev/germany-shore.m3u8
+#EXTINF:-1 tvg-id="HitradioO3.at@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Hitradio_%C3%963.svg/960px-Hitradio_%C3%963.svg.png" group-title="Austria",Hitradio O3 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/hitradio-o3.m3u8
+#EXTINF:-1 tvg-id="K19.at@SD" tvg-logo="https://i.imgur.com/l4atkvs.png" group-title="Austria",K19
+https://echo-tv.mehmetbahar196842.workers.dev/k19.m3u8
+#EXTINF:-1 tvg-id="KTV.at@SD" tvg-logo="https://i.imgur.com/RYbR4Sf.png" group-title="Austria",K-TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/k-tv.m3u8
+#EXTINF:-1 tvg-id="KITTV.at@SD" tvg-logo="https://i.imgur.com/5rDo1Za.png" group-title="Austria",KIT-TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/kit-tv.m3u8
+#EXTINF:-1 tvg-id="Kronehit.at@SD" tvg-logo="https://i.imgur.com/dQJQv1X.png" group-title="Austria",Kronehit (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kronehit.m3u8
+#EXTINF:-1 tvg-id="LandleTV.at@SD" tvg-logo="https://i.imgur.com/omLVQ4r.png" group-title="Austria",Landle TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/landle-tv.m3u8
+#EXTINF:-1 tvg-id="LoveThePlanet.es@DE" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Austria",Love The Planet DE (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/love-the-planet-de.m3u8
+#EXTINF:-1 tvg-id="McLeodsTochter.de@DACH" tvg-logo="https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png" group-title="Austria",McLeods Tochter
+https://echo-tv.mehmetbahar196842.workers.dev/mcleods-tochter.m3u8
+#EXTINF:-1 tvg-id="ntv.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png" group-title="Austria",n-tv
+https://echo-tv.mehmetbahar196842.workers.dev/n-tv.m3u8
+#EXTINF:-1 tvg-id="Nachrichten360.de@HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4300003MR_20251209T125847SQUARE.png" group-title="Austria",Nachrichten 360 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/nachrichten-360.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehenInternational.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="Austria",NDR Fernsehen International (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ndr-fernsehen-international.m3u8
+#EXTINF:-1 tvg-id="NickJr.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Austria",Nick Jr. (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-germany.m3u8
+#EXTINF:-1 tvg-id="NickJrClub.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png" group-title="Austria",Nick Jr. Club (Germany) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-club-germany.m3u8
+#EXTINF:-1 tvg-id="NickComedyCentralPlus1.de@SD" tvg-logo="https://i.imgur.com/08ZUI9k.png" group-title="Austria",Nick/Comedy Central +1
+https://echo-tv.mehmetbahar196842.workers.dev/nick-comedy-central-1.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.de@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Austria",Nickelodeon (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-germany.m3u8
+#EXTINF:-1 tvg-id="NickelodeonClassics.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png" group-title="Austria",Nickelodeon Classics (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-classics.m3u8
+#EXTINF:-1 tvg-id="Nitro.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="Austria",Nitro
+https://echo-tv.mehmetbahar196842.workers.dev/nitro.m3u8
+#EXTINF:-1 tvg-id="Okto.at@SD" tvg-logo="https://i.imgur.com/9XfhgbS.png" group-title="Austria",Okto (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/okto.m3u8
+#EXTINF:-1 tvg-id="ORF1.at@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/ORF_1_2019.svg/960px-ORF_1_2019.svg.png" group-title="Austria",ORF 1
+https://echo-tv.mehmetbahar196842.workers.dev/orf-1.m3u8
+#EXTINF:-1 tvg-id="ORF2.at@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/ORF2_logo_n.svg" group-title="Austria",ORF 2 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/orf-2.m3u8
+#EXTINF:-1 tvg-id="ORFIII.at@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/ORF_III_Logo_Monochrom.svg/960px-ORF_III_Logo_Monochrom.svg.png" group-title="Austria",ORF III HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/orf-iii-hd.m3u8
+#EXTINF:-1 tvg-id="ORFKids.at@SD" tvg-logo="https://i.imgur.com/Zxuah2b.png" group-title="Austria",ORF Kids (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/orf-kids.m3u8
+#EXTINF:-1 tvg-id="ORFSportPlus.at@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ORF_Sport%2B.svg/960px-ORF_Sport%2B.svg.png" group-title="Austria",ORF Sport+
+https://echo-tv.mehmetbahar196842.workers.dev/orf-sport.m3u8
+#EXTINF:-1 tvg-id="P3tv.at@SD" tvg-logo="https://i.imgur.com/qUOFiEe.png" group-title="Austria",P3tv (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/p3tv.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAdultAnimation.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png" group-title="Austria",Pluto TV Adult Animation
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-adult-animation.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimals.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" group-title="Austria",Pluto TV Animals
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-animals.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoPNG.png" group-title="Austria",Pluto TV Britische Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-britische-serien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBudTerence.de@DACH" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" group-title="Austria",Pluto TV Bud & Terence (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-bud-terence-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCrime.de@DACH" tvg-logo="https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoPNG.png" group-title="Austria",Pluto TV Crime
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-crime.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDeutscheComedy.de@DACH" tvg-logo="https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png" group-title="Austria",Pluto TV Deutsche Comedy
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-deutsche-comedy.m3u8
+#EXTINF:-1 tvg-id="PlutoTVExplore.de@DACH" tvg-logo="https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoPNG.png" group-title="Austria",Pluto TV Explore
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-explore.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFood.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png" group-title="Austria",Pluto TV Food
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-food.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHaialarm.de@DACH" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" group-title="Austria",Pluto TV Haialarm
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-haialarm.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoPNG_1749796239058.png" group-title="Austria",Pluto TV Horror-Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-horror-serien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKultComedies.de@DACH" tvg-logo="https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoPNG.png" group-title="Austria",Pluto TV Kult Comedies
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-kult-comedies.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKultfilme.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dde47b63585b500099f74ec/colorLogoPNG.png" group-title="Austria",Pluto TV Kultfilme
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-kultfilme.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMovies.de@DACH" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png" group-title="Austria",Pluto TV Movies
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-movies.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMystery.de@DACH" tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoPNG.png" group-title="Austria",Pluto TV Mystery
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-mystery.m3u8
+#EXTINF:-1 tvg-id="PlutoTVNature.de@DACH" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png" group-title="Austria",Pluto TV Nature
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-nature.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de@DACH" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png" group-title="Austria",Pluto TV Polizeiserien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-polizeiserien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSerie.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png" group-title="Austria",Pluto TV Serie
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-serie.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSitcoms.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d767ab2b456c8cf265ce921/colorLogoPNG.png" group-title="Austria",Pluto TV Sitcoms
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-sitcoms.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSpace.de@DACH" tvg-logo="https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoPNG.png" group-title="Austria",Pluto TV Space (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-space-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStarTrek.de@DACH" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" group-title="Austria",Pluto TV Star Trek (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-star-trek-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de@DACH" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoPNG_1770896970638.png" group-title="Austria",Pluto TV Star Trek: Animation
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-star-trek-animation.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWestern.de@DACH" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="Austria",Pluto TV Western
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWesternSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png" group-title="Austria",Pluto TV Western Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-serien.m3u8
+#EXTINF:-1 tvg-id="R9.at@SD" tvg-logo="https://i.imgur.com/SVJiXxh.png" group-title="Austria",R9 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/r9.m3u8
+#EXTINF:-1 tvg-id="RakutenTVActionMovies.es@Austria" tvg-logo="https://i.imgur.com/Meew6eX.png" group-title="Austria",Rakuten TV Action Movies Austria (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rakuten-tv-action-movies-austria.m3u8
+#EXTINF:-1 tvg-id="RakutenTVComedyMovies.es@Austria" tvg-logo="https://i.imgur.com/Meew6eX.png" group-title="Austria",Rakuten TV Comedy Movies Austria (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rakuten-tv-comedy-movies-austria.m3u8
+#EXTINF:-1 tvg-id="RakutenTVDramaMovies.es@Austria" tvg-logo="https://i.imgur.com/Meew6eX.png" group-title="Austria",Rakuten TV Drama Movies Austria (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rakuten-tv-drama-movies-austria.m3u8
+#EXTINF:-1 tvg-id="RakutenTVFamilyMovies.es@Austria" tvg-logo="https://i.imgur.com/Meew6eX.png" group-title="Austria",Rakuten TV Family Movies Austria (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rakuten-tv-family-movies-austria.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Austria",Red Bull TV DE (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/red-bull-tv-de.m3u8
+#EXTINF:-1 tvg-id="RTLSuper.de@HD" tvg-logo="https://i.imgur.com/KbdK8t9.png" group-title="Austria",RTL Super HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-super-hd.m3u8
+#EXTINF:-1 tvg-id="RTV.at@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/RTV_OOE_Logo.png" group-title="Austria",RTV (Austria) (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rtv-austria.m3u8
+#EXTINF:-1 tvg-id="SabrinaTotalverhext.de@DACH" tvg-logo="https://images.pluto.tv/channels/622f40c901d4b70007ad7609/colorLogoPNG.png" group-title="Austria",Sabrina: Total verhext!
+https://echo-tv.mehmetbahar196842.workers.dev/sabrina-total-verhext.m3u8
+#EXTINF:-1 tvg-id="SchladmingDachsteinTV.at@SD" tvg-logo="https://i.ibb.co/VjnzhMM/Logo-Schl-Dachstein-TV-HP-JPG.jpg" group-title="Austria",Schladming-Dachstein TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/schladming-dachstein-tv.m3u8
+#EXTINF:-1 tvg-id="ServusTV.at@SD" tvg-logo="https://i.imgur.com/6W637Gn.png" group-title="Austria",ServusTV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/servustv.m3u8
+#EXTINF:-1 tvg-id="SouthParkButtersCollection.de@DACH" tvg-logo="https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png" group-title="Austria",South Park: Butters Collection (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/south-park-butters-collection-germany.m3u8
+#EXTINF:-1 tvg-id="SouthParkOriginalVersion.de@DACH" tvg-logo="https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png" group-title="Austria",South Park: Original Version
+https://echo-tv.mehmetbahar196842.workers.dev/south-park-original-version.m3u8
+#EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoPNG.png" group-title="Austria",SpongeBob Schwammkopf (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/spongebob-schwammkopf.m3u8
+#EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de@DACH" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" group-title="Austria",Star Trek: The Original Series (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/star-trek-the-original-series-germany.m3u8
+#EXTINF:-1 tvg-id="SteiermarkTV.at@SD" tvg-logo="https://i.imgur.com/AJrUPze.png" group-title="Austria",Steiermark TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/steiermark-tv.m3u8
+#EXTINF:-1 tvg-id="SwamijiTVAmerican.at@SD" tvg-logo="https://i.imgur.com/nrLcuzs.png" group-title="Austria",Swamiji TV American (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/swamiji-tv-american.m3u8
+#EXTINF:-1 tvg-id="SwamijiTVAustralian.at@SD" tvg-logo="https://i.imgur.com/nrLcuzs.png" group-title="Austria",Swamiji TV Australian (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/swamiji-tv-australian.m3u8
+#EXTINF:-1 tvg-id="SwamijiTVEuropean.at@SD" tvg-logo="https://i.imgur.com/nrLcuzs.png" group-title="Austria",Swamiji TV European (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/swamiji-tv-european.m3u8
+#EXTINF:-1 tvg-id="TakeshisCastle.de@DACH" tvg-logo="https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoPNG.png" group-title="Austria",Takeshi's Castle
+https://echo-tv.mehmetbahar196842.workers.dev/takeshi-s-castle.m3u8
+#EXTINF:-1 tvg-id="TerraMaterWILD.de@German" tvg-logo="https://i.imgur.com/EbMK3Ph.png" group-title="Austria",Terra Mater WILD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/terra-mater-wild.m3u8
+#EXTINF:-1 tvg-id="TheCyclingChannel.at@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpbjHW_j4DfsuAn4278ebtzhibMvY7KSOyow&s" group-title="Austria",The Cycling Channel
+https://echo-tv.mehmetbahar196842.workers.dev/the-cycling-channel.m3u8
+#EXTINF:-1 tvg-id="TheLWordWennFrauenlieben.de@DACH" tvg-logo="https://images.pluto.tv/channels/68d2759a59fd82da3226492d/colorLogoPNG_1769617985920.png" group-title="Austria",The L Word – Wenn Frauen lieben
+https://echo-tv.mehmetbahar196842.workers.dev/the-l-word-wenn-frauen-lieben.m3u8
+#EXTINF:-1 tvg-id="TirolTV.at@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/TIROL_TV_Logo_2019.png/960px-TIROL_TV_Logo_2019.png" group-title="Austria",Tirol TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tirol-tv.m3u8
+#EXTINF:-1 tvg-id="TV1Oberosterreich.at@SD" tvg-logo="https://i.imgur.com/KbMkEIn.png" group-title="Austria",TV 1 Oberosterreich (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-1-oberosterreich.m3u8
+#EXTINF:-1 tvg-id="UpperaBalkan.at@SD" tvg-logo="https://i.imgur.com/eqcmi5G.png" group-title="Austria",Uppera Balkan (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/uppera-balkan.m3u8
+#EXTINF:-1 tvg-id="W24.at@SD" tvg-logo="https://i.imgur.com/FpVNrxk.png" group-title="Austria",W24 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/w24.m3u8
+#EXTINF:-1 tvg-id="ZeeOne.uk@German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="Austria",Zee One German (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zee-one-german.m3u8

@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="KKTV.ao@SD" tvg-logo="https://i.imgur.com/jWOB0oU.png" group-title="Angola",KK TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kk-tv.m3u8
+#EXTINF:-1 tvg-id="MuzangalaTV.ao@SD" tvg-logo="https://i.imgur.com/fBeaJoS.png" group-title="Angola",Muzangala TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/muzangala-tv.m3u8
+#EXTINF:-1 tvg-id="TVZimbo.ao@SD" tvg-logo="https://i.imgur.com/SFD8CBh.png" group-title="Angola",TV Zimbo (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-zimbo.m3u8

@@ -1,0 +1,101 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="13emeRue.fr@SD" tvg-logo="https://i.imgur.com/k0DCMTL.png" group-title="Belgium",13eme Rue (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/13eme-rue.m3u8
+#EXTINF:-1 tvg-id="ACTV.be@SD" tvg-logo="https://files.catbox.moe/8v2y8m.png" group-title="Belgium",ACTV (Belgium) (504p)
+https://echo-tv.mehmetbahar196842.workers.dev/actv-belgium.m3u8
+#EXTINF:-1 tvg-id="ATV.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/ATV_Belgium_logo.svg/960px-ATV_Belgium_logo.svg.png" group-title="Belgium",ATV (Belgium) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/atv-belgium.m3u8
+#EXTINF:-1 tvg-id="BAMTV.be@SD" tvg-logo="https://i.imgur.com/9UmR6cs.png" group-title="Belgium",BAM-TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bam-tv.m3u8
+#EXTINF:-1 tvg-id="BelRTL.be@SD" tvg-logo="https://i.imgur.com/0DUprIW.png" group-title="Belgium",Bel RTL (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bel-rtl.m3u8
+#EXTINF:-1 tvg-id="Bouke.be@SD" tvg-logo="https://i.imgur.com/STLavel.png" group-title="Belgium",Bouke (504p)
+https://echo-tv.mehmetbahar196842.workers.dev/bouke.m3u8
+#EXTINF:-1 tvg-id="Bruzz.be@SD" tvg-logo="https://i.imgur.com/OYlYidF.png" group-title="Belgium",Bruzz (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/bruzz.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Belgium",BTL TV (Netherlands) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="BX1.be@SD" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="Belgium",BX1 (504p)
+https://echo-tv.mehmetbahar196842.workers.dev/bx1.m3u8
+#EXTINF:-1 tvg-id="CanalZ.be@SD" tvg-logo="https://i.imgur.com/qtiGLzZ.png" group-title="Belgium",Canal Z (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-z.m3u8
+#EXTINF:-1 tvg-id="CanalZoom.be@SD" tvg-logo="https://i.imgur.com/JUNP8Rx.png" group-title="Belgium",Canal Zoom [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/canal-zoom.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Belgium",Comedy Central (France) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-france.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Belgium",Disney Channel (Belgium)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-belgium.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Belgium",FIFA+ French (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fifa-french.m3u8
+#EXTINF:-1 tvg-id="FomixTV.nl@HD" tvg-logo="https://i.imgur.com/7SLYEMG.png" http-referrer="https://www.fomix.nl" group-title="Belgium",FomixTV (1080p)
+#EXTVLCOPT:http-referrer=https://www.fomix.nl
+https://echo-tv.mehmetbahar196842.workers.dev/fomixtv.m3u8
+#EXTINF:-1 tvg-id="FunVision.be@SD" tvg-logo="https://i.imgur.com/AhkKr7Y.png" group-title="Belgium",Fun Vision (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fun-vision.m3u8
+#EXTINF:-1 tvg-id="HLNLive.be@SD" tvg-logo="https://i.ibb.co/zbCrZG9/hq-hln.png" group-title="Belgium",HLN Live (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/hln-live.m3u8
+#EXTINF:-1 tvg-id="JapanimTV.be@SD" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" group-title="Belgium",JapanimTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/japanimtv.m3u8
+#EXTINF:-1 tvg-id="JoeFM.be@SD" tvg-logo="https://i.ibb.co/k9KJWzN/320px-Joe-radio-logo-2016-svg.png" group-title="Belgium",Joe FM (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/joe-fm.m3u8
+#EXTINF:-1 tvg-id="KanaalZ.be@SD" tvg-logo="https://i.imgur.com/YzgYJxM.png" group-title="Belgium",Kanaal Z (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kanaal-z.m3u8
+#EXTINF:-1 tvg-id="Klara.be@SD" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png" group-title="Belgium",Klara (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/klara.m3u8
+#EXTINF:-1 tvg-id="KTO.fr@SD" tvg-logo="https://i.imgur.com/EY6TsdV.png" group-title="Belgium",KTO (404p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kto.m3u8
+#EXTINF:-1 tvg-id="LCI.fr@SD" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="Belgium",LCI (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lci.m3u8
+#EXTINF:-1 tvg-id="LCI.fr@HD" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="Belgium",LCI HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lci-hd.m3u8
+#EXTINF:-1 tvg-id="Matele.be@SD" tvg-logo="https://i.imgur.com/rw72POr.png" group-title="Belgium",Matele (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/matele.m3u8
+#EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Belgium",MCM Pop
+https://echo-tv.mehmetbahar196842.workers.dev/mcm-pop.m3u8
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Belgium",MCM Top (France) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/mcm-top-france.m3u8
+#EXTINF:-1 tvg-id="MNM.be@SD" tvg-logo="https://i.imgur.com/L4cD18H.png" group-title="Belgium",MNM (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/mnm.m3u8
+#EXTINF:-1 tvg-id="MTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Belgium",MTV (France) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-france.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.nl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Belgium",National Geographic (Netherlands) HD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-netherlands-hd.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.nl@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Belgium",Nickelodeon (Netherlands)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-netherlands.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.nl@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Belgium",Nickelodeon (Netherlands) HD (1080i)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-netherlands-hd.m3u8
+#EXTINF:-1 tvg-id="NickelodeonFlanders.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Belgium",Nickelodeon Flanders
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-flanders.m3u8
+#EXTINF:-1 tvg-id="Notele.be@SD" tvg-logo="https://i.imgur.com/fGS55nR.png" group-title="Belgium",Notele (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/notele.m3u8
+#EXTINF:-1 tvg-id="QMusic.be@SD" tvg-logo="https://i.imgur.com/VX5e9Xt.png" group-title="Belgium",Q-Music (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/q-music.m3u8
+#EXTINF:-1 tvg-id="QU4TRELiegeMedia.be@SD" tvg-logo="https://i.imgur.com/GHFuvmZ.png" group-title="Belgium",QU4TRE Liege Media (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/qu4tre-liege-media.m3u8
+#EXTINF:-1 tvg-id="Radio1.be@SD" tvg-logo="https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png" group-title="Belgium",Radio 1 (Belgium) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-1-belgium.m3u8
+#EXTINF:-1 tvg-id="Radio2.be@SD" tvg-logo="https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png" group-title="Belgium",Radio 2 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-2.m3u8
+#EXTINF:-1 tvg-id="RadioContact.be@SD" tvg-logo="https://i.imgur.com/32mmGvB.png" group-title="Belgium",Radio Contact (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-contact.m3u8
+#EXTINF:-1 tvg-id="RTFrance.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png" group-title="Belgium",RT France (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rt-france.m3u8
+#EXTINF:-1 tvg-id="SterkTV.be@SD" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="Belgium",Sterk TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sterk-tv.m3u8
+#EXTINF:-1 tvg-id="StuBru.be@SD" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png" group-title="Belgium",StuBru (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/stubru.m3u8
+#EXTINF:-1 tvg-id="TeleMB.be@SD" tvg-logo="https://i.imgur.com/XAggjM4.png" group-title="Belgium",Tele MB (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tele-mb.m3u8
+#EXTINF:-1 tvg-id="Telesambre.be@SD" tvg-logo="https://i.imgur.com/TuIAkA3.png" group-title="Belgium",Telesambre (504p)
+https://echo-tv.mehmetbahar196842.workers.dev/telesambre.m3u8
+#EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD" tvg-logo="https://i.imgur.com/WmRbudc.png" group-title="Belgium",TV5Monde France Belgium Switzerland Monaco (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv5monde-france-belgium-switzerland-monaco.m3u8
+#EXTINF:-1 tvg-id="TVLux.be@SD" tvg-logo="https://i.imgur.com/ljbdWkC.png" group-title="Belgium",TV Lux (Belgium) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-lux-belgium.m3u8
+#EXTINF:-1 tvg-id="TVcom.be@SD" tvg-logo="https://i.imgur.com/3KuRD19.png" group-title="Belgium",TVcom (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvcom.m3u8
+#EXTINF:-1 tvg-id="Vedia.be@SD" tvg-logo="https://i.imgur.com/7LnH6yu.png" group-title="Belgium",Vedia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/vedia.m3u8
+#EXTINF:-1 tvg-id="ZeeOne.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="Belgium",Zee One French (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zee-one-french.m3u8

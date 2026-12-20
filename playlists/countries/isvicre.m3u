@@ -1,0 +1,250 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="3sat.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" group-title="Switzerland",3sat
+https://echo-tv.mehmetbahar196842.workers.dev/3sat.m3u8
+#EXTINF:-1 tvg-id="7Gold.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg" group-title="Switzerland",7 Gold (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/7-gold.m3u8
+#EXTINF:-1 tvg-id="13emeRue.fr@SD" tvg-logo="https://i.imgur.com/k0DCMTL.png" group-title="Switzerland",13eme Rue (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/13eme-rue.m3u8
+#EXTINF:-1 tvg-id="90210.de@DACH" tvg-logo="https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoPNG.png" group-title="Switzerland",90210
+https://echo-tv.mehmetbahar196842.workers.dev/90210.m3u8
+#EXTINF:-1 tvg-id="AllehassenChris.de@DACH" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" group-title="Switzerland",Alle hassen Chris
+https://echo-tv.mehmetbahar196842.workers.dev/alle-hassen-chris.m3u8
+#EXTINF:-1 tvg-id="AuctionHunters.de@DACH" tvg-logo="https://i.imgur.com/4SPOVN7.png" group-title="Switzerland",Auction Hunters (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/auction-hunters-germany.m3u8
+#EXTINF:-1 tvg-id="Awkward.de@DACH" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="Switzerland",Awkward (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/awkward-germany.m3u8
+#EXTINF:-1 tvg-id="AXNBlack.de@SD" tvg-logo="https://i.imgur.com/Peo1QiZ.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Switzerland",AXN Black (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/axn-black-germany.m3u8
+#EXTINF:-1 tvg-id="Becker.de@DACH" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png" group-title="Switzerland",Becker (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/becker-germany.m3u8
+#EXTINF:-1 tvg-id="BIGBROTHERCLASSIC.de@DACH" tvg-logo="https://images.pluto.tv/channels/663e09e4b18d700008e48dcf/colorLogoPNG.png" group-title="Switzerland",BIG BROTHER CLASSIC
+https://echo-tv.mehmetbahar196842.workers.dev/big-brother-classic.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Switzerland",BTL TV (Netherlands) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="Canal9.ch@SD" tvg-logo="https://i.imgur.com/TNciMh2.png" group-title="Switzerland",Canal 9 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-9.m3u8
+#EXTINF:-1 tvg-id="CanalAlphaJura.ch@SD" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg" group-title="Switzerland",Canal Alpha Jura (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-alpha-jura.m3u8
+#EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch@SD" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg" group-title="Switzerland",Canal Alpha Neuchatel (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canal-alpha-neuchatel.m3u8
+#EXTINF:-1 tvg-id="Carac1.ch@SD" tvg-logo="https://i.imgur.com/TSc35U6.png" group-title="Switzerland",Carac 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/carac-1.m3u8
+#EXTINF:-1 tvg-id="Carac2.ch@SD" tvg-logo="https://i.imgur.com/hCoIPen.png" group-title="Switzerland",Carac 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/carac-2.m3u8
+#EXTINF:-1 tvg-id="Carac3.ch@SD" tvg-logo="https://i.imgur.com/C4e8cjt.png" group-title="Switzerland",Carac 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/carac-3.m3u8
+#EXTINF:-1 tvg-id="Carac4.ch@SD" tvg-logo="https://i.imgur.com/Dj5LPy3.png" group-title="Switzerland",Carac 4 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/carac-4.m3u8
+#EXTINF:-1 tvg-id="Carac5.ch@SD" tvg-logo="https://i.imgur.com/giDfku4.png" group-title="Switzerland",Carac 5 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/carac-5.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Switzerland",Cartoon Network CEE Germany
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-germany.m3u8
+#EXTINF:-1 tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png" group-title="Switzerland",CC Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/cc-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="CineNanar.fr@SD" tvg-logo="https://i.imgur.com/YnUZd3W.png" group-title="Switzerland",Cine Nanar (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cine-nanar.m3u8
+#EXTINF:-1 tvg-id="CineWestern.fr@SD" tvg-logo="https://i.imgur.com/tteOFkL.png" group-title="Switzerland",Cine Western (France) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cine-western-france.m3u8
+#EXTINF:-1 tvg-id="ClubbingTV.us@France" tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="Switzerland",Clubbing TV France
+https://echo-tv.mehmetbahar196842.workers.dev/clubbing-tv-france.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Switzerland",Comedy Central (France) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-france.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Switzerland",Comedy Central (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-germany.m3u8
+#EXTINF:-1 tvg-id="Couleur3.ch@SD" tvg-logo="https://i.imgur.com/VOIwYYd.png" group-title="Switzerland",Couleur 3 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/couleur-3.m3u8
+#EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" group-title="Switzerland",DAZN Darts x Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-darts-x-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png" group-title="Switzerland",DAZN Heldinnen x Pluto TV
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-heldinnen-x-pluto-tv.m3u8
+#EXTINF:-1 tvg-id="DieNeueZeitTV.ch@SD" tvg-logo="https://i.imgur.com/K3lvrog.png" group-title="Switzerland",Die Neue Zeit TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/die-neue-zeit-tv.m3u8
+#EXTINF:-1 tvg-id="DMAX.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Switzerland",DMAX (Germany) (576p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany.m3u8
+#EXTINF:-1 tvg-id="DMAX.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Switzerland",DMAX (Germany) HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany-hd.m3u8
+#EXTINF:-1 tvg-id="DMAX.it@SD" tvg-logo="https://i.imgur.com/uGd9fnn.png" group-title="Switzerland",DMAX (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-italy.m3u8
+#EXTINF:-1 tvg-id="DMAX.it@HD" tvg-logo="https://i.imgur.com/uGd9fnn.png" group-title="Switzerland",DMAX (Italy) HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-italy-hd.m3u8
+#EXTINF:-1 tvg-id="DrakeJosh.de@DACH" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="Switzerland",Drake & Josh
+https://echo-tv.mehmetbahar196842.workers.dev/drake-josh.m3u8
+#EXTINF:-1 tvg-id="EmotionL.fr@SD" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="Switzerland",Emotion L (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/emotion-l.m3u8
+#EXTINF:-1 tvg-id="EspansioneTV.it@SD" tvg-logo="https://i.imgur.com/NZJi7mm.png" group-title="Switzerland",Espansione TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/espansione-tv.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Switzerland",FIFA+ French (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fifa-french.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Switzerland",FIFA+ German (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fifa-german.m3u8
+#EXTINF:-1 tvg-id="FrequenceNovelas.fr@SD" tvg-logo="https://i.imgur.com/fEjNAps.png" group-title="Switzerland",Frequence Novelas (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/frequence-novelas.m3u8
+#EXTINF:-1 tvg-id="GermanyShore.de@DACH" tvg-logo="https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoPNG.png" group-title="Switzerland",Germany Shore
+https://echo-tv.mehmetbahar196842.workers.dev/germany-shore.m3u8
+#EXTINF:-1 tvg-id="GOTVCanale163.it@SD" tvg-logo="https://i.imgur.com/11V0QSp.png" group-title="Switzerland",GO-TV Canale 163 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/go-tv-canale-163.m3u8
+#EXTINF:-1 tvg-id="ImmaculataTV.ch@SD" tvg-logo="https://i.imgur.com/8WsYVpt.png" group-title="Switzerland",Immaculata TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/immaculata-tv.m3u8
+#EXTINF:-1 tvg-id="IntoCrime.fr@SD" tvg-logo="https://i.imgur.com/43at4M2.png" group-title="Switzerland",Into Crime (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/into-crime.m3u8
+#EXTINF:-1 tvg-id="KTO.fr@SD" tvg-logo="https://i.imgur.com/EY6TsdV.png" group-title="Switzerland",KTO (404p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kto.m3u8
+#EXTINF:-1 tvg-id="LCI.fr@SD" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="Switzerland",LCI (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lci.m3u8
+#EXTINF:-1 tvg-id="LCI.fr@HD" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="Switzerland",LCI HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lci-hd.m3u8
+#EXTINF:-1 tvg-id="LemanBleu.ch@SD" tvg-logo="https://i.imgur.com/6ijbSTr.png" group-title="Switzerland",Leman Bleu (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/leman-bleu.m3u8
+#EXTINF:-1 tvg-id="LoveThePlanet.es@DE" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Switzerland",Love The Planet DE (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/love-the-planet-de.m3u8
+#EXTINF:-1 tvg-id="MaxTV.ch@SD" tvg-logo="https://i.imgur.com/13PjEk8.png" group-title="Switzerland",Max TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/max-tv.m3u8
+#EXTINF:-1 tvg-id="McLeodsTochter.de@DACH" tvg-logo="https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png" group-title="Switzerland",McLeods Tochter
+https://echo-tv.mehmetbahar196842.workers.dev/mcleods-tochter.m3u8
+#EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Switzerland",MCM Pop
+https://echo-tv.mehmetbahar196842.workers.dev/mcm-pop.m3u8
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Switzerland",MCM Top (France) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/mcm-top-france.m3u8
+#EXTINF:-1 tvg-id="Meteonews.ch@SD" tvg-logo="https://i.imgur.com/YtYhbJD.png" group-title="Switzerland",Meteonews (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/meteonews.m3u8
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de@SD" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="Switzerland",More Than Sports TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/more-than-sports-tv.m3u8
+#EXTINF:-1 tvg-id="MTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Switzerland",MTV (France) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-france.m3u8
+#EXTINF:-1 tvg-id="MyCinemaEurope.ch@SD" tvg-logo="https://i.imgur.com/jz0d8tH.png" group-title="Switzerland",My Cinema Europe
+https://echo-tv.mehmetbahar196842.workers.dev/my-cinema-europe.m3u8
+#EXTINF:-1 tvg-id="ntv.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png" group-title="Switzerland",n-tv
+https://echo-tv.mehmetbahar196842.workers.dev/n-tv.m3u8
+#EXTINF:-1 tvg-id="Nachrichten360.de@HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4300003MR_20251209T125847SQUARE.png" group-title="Switzerland",Nachrichten 360 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/nachrichten-360.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehenInternational.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="Switzerland",NDR Fernsehen International (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ndr-fernsehen-international.m3u8
+#EXTINF:-1 tvg-id="NickJr.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Switzerland",Nick Jr. (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-germany.m3u8
+#EXTINF:-1 tvg-id="NickJrClub.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png" group-title="Switzerland",Nick Jr. Club (Germany) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-club-germany.m3u8
+#EXTINF:-1 tvg-id="NickSchweiz.ch@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/NickSchweiz.png/960px-NickSchweiz.png" group-title="Switzerland",Nick Schweiz
+https://echo-tv.mehmetbahar196842.workers.dev/nick-schweiz.m3u8
+#EXTINF:-1 tvg-id="NickComedyCentralPlus1.de@SD" tvg-logo="https://i.imgur.com/08ZUI9k.png" group-title="Switzerland",Nick/Comedy Central +1
+https://echo-tv.mehmetbahar196842.workers.dev/nick-comedy-central-1.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.de@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Switzerland",Nickelodeon (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-germany.m3u8
+#EXTINF:-1 tvg-id="NickelodeonClassics.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png" group-title="Switzerland",Nickelodeon Classics (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-classics.m3u8
+#EXTINF:-1 tvg-id="NickelodeonJunior.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png" group-title="Switzerland",Nickelodeon Junior (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-junior.m3u8
+#EXTINF:-1 tvg-id="PBSAmerica.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/PBS_America_2022.svg/960px-PBS_America_2022.svg.png" group-title="Switzerland",PBS America (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/pbs-america.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAdultAnimation.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png" group-title="Switzerland",Pluto TV Adult Animation
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-adult-animation.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimals.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" group-title="Switzerland",Pluto TV Animals
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-animals.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoPNG.png" group-title="Switzerland",Pluto TV Britische Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-britische-serien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBudTerence.de@DACH" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" group-title="Switzerland",Pluto TV Bud & Terence (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-bud-terence-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCrime.de@DACH" tvg-logo="https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoPNG.png" group-title="Switzerland",Pluto TV Crime
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-crime.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDeutscheComedy.de@DACH" tvg-logo="https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png" group-title="Switzerland",Pluto TV Deutsche Comedy
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-deutsche-comedy.m3u8
+#EXTINF:-1 tvg-id="PlutoTVExplore.de@DACH" tvg-logo="https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoPNG.png" group-title="Switzerland",Pluto TV Explore
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-explore.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFood.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png" group-title="Switzerland",Pluto TV Food
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-food.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHaialarm.de@DACH" tvg-logo="https://images.pluto.tv/channels/69b015c5d29cc97de7da4af8/colorLogoPNG_1779802132594.png" group-title="Switzerland",Pluto TV Haialarm
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-haialarm.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoPNG_1749796239058.png" group-title="Switzerland",Pluto TV Horror-Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-horror-serien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKultComedies.de@DACH" tvg-logo="https://images.pluto.tv/channels/66337de656fc840008ff7a65/colorLogoPNG.png" group-title="Switzerland",Pluto TV Kult Comedies
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-kult-comedies.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKultfilme.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dde47b63585b500099f74ec/colorLogoPNG.png" group-title="Switzerland",Pluto TV Kultfilme
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-kultfilme.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMovies.de@DACH" tvg-logo="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/colorLogoPNG.png" group-title="Switzerland",Pluto TV Movies
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-movies.m3u8
+#EXTINF:-1 tvg-id="PlutoTVMystery.de@DACH" tvg-logo="https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoPNG.png" group-title="Switzerland",Pluto TV Mystery
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-mystery.m3u8
+#EXTINF:-1 tvg-id="PlutoTVNature.de@DACH" tvg-logo="https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png" group-title="Switzerland",Pluto TV Nature
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-nature.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de@DACH" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png" group-title="Switzerland",Pluto TV Polizeiserien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-polizeiserien.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSerie.de@DACH" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png" group-title="Switzerland",Pluto TV Serie
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-serie.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSitcoms.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d767ab2b456c8cf265ce921/colorLogoPNG.png" group-title="Switzerland",Pluto TV Sitcoms
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-sitcoms.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSpace.de@DACH" tvg-logo="https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoPNG.png" group-title="Switzerland",Pluto TV Space (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-space-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStarTrek.de@DACH" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" group-title="Switzerland",Pluto TV Star Trek (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-star-trek-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de@DACH" tvg-logo="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/colorLogoPNG_1770896970638.png" group-title="Switzerland",Pluto TV Star Trek: Animation
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-star-trek-animation.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWestern.de@DACH" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="Switzerland",Pluto TV Western
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWesternSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png" group-title="Switzerland",Pluto TV Western Serien
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-serien.m3u8
+#EXTINF:-1 tvg-id="Radio3i.ch@SD" tvg-logo="https://i.imgur.com/0Kmh49G.png" group-title="Switzerland",Radio 3i (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-3i.m3u8
+#EXTINF:-1 tvg-id="RADIODISCOuntTV.ch@SD" tvg-logo="https://i.imgur.com/ScNYMmx.png" group-title="Switzerland",RADIO DISCOunt TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-discount-tv.m3u8
+#EXTINF:-1 tvg-id="RakutenTVFamilyMovies.es@Switzerland" tvg-logo="https://i.imgur.com/Meew6eX.png" group-title="Switzerland",Rakuten TV Family Movies Switzerland (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rakuten-tv-family-movies-switzerland.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Switzerland",Red Bull TV DE (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/red-bull-tv-de.m3u8
+#EXTINF:-1 tvg-id="RhoneTV.ch@SD" tvg-logo="https://i.imgur.com/YyXJaBN.png" group-title="Switzerland",Rhone TV (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rhone-tv.m3u8
+#EXTINF:-1 tvg-id="RTFrance.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png" group-title="Switzerland",RT France (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rt-france.m3u8
+#EXTINF:-1 tvg-id="RTL9.lu@SD" tvg-logo="https://i.imgur.com/nFqjVNW.png" group-title="Switzerland",RTL9 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl9.m3u8
+#EXTINF:-1 tvg-id="RTLZwei.de@Schweiz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="Switzerland",RTL Zwei Schweiz (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-zwei-schweiz.m3u8
+#EXTINF:-1 tvg-id="RTLup.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" group-title="Switzerland",RTLup (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtlup.m3u8
+#EXTINF:-1 tvg-id="RTS1.ch@SD" tvg-logo="https://i.imgur.com/OP5lHv9.png" group-title="Switzerland",RTS 1 (Switzerland) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rts-1-switzerland.m3u8
+#EXTINF:-1 tvg-id="RTSInfo.ch@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/switzerland/rts-info-ch.png" group-title="Switzerland",RTS Info (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rts-info.m3u8
+#EXTINF:-1 tvg-id="RTVPendimi.ch@SD" tvg-logo="https://i.ibb.co/tD48GMD/RTV-Pendimi.png" group-title="Switzerland",RTV Pendimi (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtv-pendimi.m3u8
+#EXTINF:-1 tvg-id="SabrinaTotalverhext.de@DACH" tvg-logo="https://images.pluto.tv/channels/622f40c901d4b70007ad7609/colorLogoPNG.png" group-title="Switzerland",Sabrina: Total verhext!
+https://echo-tv.mehmetbahar196842.workers.dev/sabrina-total-verhext.m3u8
+#EXTINF:-1 tvg-id="ScreamIN.fr@SD" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="Switzerland",ScreamIN (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/screamin.m3u8
+#EXTINF:-1 tvg-id="SivanTV.ch@SD" tvg-logo="https://i.ibb.co/b3HG9wm/Logo-site.png" group-title="Switzerland",Sivan TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sivan-tv.m3u8
+#EXTINF:-1 tvg-id="SouthParkButtersCollection.de@DACH" tvg-logo="https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png" group-title="Switzerland",South Park: Butters Collection (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/south-park-butters-collection-germany.m3u8
+#EXTINF:-1 tvg-id="SouthParkOriginalVersion.de@DACH" tvg-logo="https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png" group-title="Switzerland",South Park: Original Version
+https://echo-tv.mehmetbahar196842.workers.dev/south-park-original-version.m3u8
+#EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoPNG.png" group-title="Switzerland",SpongeBob Schwammkopf (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/spongebob-schwammkopf.m3u8
+#EXTINF:-1 tvg-id="SRFinfo.ch@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png" group-title="Switzerland",SRF info (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/srf-info.m3u8
+#EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de@DACH" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" group-title="Switzerland",Star Trek: The Original Series (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/star-trek-the-original-series-germany.m3u8
+#EXTINF:-1 tvg-id="TakeshisCastle.de@DACH" tvg-logo="https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoPNG.png" group-title="Switzerland",Takeshi's Castle
+https://echo-tv.mehmetbahar196842.workers.dev/takeshi-s-castle.m3u8
+#EXTINF:-1 tvg-id="TeleM1.ch@SD" tvg-logo="https://i.imgur.com/oFiixzK.png" group-title="Switzerland",Tele M1 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tele-m1.m3u8
+#EXTINF:-1 tvg-id="Telenova.it@SD" tvg-logo="https://i.imgur.com/lo9OiWg.png" group-title="Switzerland",Telenova (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telenova.m3u8
+#EXTINF:-1 tvg-id="TeleTicino.ch@SD" tvg-logo="https://i.imgur.com/u6dLKa9.png" group-title="Switzerland",TeleTicino (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/teleticino.m3u8
+#EXTINF:-1 tvg-id="TeleZuri.ch@SD" tvg-logo="https://i.imgur.com/f8kzNT1.png" group-title="Switzerland",TeleZuri (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telezuri.m3u8
+#EXTINF:-1 tvg-id="TerraMaterWILD.de@German" tvg-logo="https://i.imgur.com/EbMK3Ph.png" group-title="Switzerland",Terra Mater WILD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/terra-mater-wild.m3u8
+#EXTINF:-1 tvg-id="TheLWordWennFrauenlieben.de@DACH" tvg-logo="https://images.pluto.tv/channels/68d2759a59fd82da3226492d/colorLogoPNG_1769617985920.png" group-title="Switzerland",The L Word – Wenn Frauen lieben
+https://echo-tv.mehmetbahar196842.workers.dev/the-l-word-wenn-frauen-lieben.m3u8
+#EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD" tvg-logo="https://i.imgur.com/WmRbudc.png" group-title="Switzerland",TV5Monde France Belgium Switzerland Monaco (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv5monde-france-belgium-switzerland-monaco.m3u8
+#EXTINF:-1 tvg-id="TVM3.ch@SD" tvg-logo="https://i.imgur.com/zNJlFMg.png" group-title="Switzerland",TVM 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvm-3.m3u8
+#EXTINF:-1 tvg-id="WaterBear.ch@SD" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" group-title="Switzerland",WaterBear (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/waterbear.m3u8
+#EXTINF:-1 tvg-id="ZeeOne.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="Switzerland",Zee One French (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zee-one-french.m3u8
+#EXTINF:-1 tvg-id="ZeeOne.uk@German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="Switzerland",Zee One German (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zee-one-german.m3u8

@@ -1,0 +1,256 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AELatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Ecuador",A&E Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/a-e-latin-america.m3u8
+#EXTINF:-1 tvg-id="Asomavision.ec@SD" tvg-logo="https://i.imgur.com/VqwyCV1.png" group-title="Ecuador",Asomavision (614p)
+https://echo-tv.mehmetbahar196842.workers.dev/asomavision.m3u8
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Ecuador",AXN Latin America Andes (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/axn-latin-america-andes.m3u8
+#EXTINF:-1 tvg-id="BacanTeVeo.ec@SD" tvg-logo="https://i.imgur.com/m1LK6rY.png" group-title="Ecuador",Bacan Te Veo (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/bacan-te-veo.m3u8
+#EXTINF:-1 tvg-id="CanalSur.ec@SD" tvg-logo="https://i.imgur.com/LMoIpU2.jpg" group-title="Ecuador",Canal Sur (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-sur.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Ecuador",Cartoon Network Latin America South Pacific (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-latin-america-south-pacific.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Ecuador",Cinecanal (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cinecanal.m3u8
+#EXTINF:-1 tvg-id="CiracuTV.ec@SD" tvg-logo="https://i.imgur.com/mkf2TJ6.png" group-title="Ecuador",Ciracu TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ciracu-tv.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Ecuador",Comedy Central Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-latin-america.m3u8
+#EXTINF:-1 tvg-id="CuriquingueTV.ec@SD" tvg-logo="https://i.imgur.com/oukGx28.png" group-title="Ecuador",Curiquingue TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/curiquingue-tv.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Ecuador",Discovery Channel Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-channel-latin-america.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Ecuador",Disney Channel Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@PanregionalHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Ecuador",Disney Channel Latin America PanregionalHD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america-panregionalhd.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Ecuador",Disney Channel Latin America South
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america-south.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Ecuador",Disney Jr. Latin America South (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-south.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@SouthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Ecuador",Disney Jr. Latin America South HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-south-hd.m3u8
+#EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Ecuador",DSports (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dsports.m3u8
+#EXTINF:-1 tvg-id="DuendeTv.ec@SD" tvg-logo="https://i.imgur.com/6125FPV.jpg" group-title="Ecuador",Duende Tv (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/duende-tv.m3u8
+#EXTINF:-1 tvg-id="DuranTV.ec@SD" tvg-logo="https://i.imgur.com/8k8DsBL.png" group-title="Ecuador",Duran TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/duran-tv.m3u8
+#EXTINF:-1 tvg-id="EcotelTV.ec@SD" tvg-logo="https://i.imgur.com/pVlZUSV.png" group-title="Ecuador",Ecotel TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ecotel-tv.m3u8
+#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" tvg-logo="https://i.imgur.com/tnFZY5O.png" group-title="Ecuador",Ecua Stereo Radio TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ecua-stereo-radio-tv.m3u8
+#EXTINF:-1 tvg-id="EcuadorTV.ec@SD" tvg-logo="https://i.imgur.com/hj6EYwe.png" group-title="Ecuador",Ecuador TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ecuador-tv.m3u8
+#EXTINF:-1 tvg-id="Ecuavisa.ec@Quito" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador",Ecuavisa (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ecuavisa.m3u8
+#EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador",Ecuavisa Guayaquil (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ecuavisa-guayaquil.m3u8
+#EXTINF:-1 tvg-id="EducaTV.ec@SD" tvg-logo="https://i.imgur.com/nDRVsIc.png" group-title="Ecuador",Educa TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/educa-tv.m3u8
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Ecuador",El Canal del Futbol (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/el-canal-del-futbol.m3u8
+#EXTINF:-1 tvg-id="ElSolNetworkTV.ec@SD" tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="Ecuador",El Sol Network TV
+https://echo-tv.mehmetbahar196842.workers.dev/el-sol-network-tv.m3u8
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Ecuador",ESPN 3 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/espn-3-latin-america.m3u8
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Ecuador",ESPN 4 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/espn-4-latin-america.m3u8
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Ecuador",ESPN 5 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-5-latin-america.m3u8
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Ecuador",ESPN 6 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-6-latin-america.m3u8
+#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" group-title="Ecuador",ESPN 7 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-7-latin-america.m3u8
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Ecuador",ESPN Latin America Colombia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-latin-america-colombia.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Ecuador",Food Network Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/food-network-latin-america.m3u8
+#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Ecuador",FX Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fx-latin-america.m3u8
+#EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" group-title="Ecuador",Gamavision (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/gamavision.m3u8
+#EXTINF:-1 tvg-id="GaviotaTV.ec@SD" tvg-logo="https://i.imgur.com/1vlZA6O.png" group-title="Ecuador",Gaviota TV [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/gaviota-tv.m3u8
+#EXTINF:-1 tvg-id="GM7Digital.ec@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3708-294x165-FFFFFF.jpg" group-title="Ecuador",GM7 Digital [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/gm7-digital.m3u8
+#EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-logo="https://i.imgur.com/koMQZNX.png" group-title="Ecuador",Hechos Ecuador (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/hechos-ecuador.m3u8
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Ecuador",HGTV Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hgtv-latin-america.m3u8
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Ecuador",History 2 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/history-2-latin-america.m3u8
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Ecuador",History Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/history-latin-america.m3u8
+#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/i0Qexxd.png" group-title="Ecuador",Hola! TV Latin America (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/hola-tv-latin-america.m3u8
+#EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-logo="https://i.imgur.com/TyckDSV.png" group-title="Ecuador",IeanJesus Ecuador (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ieanjesus-ecuador.m3u8
+#EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-logo="https://i.imgur.com/1nHxdkR.png" group-title="Ecuador",Infinita TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/infinita-tv.m3u8
+#EXTINF:-1 tvg-id="IntiTV.ec@SD" tvg-logo="https://i.imgur.com/2WirGqb.png" group-title="Ecuador",Inti TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/inti-tv.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Ecuador",Investigation Discovery Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/investigation-discovery-latin-america.m3u8
+#EXTINF:-1 tvg-id="LaPerlaRadioTV.ec@SD" tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="Ecuador",La Perla Radio TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/la-perla-radio-tv.m3u8
+#EXTINF:-1 tvg-id="LatacungaTV.ec@SD" tvg-logo="https://i.imgur.com/YjgYYH3.png" group-title="Ecuador",LatacungaTV (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/latacungatv.m3u8
+#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Ecuador",Lifetime Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lifetime-latin-america.m3u8
+#EXTINF:-1 tvg-id="LoretoTV.ec@SD" tvg-logo="https://i.imgur.com/3qGSAT3.png" group-title="Ecuador",Loreto TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/loreto-tv.m3u8
+#EXTINF:-1 tvg-id="MagicaTv.ec@SD" tvg-logo="https://magicatv.com/magicatv-logo-512.png" group-title="Ecuador",Magica Tv (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/magica-tv.m3u8
+#EXTINF:-1 tvg-id="MajestadTelevision.ec@SD" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="Ecuador",Majestad Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/majestad-television.m3u8
+#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="Ecuador",MakroDigital Television (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/makrodigital-television.m3u8
+#EXTINF:-1 tvg-id="Manavision.ec@SD" tvg-logo="https://i.imgur.com/mZkW342.png" group-title="Ecuador",Manavision (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/manavision.m3u8
+#EXTINF:-1 tvg-id="MarcaTV.ec@SD" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg" group-title="Ecuador",Marca TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/marca-tv.m3u8
+#EXTINF:-1 tvg-id="MarioPintoTV.ec@SD" tvg-logo="https://i.imgur.com/9rU6yWo.jpg" group-title="Ecuador",Mario Pinto TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/mario-pinto-tv.m3u8
+#EXTINF:-1 tvg-id="MaxivisionCanal8.ec@SD" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg" group-title="Ecuador",Maxivision Canal 8 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/maxivision-canal-8.m3u8
+#EXTINF:-1 tvg-id="MelRadioTV.ec@SD" tvg-logo="https://i.imgur.com/uu8Clh2.png" group-title="Ecuador",Mel Radio TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/mel-radio-tv.m3u8
+#EXTINF:-1 tvg-id="MetropoliMediosTV.ec@SD" tvg-logo="https://i.imgur.com/yID5T2S.jpg" group-title="Ecuador",Metropoli Medios TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/metropoli-medios-tv.m3u8
+#EXTINF:-1 tvg-id="MileniumTvi.ec@SD" tvg-logo="https://i.imgur.com/5aj9LXp.jpeg" group-title="Ecuador",Milenium Tvi (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/milenium-tvi.m3u8
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Ecuador",MTV Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-latin-america.m3u8
+#EXTINF:-1 tvg-id="MulticanalCatamayo.ec@SD" tvg-logo="https://i.imgur.com/IHKBGmu.png" group-title="Ecuador",Multicanal Catamayo (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/multicanal-catamayo.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Ecuador",National Geographic Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-latin-america.m3u8
+#EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Ecuador",Nick Jr. Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-latin-america.m3u8
+#EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Ecuador",Nickelodeon Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-latin-america.m3u8
+#EXTINF:-1 tvg-id="Nortvision.ec@SD" tvg-logo="https://i.imgur.com/MLzcPgT.jpg" group-title="Ecuador",Nortvision (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nortvision.m3u8
+#EXTINF:-1 tvg-id="NukaTV.ec@SD" tvg-logo="https://i.imgur.com/4r2Ycju.png" group-title="Ecuador",Nuka TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/nuka-tv.m3u8
+#EXTINF:-1 tvg-id="OromarTV.ec@SD" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="Ecuador",Oromar TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/oromar-tv.m3u8
+#EXTINF:-1 tvg-id="OromarTVPlus.ec@SD" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="Ecuador",Oromar TV+ (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/oromar-tv-2.m3u8
+#EXTINF:-1 tvg-id="PlanetaChannel.ec@SD" tvg-logo="https://i.imgur.com/XyBKaXI.png" group-title="Ecuador",Planeta Channel [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/planeta-channel.m3u8
+#EXTINF:-1 tvg-id="PlusTV.ec@SD" tvg-logo="https://i.imgur.com/TZqOINg.png" group-title="Ecuador",Plus TV (Ecuador) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/plus-tv-ecuador.m3u8
+#EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-logo="https://i.imgur.com/CYldC2R.png" group-title="Ecuador",Puruwa TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/puruwa-tv.m3u8
+#EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD" tvg-logo="https://i.imgur.com/N00aS3x.png" group-title="Ecuador",Radio Alegria 98.5 FM
+https://echo-tv.mehmetbahar196842.workers.dev/radio-alegria-98-5-fm.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoGuayaquil.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="Ecuador",Radio America Estereo Guayaquil (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-america-estereo-guayaquil.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoIbarra.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="Ecuador",Radio America Estereo Ibarra (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-america-estereo-ibarra.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoQuito.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="Ecuador",Radio America Estereo Quito (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-america-estereo-quito.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoTulcan.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="Ecuador",Radio America Estereo Tulcan (614p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-america-estereo-tulcan.m3u8
+#EXTINF:-1 tvg-id="RadioAntenaUnoCuenca.ec@SD" tvg-logo="https://i.imgur.com/PCN6iZJ.png" group-title="Ecuador",Radio Antena Uno Cuenca (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-antena-uno-cuenca.m3u8
+#EXTINF:-1 tvg-id="RadioBonita1067FMLaMana.ec@SD" tvg-logo="https://i.imgur.com/IvZtqyz.png" group-title="Ecuador",Radio Bonita 106.7 FM La Mana (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-bonita-106-7-fm-la-mana.m3u8
+#EXTINF:-1 tvg-id="RadioCuencaEstereo.ec@SD" tvg-logo="https://i.imgur.com/qZzSOeU.png" group-title="Ecuador",Radio Cuenca Estereo (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-cuenca-estereo.m3u8
+#EXTINF:-1 tvg-id="RadioFantastica989FMTulcan.ec@SD" tvg-logo="https://i.imgur.com/mpcIbrH.jpg" group-title="Ecuador",Radio Fantastica 98.9 FM Tulcan (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-fantastica-98-9-fm-tulcan.m3u8
+#EXTINF:-1 tvg-id="RadioFMMundoQuito.ec@SD" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="Ecuador",Radio FM Mundo Quito (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-fm-mundo-quito.m3u8
+#EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec@SD" tvg-logo="https://i.imgur.com/19FN4Lp.png" group-title="Ecuador",Radio La Nueva 97.7 FM Tulcan (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-la-nueva-97-7-fm-tulcan.m3u8
+#EXTINF:-1 tvg-id="RadioOnlineEC.ec@SD" tvg-logo="https://i.imgur.com/mZUtvkW.png" group-title="Ecuador",Radio Online EC (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-online-ec.m3u8
+#EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec@SD" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="Ecuador",Radio Punto Rojo 89.7 FM Guayaquil (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-punto-rojo-89-7-fm-guayaquil.m3u8
+#EXTINF:-1 tvg-id="RadioRocafuerteTV.ec@SD" tvg-logo="https://i.imgur.com/GPoIN7H.png" group-title="Ecuador",Radio Rocafuerte TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-rocafuerte-tv.m3u8
+#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Ecuador",RCN Mas (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rcn-mas.m3u8
+#EXTINF:-1 tvg-id="RedTVEVentanas.ec@SD" tvg-logo="https://i.imgur.com/Pzf2ZAW.png" group-title="Ecuador",Red TVE Ventanas (432p)
+https://echo-tv.mehmetbahar196842.workers.dev/red-tve-ventanas.m3u8
+#EXTINF:-1 tvg-id="REYTVCanal39.ec@HD" tvg-logo="https://i.imgur.com/Vsa29Jx.jpeg" group-title="Ecuador",REY TV Canal 39 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rey-tv-canal-39.m3u8
+#EXTINF:-1 tvg-id="RTRTV.ec@SD" tvg-logo="https://i.imgur.com/dvP2yqB.png" group-title="Ecuador",RTRTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtrtv.m3u8
+#EXTINF:-1 tvg-id="RTS.ec@SD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="Ecuador",RTS (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rts.m3u8
+#EXTINF:-1 tvg-id="RTU.ec@SD" tvg-logo="https://i.imgur.com/1OWvMP4.png" group-title="Ecuador",RTU (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtu.m3u8
+#EXTINF:-1 tvg-id="RTV.ec@SD" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="Ecuador",RTV (Ecuador) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rtv-ecuador.m3u8
+#EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-logo="https://i.imgur.com/HWHeqWY.png" group-title="Ecuador",Sono Onda TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/sono-onda-tv.m3u8
+#EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-logo="https://i.imgur.com/W5eOKif.png" group-title="Ecuador",Sonovision (614p)
+https://echo-tv.mehmetbahar196842.workers.dev/sonovision.m3u8
+#EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Ecuador",Space (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/space.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Ecuador",Star Channel Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america.m3u8
+#EXTINF:-1 tvg-id="StudioPlusTV.ec@HD" tvg-logo="https://carjocosa.space/studio/logo.png" group-title="Ecuador",Studio + TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/studio-tv.m3u8
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Ecuador",Studio Universal Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/studio-universal-latin-america.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-logo="https://i.imgur.com/okK02EN.png" group-title="Ecuador",TC Television (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tc-television.m3u8
+#EXTINF:-1 tvg-id="Teleamazonas.ec@Quito" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" group-title="Ecuador",Teleamazonas (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/teleamazonas.m3u8
+#EXTINF:-1 tvg-id="Telemar.ec@SD" tvg-logo="https://i.imgur.com/0vX9oJF.png" group-title="Ecuador",Telemar (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemar.m3u8
+#EXTINF:-1 tvg-id="Telerama.ec@SD" tvg-logo="https://i.imgur.com/whIRrjo.png" group-title="Ecuador",Telerama (240p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telerama.m3u8
+#EXTINF:-1 tvg-id="Telesucesos.ec@SD" tvg-logo="https://i.imgur.com/D1BBTv8.png" http-referrer="https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD" group-title="Ecuador",Telesucesos (720p) [Not 24/7]
+#EXTVLCOPT:http-referrer=https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD
+https://echo-tv.mehmetbahar196842.workers.dev/telesucesos.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Ecuador",TLC Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tlc-latin-america.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Ecuador",TNT Latin America Pacific (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america-pacific.m3u8
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="Ecuador",TNT Series Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america.m3u8
+#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Ecuador",Tooncast (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tooncast.m3u8
+#EXTINF:-1 tvg-id="TVColorCanal36.ec@SD" tvg-logo="https://i.imgur.com/QJW6khK.jpg" group-title="Ecuador",TV Color Canal 36 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-color-canal-36.m3u8
+#EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" group-title="Ecuador",TV Legislativa (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-legislativa.m3u8
+#EXTINF:-1 tvg-id="TVUniversalEcuador.ec@SD" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="Ecuador",TV Universal Ecuador (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-universal-ecuador.m3u8
+#EXTINF:-1 tvg-id="TVC.ec@SD" tvg-logo="https://i.imgur.com/zhdIwlm.png" group-title="Ecuador",TVC (Ecuador) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvc-ecuador.m3u8
+#EXTINF:-1 tvg-id="TvOro.ec@SD" tvg-logo="https://i.imgur.com/9d02qUU.jpeg" group-title="Ecuador",TvOro (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvoro.m3u8
+#EXTINF:-1 tvg-id="UCSGTV.ec@SD" tvg-logo="https://i.imgur.com/ligysaM.jpg" group-title="Ecuador",UCSG TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ucsg-tv.m3u8
+#EXTINF:-1 tvg-id="UEBITVOnline.ec@SD" tvg-logo="https://i.imgur.com/Tf0BF2q.jpg" group-title="Ecuador",UEBI TV Online (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/uebi-tv-online.m3u8
+#EXTINF:-1 tvg-id="UNIANDESTV.ec@SD" tvg-logo="https://i.imgur.com/1rluyB7.png" group-title="Ecuador",UNIANDES TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/uniandes-tv.m3u8
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" group-title="Ecuador",Universal TV Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/universal-tv-latin-america.m3u8
+#EXTINF:-1 tvg-id="UnsionTV.ec@SD" tvg-logo="https://i.imgur.com/HQGBqGU.png" group-title="Ecuador",Unsion TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/unsion-tv.m3u8
+#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Ecuador",USA Network Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/usa-network-latin-america.m3u8
+#EXTINF:-1 tvg-id="UTV.ec@SD" tvg-logo="https://i.imgur.com/KcdrOFh.jpg" group-title="Ecuador",UTV (Ecuador) (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/utv-ecuador.m3u8
+#EXTINF:-1 tvg-id="VosyTV.ec@SD" tvg-logo="https://i.imgur.com/294FDCB.png" group-title="Ecuador",Vos y TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/vos-y-tv.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Ecuador",Warner Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/warner-channel.m3u8
+#EXTINF:-1 tvg-id="WuanPlus.ec@SD" tvg-logo="https://i.imgur.com/pJNx1za.png" group-title="Ecuador",Wuan+
+https://echo-tv.mehmetbahar196842.workers.dev/wuan.m3u8
+#EXTINF:-1 tvg-id="ZaracayTV.ec@SD" tvg-logo="https://i.imgur.com/6q0Gp9R.png" group-title="Ecuador",Zaracay TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/zaracay-tv.m3u8

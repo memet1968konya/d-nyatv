@@ -1,0 +1,14 @@
+{
+ "4-afghanistan": "https://4afghls.persiana.live/hls/stream.m3u8",
+ "4-fun-kids": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
+ "4-fun-tv": "https://stream.4fun.tv:8888/hls/4f.m3u8",
+ "4-music": "https://musichls.persiana.live/hls/stream.m3u8",
+ "48-hours": "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8",
+ "48-hours-ca": "https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8",
+ "4dmas-noticias-tv": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
+ "4e": "http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8",
+ "4kids-tv": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+ "4kurd": "https://4kuhls.persiana.live/hls/stream.m3u8",
+ "4tv-news": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
+ "4u-tv": "https://hls.4utv.live/hls/stream.m3u8"
+}

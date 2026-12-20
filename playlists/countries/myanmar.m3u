@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="5Plus.mm@SD" tvg-logo="https://i.imgur.com/4EHL2mH.png" group-title="Myanmar",5 Plus (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/5-plus.m3u8
+#EXTINF:-1 tvg-id="Channel9.mm@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6e/Channel_9_Myanmar_Logo.jpg" group-title="Myanmar",Channel 9 (Myanmar) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/channel-9-myanmar.m3u8
+#EXTINF:-1 tvg-id="ChannelK.mm@SD" tvg-logo="https://i.imgur.com/6PqxuhF.png" group-title="Myanmar",Channel K (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/channel-k.m3u8
+#EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-logo="https://i.imgur.com/VdezHOv.png" group-title="Myanmar",DVB TV (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/dvb-tv.m3u8
+#EXTINF:-1 tvg-id="FortuneTV.mm@SD" tvg-logo="https://i.imgur.com/MM5evnD.png" group-title="Myanmar",Fortune TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fortune-tv.m3u8
+#EXTINF:-1 tvg-id="HluttawSD.mm@SD" tvg-logo="https://i.imgur.com/Gffq8ks.png" group-title="Myanmar",Hluttaw S & D
+https://echo-tv.mehmetbahar196842.workers.dev/hluttaw-s-d.m3u8
+#EXTINF:-1 tvg-id="MEntertainmentChannel.mm@SD" tvg-logo="https://i.imgur.com/6PcdTZ2.png" group-title="Myanmar",M Entertainment Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/m-entertainment-channel.m3u8
+#EXTINF:-1 tvg-id="MRTV.mm@SD" tvg-logo="https://i.imgur.com/uyv7oJH.png" group-title="Myanmar",MRTV
+https://echo-tv.mehmetbahar196842.workers.dev/mrtv.m3u8
+#EXTINF:-1 tvg-id="MRTVEntertainment.mm@SD" tvg-logo="https://i.imgur.com/c9q6oT0.png" group-title="Myanmar",MRTV Entertainment
+https://echo-tv.mehmetbahar196842.workers.dev/mrtv-entertainment.m3u8
+#EXTINF:-1 tvg-id="MRTVFarmer.mm@SD" tvg-logo="https://i.imgur.com/f4PWvrW.jpg" group-title="Myanmar",MRTV Farmer
+https://echo-tv.mehmetbahar196842.workers.dev/mrtv-farmer.m3u8
+#EXTINF:-1 tvg-id="MRTVNews.mm@SD" tvg-logo="https://i.imgur.com/5eK8Bc4.png" group-title="Myanmar",MRTV News
+https://echo-tv.mehmetbahar196842.workers.dev/mrtv-news.m3u8
+#EXTINF:-1 tvg-id="MRTVNRC.mm@SD" tvg-logo="https://i.imgur.com/5aLFslk.jpg" group-title="Myanmar",MRTV NRC
+https://echo-tv.mehmetbahar196842.workers.dev/mrtv-nrc.m3u8
+#EXTINF:-1 tvg-id="MRTVSports.mm@SD" tvg-logo="https://i.imgur.com/cFTR4kC.png" group-title="Myanmar",MRTV Sports [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/mrtv-sports.m3u8
+#EXTINF:-1 tvg-id="MWD.mm@SD" tvg-logo="https://i.imgur.com/zyTQG9F.png" group-title="Myanmar",MWD (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/mwd.m3u8
+#EXTINF:-1 tvg-id="MWDDocumentary.mm@SD" tvg-logo="https://i.imgur.com/4XV7cjU.png" group-title="Myanmar",MWD Documentary [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/mwd-documentary.m3u8
+#EXTINF:-1 tvg-id="MWDMovies.mm@SD" tvg-logo="https://i.imgur.com/5KRsqeF.png" group-title="Myanmar",MWD Movies [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/mwd-movies.m3u8
+#EXTINF:-1 tvg-id="MWDVariety.mm@SD" tvg-logo="https://i.imgur.com/wb3Ku8X.png" group-title="Myanmar",MWD Variety (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/mwd-variety.m3u8
+#EXTINF:-1 tvg-id="UniTV.mm@SD" tvg-logo="https://admin.unitvmm.com/storage/images/channels/01KZND8DJVF4FBDKRQRXVN3KXP.png" group-title="Myanmar",Uni TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/uni-tv.m3u8

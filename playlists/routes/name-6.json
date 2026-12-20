@@ -1,0 +1,8 @@
+{
+ "6-tv-gorlovka": "http://91.214.48.158:4022/udp/224.2.2.4:10000",
+ "6-tv-telugu": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
+ "6-wise-tv": "https://edge.enhdtv.com/8150/index.m3u8",
+ "60-days-in-by-a-e": "https://jmp2.uk/stvp-USBD42000073E",
+ "6pr": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
+ "6ter": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8"
+}

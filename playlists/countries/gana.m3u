@@ -1,0 +1,28 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AdinkraTV.gh@SD" tvg-logo="https://i.imgur.com/uwuSXJ8.png" group-title="Ghana",Adinkra TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/adinkra-tv.m3u8
+#EXTINF:-1 tvg-id="AmenuveveTV.gh@SD" tvg-logo="https://i.imgur.com/dnnwFvd.png" group-title="Ghana",Amenuveve TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/amenuveve-tv.m3u8
+#EXTINF:-1 tvg-id="APTV.gh@SD" tvg-logo="https://i.imgur.com/Oky18bX.png" group-title="Ghana",AP TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ap-tv.m3u8
+#EXTINF:-1 tvg-id="GTV.gh@SD" tvg-logo="https://i.imgur.com/5cFLWKO.png" http-referrer="https://liveghanatv.com/" group-title="Ghana",GTV (Ghana) (540p)
+#EXTVLCOPT:http-referrer=https://liveghanatv.com/
+https://echo-tv.mehmetbahar196842.workers.dev/gtv-ghana.m3u8
+#EXTINF:-1 tvg-id="Hope4LifeTV.us@SD" tvg-logo="https://i.imgur.com/p24tAjs.jpg" group-title="Ghana",Hope4Life TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/hope4life-tv.m3u8
+#EXTINF:-1 tvg-id="HopeChannelGhana.gh@SD" tvg-logo="https://i.imgur.com/d1P9ekm.png" group-title="Ghana",Hope Channel Ghana (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/hope-channel-ghana.m3u8
+#EXTINF:-1 tvg-id="LixdofTV.gh@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Lixdof%20TV.jpeg" group-title="Ghana",Lixdof TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/lixdof-tv.m3u8
+#EXTINF:-1 tvg-id="MOGPATV.gh@SD" tvg-logo="https://i.imgur.com/34PmVAq.png" group-title="Ghana",MOGPA TV
+https://echo-tv.mehmetbahar196842.workers.dev/mogpa-tv.m3u8
+#EXTINF:-1 tvg-id="MOGPATVPlus.gh@SD" tvg-logo="https://i.imgur.com/0YLSM3R.png" group-title="Ghana",MOGPA TV Plus
+https://echo-tv.mehmetbahar196842.workers.dev/mogpa-tv-plus.m3u8
+#EXTINF:-1 tvg-id="OTV.gh@SD" tvg-logo="https://pbs.twimg.com/profile_images/1034118312437919744/emeWo-ag_400x400.jpg" group-title="Ghana",OTV (Ghana) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/otv-ghana.m3u8
+#EXTINF:-1 tvg-id="PentTV.gh@SD" tvg-logo="https://i.imgur.com/Jw6d3dR.png" group-title="Ghana",Pent TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/pent-tv.m3u8
+#EXTINF:-1 tvg-id="ResurrectionTV.gh@SD" tvg-logo="https://i.imgur.com/IncyJW8.png" group-title="Ghana",Resurrection TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/resurrection-tv.m3u8
+#EXTINF:-1 tvg-id="TV3.gh@SD" tvg-logo="https://i.imgur.com/8t967Hq.png" group-title="Ghana",TV3 (Ghana) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv3-ghana.m3u8

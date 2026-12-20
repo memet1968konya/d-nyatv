@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AdriaMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/QoDpnKg.png" group-title="Slovenia",Adria Music Television
+https://echo-tv.mehmetbahar196842.workers.dev/adria-music-television.m3u8
+#EXTINF:-1 tvg-id="ArenaSport1Premium.si@SD" tvg-logo="https://i.imgur.com/csv6YsL.png" group-title="Slovenia",Arena Sport 1 Premium
+https://echo-tv.mehmetbahar196842.workers.dev/arena-sport-1-premium.m3u8
+#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="Slovenia",AXN Spin (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/axn-spin.m3u8
+#EXTINF:-1 tvg-id="Cinemax2CentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" group-title="Slovenia",Cinemax 2 Central Europe
+https://echo-tv.mehmetbahar196842.workers.dev/cinemax-2-central-europe.m3u8
+#EXTINF:-1 tvg-id="CinemaxCentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Slovenia",Cinemax Central Europe
+https://echo-tv.mehmetbahar196842.workers.dev/cinemax-central-europe.m3u8
+#EXTINF:-1 tvg-id="ExodusTV.si@SD" tvg-logo="https://i.imgur.com/WKr5ncQ.png" group-title="Slovenia",Exodus TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/exodus-tv.m3u8
+#EXTINF:-1 tvg-id="FolxSlovenija.si@SD" tvg-logo="https://i.imgur.com/RK1IASU.png" group-title="Slovenia",Folx Slovenija
+https://echo-tv.mehmetbahar196842.workers.dev/folx-slovenija.m3u8
+#EXTINF:-1 tvg-id="History.si@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Slovenia",History (Slovenia) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/history-slovenia.m3u8
+#EXTINF:-1 tvg-id="KanalA.si@SD" tvg-logo="https://i.imgur.com/JHNpcqF.png" group-title="Slovenia",Kanal A
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-a.m3u8
+#EXTINF:-1 tvg-id="OneAdria.de@SD" tvg-logo="https://i.imgur.com/NYkMamU.png" group-title="Slovenia",One Adria
+https://echo-tv.mehmetbahar196842.workers.dev/one-adria.m3u8
+#EXTINF:-1 tvg-id="TelevizijaUrslja.si@SD" tvg-logo="https://i.imgur.com/PZwdXlN.png" group-title="Slovenia",Televizija Urslja (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/televizija-urslja.m3u8
+#EXTINF:-1 tvg-id="TrzicTV.si@SD" tvg-logo="https://i.imgur.com/VZiaoqz.png" group-title="Slovenia",Trzic TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/trzic-tv.m3u8
+#EXTINF:-1 tvg-id="TVSLO1.si@SD" tvg-logo="https://i.imgur.com/E3YmlxF.png" group-title="Slovenia",TV SLO 1
+https://echo-tv.mehmetbahar196842.workers.dev/tv-slo-1.m3u8
+#EXTINF:-1 tvg-id="TVSLO1.si@HD" tvg-logo="https://i.imgur.com/E3YmlxF.png" group-title="Slovenia",TV SLO 1 HD
+https://echo-tv.mehmetbahar196842.workers.dev/tv-slo-1-hd.m3u8
+#EXTINF:-1 tvg-id="TVSLO2.si@SD" tvg-logo="https://i.imgur.com/OPlzjjv.png" group-title="Slovenia",TV SLO 2
+https://echo-tv.mehmetbahar196842.workers.dev/tv-slo-2.m3u8
+#EXTINF:-1 tvg-id="TVSLO2.si@HD" tvg-logo="https://i.imgur.com/OPlzjjv.png" group-title="Slovenia",TV SLO 2 HD
+https://echo-tv.mehmetbahar196842.workers.dev/tv-slo-2-hd.m3u8
+#EXTINF:-1 tvg-id="TVSLO3.si@SD" tvg-logo="https://i.imgur.com/yPb2FKg.png" group-title="Slovenia",TV SLO 3
+https://echo-tv.mehmetbahar196842.workers.dev/tv-slo-3.m3u8
+#EXTINF:-1 tvg-id="TVVeseljakGolicaHD.si@SD" tvg-logo="https://i.imgur.com/49VrbSW.png" group-title="Slovenia",TV Veseljak Golica HD
+https://echo-tv.mehmetbahar196842.workers.dev/tv-veseljak-golica-hd.m3u8

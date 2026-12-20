@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AsianDrama.hk@SD" tvg-logo="https://i.imgur.com/wqtN7mH.png" group-title="Hong Kong",Asian Drama (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/asian-drama.m3u8
+#EXTINF:-1 tvg-id="BSTV.hk@SD" tvg-logo="https://i.imgur.com/GVYSSgm.png" group-title="Hong Kong",BSTV (Hong Kong) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/bstv-hong-kong.m3u8
+#EXTINF:-1 tvg-id="CelestialMovies.hk@SD" tvg-logo="https://i.imgur.com/Mb5ssnu.png" group-title="Hong Kong",Celestial Movies (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/celestial-movies.m3u8
+#EXTINF:-1 tvg-id="GoldenJade.hk@SD" tvg-logo="https://i.imgur.com/lPYxsUr.png" group-title="Hong Kong",Golden Jade (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/golden-jade.m3u8
+#EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk@SD" tvg-logo="https://i.imgur.com/jaIdkbz.png" group-title="Hong Kong",Hong Kong International Business Channel (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/hong-kong-international-business-channel.m3u8
+#EXTINF:-1 tvg-id="HOYInfotainment.hk@HD" tvg-logo="https://i.imgur.com/LNokYLQ.png" group-title="Hong Kong",HOY Infotainment (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/hoy-infotainment.m3u8
+#EXTINF:-1 tvg-id="HOYTV.hk@SD" tvg-logo="https://i.imgur.com/NfVZPTT.png" group-title="Hong Kong",HOY TV (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/hoy-tv.m3u8
+#EXTINF:-1 tvg-id="Jade.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="Hong Kong",Jade (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/jade.m3u8
+#EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-logo="https://i.imgur.com/laGiFM1.png" group-title="Hong Kong",Mei Ah Movie Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mei-ah-movie-channel.m3u8
+#EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="Hong Kong",Pet Club TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/pet-club-tv.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png" group-title="Hong Kong",Phoenix Chinese Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/phoenix-chinese-channel.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk@SD" tvg-logo="https://i.imgur.com/mt4h3VO.png" group-title="Hong Kong",Phoenix InfoNews Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/phoenix-infonews-channel.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="Hong Kong",RTHK TV 31 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rthk-tv-31.m3u8
+#EXTINF:-1 tvg-id="RTHKTV32.hk@SD" tvg-logo="https://i.imgur.com/MXLuUoU.png" group-title="Hong Kong",RTHK TV 32 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rthk-tv-32.m3u8
+#EXTINF:-1 tvg-id="RTHKTV33.hk@SD" tvg-logo="https://i.imgur.com/2MProun.png" group-title="Hong Kong",RTHK TV 33 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rthk-tv-33.m3u8
+#EXTINF:-1 tvg-id="RTHKTV34.hk@SD" tvg-logo="https://i.imgur.com/Kq5A6Qn.png" group-title="Hong Kong",RTHK TV 34 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rthk-tv-34.m3u8
+#EXTINF:-1 tvg-id="RTHKTV35.hk@HD" tvg-logo="https://i.imgur.com/FQmNKDS.png" group-title="Hong Kong",RTHK TV 35 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rthk-tv-35.m3u8
+#EXTINF:-1 tvg-id="ViuTV.hk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png" group-title="Hong Kong",ViuTV (1080i)
+https://echo-tv.mehmetbahar196842.workers.dev/viutv.m3u8

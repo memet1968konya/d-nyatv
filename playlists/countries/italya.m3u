@@ -1,0 +1,776 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="7Gold.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg" group-title="Italy",7 Gold (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/7-gold.m3u8
+#EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-logo="https://radio7note.com/img/favicon/android-icon-192x192.png" group-title="Italy",7 RadioVisione (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/7-radiovisione.m3u8
+#EXTINF:-1 tvg-id="12TVParma.it@SD" tvg-logo="https://i.imgur.com/mBYxWOg.png" group-title="Italy",12 TV Parma (540p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/12-tv-parma.m3u8
+#EXTINF:-1 tvg-id="16AnnieIncinta.de@IT" tvg-logo="https://images.pluto.tv/channels/60940a07d88ba90007b9cb71/colorLogoPNG.png" group-title="Italy",16 Anni e Incinta
+https://echo-tv.mehmetbahar196842.workers.dev/16-anni-e-incinta.m3u8
+#EXTINF:-1 tvg-id="20.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png" group-title="Italy",20 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/20.m3u8
+#EXTINF:-1 tvg-id="50Canale.it@SD" tvg-logo="https://i.imgur.com/D3OTRzf.png" group-title="Italy",50 Canale (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/50-canale.m3u8
+#EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" group-title="Italy",51 Radio TV (480p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/51-radio-tv.m3u8
+#EXTINF:-1 tvg-id="7080TV.it@SD" tvg-logo="https://i.imgur.com/y4kNV3Q.png" group-title="Italy",70-80 TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/70-80-tv.m3u8
+#EXTINF:-1 tvg-id="111TV.it@SD" tvg-logo="https://i.imgur.com/kVREx1Q.png" group-title="Italy",111 TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/111-tv.m3u8
+#EXTINF:-1 tvg-id="A2iTV.it@SD" tvg-logo="https://i.imgur.com/YlDFir7.jpg" group-title="Italy",A2i TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/a2i-tv.m3u8
+#EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="Italy",ACI Sport TV SD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/aci-sport-tv-sd.m3u8
+#EXTINF:-1 tvg-id="Adnkronos.it@SD" tvg-logo="https://i.imgur.com/mEoDAf1.png" group-title="Italy",Adnkronos (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/adnkronos.m3u8
+#EXTINF:-1 tvg-id="AlmaTV.it@SD" tvg-logo="https://i.imgur.com/MfFOnJp.png" group-title="Italy",Alma TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/alma-tv.m3u8
+#EXTINF:-1 tvg-id="AltoAdigeTV.it@SD" tvg-logo="https://i.imgur.com/yt7JJrn.png" group-title="Italy",AltoAdige TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/altoadige-tv.m3u8
+#EXTINF:-1 tvg-id="Andromeda.us@Italy" tvg-logo="https://i.imgur.com/6ot2lmd.png" group-title="Italy",Andromeda Italy (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/andromeda-italy.m3u8
+#EXTINF:-1 tvg-id="Antenna2TV.it@SD" tvg-logo="https://i.imgur.com/kNrzk3X.png" group-title="Italy",Antenna 2 TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/antenna-2-tv.m3u8
+#EXTINF:-1 tvg-id="AntennaSicilia.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png" group-title="Italy",Antenna Sicilia (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/antenna-sicilia.m3u8
+#EXTINF:-1 tvg-id="AntennaSud.it@SD" tvg-logo="https://i.imgur.com/Sf0bA4P.png" group-title="Italy",Antenna Sud (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/antenna-sud.m3u8
+#EXTINF:-1 tvg-id="AntennaSudExtra.it@SD" tvg-logo="https://i.imgur.com/kiCcHzc.png" group-title="Italy",Antenna Sud Extra (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/antenna-sud-extra.m3u8
+#EXTINF:-1 tvg-id="AntennaTre.it@SD" tvg-logo="" group-title="Italy",Antenna Tre (480p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/antenna-tre.m3u8
+#EXTINF:-1 tvg-id="AuroraArte.it@SD" tvg-logo="https://i.imgur.com/Y1Yq3iV.png" group-title="Italy",Aurora Arte (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/aurora-arte.m3u8
+#EXTINF:-1 tvg-id="AzzurraTV.it@SD" tvg-logo="https://i.imgur.com/qWIZNEc.png" group-title="Italy",Azzurra TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/azzurra-tv.m3u8
+#EXTINF:-1 tvg-id="BeJoykids.it@HD" tvg-logo="https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png" group-title="Italy",BeJoy.kids (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bejoy-kids.m3u8
+#EXTINF:-1 tvg-id="BergamoTV.it@SD" tvg-logo="https://i.imgur.com/Np3RaKv.png" group-title="Italy",Bergamo TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bergamo-tv.m3u8
+#EXTINF:-1 tvg-id="BikeChannel.it@HD" tvg-logo="https://i.imgur.com/WrNxg2k.png" group-title="Italy",Bike Channel HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bike-channel-hd.m3u8
+#EXTINF:-1 tvg-id="Boing.it@HD" tvg-logo="https://i.imgur.com/rabKj9i.png" group-title="Italy",Boing (Italy) HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/boing-italy-hd.m3u8
+#EXTINF:-1 tvg-id="BoingPlus.it@SD" tvg-logo="https://i.imgur.com/STbfHwE.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Boing Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/boing-plus.m3u8
+#EXTINF:-1 tvg-id="BomChannel.it@SD" tvg-logo="https://bomchannel.it/wp-content/uploads/2025/02/Tavola-disegno-1-768x432.png" group-title="Italy",Bom Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/bom-channel.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Italy",BTL TV (Netherlands) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="CacciaePesca.it@SD" tvg-logo="https://i.imgur.com/uZr0cXB.png" group-title="Italy",Caccia e Pesca (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/caccia-e-pesca.m3u8
+#EXTINF:-1 tvg-id="CafeTV24.it@SD" tvg-logo="https://i.imgur.com/SRFzjja.png" group-title="Italy",CafeTV24 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cafetv24.m3u8
+#EXTINF:-1 tvg-id="CalabriaTV.it@SD" tvg-logo="https://i.imgur.com/noTgJJp.png" group-title="Italy",Calabria TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/calabria-tv.m3u8
+#EXTINF:-1 tvg-id="CameradeiDeputati.it@SD" tvg-logo="https://i.imgur.com/hv4zi9N.png" group-title="Italy",Camera dei Deputati (240p)
+https://echo-tv.mehmetbahar196842.workers.dev/camera-dei-deputati.m3u8
+#EXTINF:-1 tvg-id="Canale2Altamura.it@SD" tvg-logo="https://i.imgur.com/7XXdN5T.png" group-title="Italy",Canale 2 Altamura (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canale-2-altamura.m3u8
+#EXTINF:-1 tvg-id="Canale5.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png" group-title="Italy",Canale 5 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canale-5.m3u8
+#EXTINF:-1 tvg-id="Canale5.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png" group-title="Italy",Canale 5 HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canale-5-hd.m3u8
+#EXTINF:-1 tvg-id="Canale7.it@SD" tvg-logo="https://canale7.tv/assets/front/img/fb_logo.jpg" group-title="Italy",Canale 7 (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/canale-7.m3u8
+#EXTINF:-1 tvg-id="Canale8.it@SD" tvg-logo="https://i.imgur.com/xwYmFgj.png" group-title="Italy",Canale 8 (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/canale-8.m3u8
+#EXTINF:-1 tvg-id="CanaleDieci.it@SD" tvg-logo="https://i.imgur.com/8Pay0Vv.png" group-title="Italy",Canale Dieci (540p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canale-dieci.m3u8
+#EXTINF:-1 tvg-id="CanaleItalia.it@SD" tvg-logo="https://i.imgur.com/ZqxOFkN.png" group-title="Italy",Canale Italia (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/canale-italia.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Cartoon Network (Italy)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-italy.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.it@HD" tvg-logo="https://i.imgur.com/6vYWCD0.png" group-title="Italy",Cartoonito (Italy) HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoonito-italy-hd.m3u8
+#EXTINF:-1 tvg-id="CasaItalia53.it@SD" tvg-logo="https://i.imgur.com/X8BI1Md.png" group-title="Italy",Casa Italia 53 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/casa-italia-53.m3u8
+#EXTINF:-1 tvg-id="CGEntertainment.it@SD" tvg-logo="https://i.imgur.com/XeWzy7e.png" group-title="Italy",CG Entertainment (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cg-entertainment.m3u8
+#EXTINF:-1 tvg-id="CinCin.de@IT" tvg-logo="https://images.pluto.tv/channels/65cb78b83a116800079e2e35/colorLogoPNG.png" group-title="Italy",Cin Cin
+https://echo-tv.mehmetbahar196842.workers.dev/cin-cin.m3u8
+#EXTINF:-1 tvg-id="Cine34.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png" group-title="Italy",Cine34 [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/cine34.m3u8
+#EXTINF:-1 tvg-id="Cine34.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png" group-title="Italy",Cine34 HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cine34-hd.m3u8
+#EXTINF:-1 tvg-id="ClassCNBC.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Class_CNBC_2026.svg/960px-Class_CNBC_2026.svg.png" group-title="Italy",Class CNBC (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/class-cnbc.m3u8
+#EXTINF:-1 tvg-id="ClassTVModa.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Class-tv-moda.png/960px-Class-tv-moda.png" group-title="Italy",Class TV Moda (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/class-tv-moda.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Italy",Comedy Central (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-italy.m3u8
+#EXTINF:-1 tvg-id="CompanyTV.it@SD" tvg-logo="https://i.imgur.com/ccdwsWj.png" group-title="Italy",Company TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/company-tv.m3u8
+#EXTINF:-1 tvg-id="CusanoItaliaTV.it@SD" tvg-logo="https://i.imgur.com/fOluzuE.png" group-title="Italy",Cusano Italia TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cusano-italia-tv.m3u8
+#EXTINF:-1 tvg-id="DeAKids.it@SD" tvg-logo="https://i.imgur.com/ixnJAuq.png" group-title="Italy",DeA Kids
+https://echo-tv.mehmetbahar196842.workers.dev/dea-kids.m3u8
+#EXTINF:-1 tvg-id="DeejayTV.it@SD" tvg-logo="https://i.imgur.com/YV27Chs.png" group-title="Italy",Deejay TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/deejay-tv.m3u8
+#EXTINF:-1 tvg-id="DellaTV.it@HD" tvg-logo="https://i.imgur.com/6lvQ3Xz.png" group-title="Italy",DellaTV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/dellatv.m3u8
+#EXTINF:-1 tvg-id="Deluxe139.it@SD" tvg-logo="https://i.imgur.com/NbsGekl.png" group-title="Italy",Deluxe 139 (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/deluxe-139.m3u8
+#EXTINF:-1 tvg-id="DITV80.it@SD" tvg-logo="https://i.imgur.com/2AqKAMy.png" group-title="Italy",DI.TV 80 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/di-tv-80.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Italy",Discovery Channel (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-channel-italy.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Italy",Discovery Channel (Italy) HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-channel-italy-hd.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.it@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png" group-title="Italy",Discovery Turbo (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-turbo-italy.m3u8
+#EXTINF:-1 tvg-id="DMAX.it@SD" tvg-logo="https://i.imgur.com/uGd9fnn.png" group-title="Italy",DMAX (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-italy.m3u8
+#EXTINF:-1 tvg-id="DMAX.it@HD" tvg-logo="https://i.imgur.com/uGd9fnn.png" group-title="Italy",DMAX (Italy) HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-italy-hd.m3u8
+#EXTINF:-1 tvg-id="DonnaTV.it@SD" tvg-logo="https://i.imgur.com/39cSNHs.png" group-title="Italy",Donna TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/donna-tv.m3u8
+#EXTINF:-1 tvg-id="EliveTVBrescia.it@SD" tvg-logo="https://i.imgur.com/gZxjLph.png" group-title="Italy",Elive TV Brescia (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/elive-tv-brescia.m3u8
+#EXTINF:-1 tvg-id="EntellaTV.it@SD" tvg-logo="https://i.imgur.com/pGJcMmB.png" group-title="Italy",Entella TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/entella-tv.m3u8
+#EXTINF:-1 tvg-id="EQUtv.it@SD" tvg-logo="https://i.imgur.com/qGwFGQ4.png" group-title="Italy",EQUtv (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/equtv.m3u8
+#EXTINF:-1 tvg-id="EspansioneTV.it@SD" tvg-logo="https://i.imgur.com/NZJi7mm.png" group-title="Italy",Espansione TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/espansione-tv.m3u8
+#EXTINF:-1 tvg-id="EsperiaTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/81/ESPERIATV18_verde.png" group-title="Italy",Esperia TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/esperia-tv.m3u8
+#EXTINF:-1 tvg-id="EtnaEspressoChannel.it@SD" tvg-logo="https://i.imgur.com/lSI5QgV.png" group-title="Italy",Etna Espresso Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/etna-espresso-channel.m3u8
+#EXTINF:-1 tvg-id="eTvMarche.it@SD" tvg-logo="https://i.imgur.com/U6OW577.png" group-title="Italy",eTv Marche (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/etv-marche.m3u8
+#EXTINF:-1 tvg-id="eTvRete7.it@SD" tvg-logo="https://i.imgur.com/xYVI5OC.png" group-title="Italy",eTv Rete 7 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/etv-rete-7.m3u8
+#EXTINF:-1 tvg-id="EuroTV.it@SD" tvg-logo="https://i.imgur.com/HFWWzKT.png" group-title="Italy",Euro TV (Italy) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/euro-tv-italy.m3u8
+#EXTINF:-1 tvg-id="Eurosport1.fr@Italy" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Italy",Eurosport 1 Italy (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/eurosport-1-italy.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.fr@Italy" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Italy",Eurosport 2 Italy (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/eurosport-2-italy.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us@Italy" tvg-logo="https://i.imgur.com/VIpQJxL.png" group-title="Italy",FailArmy Italy (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/failarmy-italy.m3u8
+#EXTINF:-1 tvg-id="FanoTV.it@SD" tvg-logo="https://i.imgur.com/rN6h7XU.png" group-title="Italy",Fano TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fano-tv.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@Italy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Italy",FIFA+ Italy (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fifa-italy.m3u8
+#EXTINF:-1 tvg-id="FMITALIA.it@SD" tvg-logo="https://i.imgur.com/54CO2u9.png" group-title="Italy",FM ITALIA (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fm-italia.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Italy",Food Network (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/food-network-italy.m3u8
+#EXTINF:-1 tvg-id="GamberoRossoChannel.it@SD" tvg-logo="https://i.imgur.com/x5cwb1q.png" group-title="Italy",Gambero Rosso Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/gambero-rosso-channel.m3u8
+#EXTINF:-1 tvg-id="GeordieShore.de@IT" tvg-logo="https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png" group-title="Italy",Geordie Shore (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/geordie-shore-germany.m3u8
+#EXTINF:-1 tvg-id="Giallo.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Giallo_-_Logo_2014.svg/960px-Giallo_-_Logo_2014.svg.png" group-title="Italy",Giallo (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/giallo.m3u8
+#EXTINF:-1 tvg-id="GiornaleRadioTV.it@SD" tvg-logo="https://i.imgur.com/2Y5qiao.png" group-title="Italy",Giornale Radio TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/giornale-radio-tv.m3u8
+#EXTINF:-1 tvg-id="GiovanniPaoloTV.it@SD" tvg-logo="" group-title="Italy",Giovanni Paolo TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/giovanni-paolo-tv.m3u8
+#EXTINF:-1 tvg-id="GOTVCanale163.it@SD" tvg-logo="https://i.imgur.com/11V0QSp.png" group-title="Italy",GO-TV Canale 163 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/go-tv-canale-163.m3u8
+#EXTINF:-1 tvg-id="GoldTV.it@SD" tvg-logo="https://i.imgur.com/Yzc47k9.png" group-title="Italy",Gold TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/gold-tv.m3u8
+#EXTINF:-1 tvg-id="GoldTVSat.it@SD" tvg-logo="https://i.imgur.com/gQzNIg5.png" group-title="Italy",Gold TV Sat (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/gold-tv-sat.m3u8
+#EXTINF:-1 tvg-id="GRPVERATV.it@SD" tvg-logo="https://i.imgur.com/jasSHXJ.png" group-title="Italy",GRP VERATV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/grp-veratv.m3u8
+#EXTINF:-1 tvg-id="HGTV.it@SD" tvg-logo="https://i.imgur.com/ejPii8T.png" group-title="Italy",HGTV (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hgtv-italy.m3u8
+#EXTINF:-1 tvg-id="HorseTV.it@SD" tvg-logo="https://i.imgur.com/nK4UUX4.png" group-title="Italy",Horse TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/horse-tv.m3u8
+#EXTINF:-1 tvg-id="IcaroTV.it@SD" tvg-logo="https://i.imgur.com/nWBWzNy.png" group-title="Italy",Icaro TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/icaro-tv.m3u8
+#EXTINF:-1 tvg-id="IlBancodeiPugni.us@Italy" tvg-logo="https://i.imgur.com/NZDUlME.png" group-title="Italy",Il Banco dei Pugni
+https://echo-tv.mehmetbahar196842.workers.dev/il-banco-dei-pugni.m3u8
+#EXTINF:-1 tvg-id="IlTestimone.de@IT" tvg-logo="https://images.pluto.tv/channels/61fbd3f0733df400076c9a2d/colorLogoPNG.png" group-title="Italy",Il Testimone
+https://echo-tv.mehmetbahar196842.workers.dev/il-testimone.m3u8
+#EXTINF:-1 tvg-id="InterTV.it@SD" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Italy",Inter TV (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/inter-tv-italy.m3u8
+#EXTINF:-1 tvg-id="Iris.it@SD" tvg-logo="https://i.imgur.com/ZLnSLh4.png" group-title="Italy",Iris [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/iris.m3u8
+#EXTINF:-1 tvg-id="Iris.it@HD" tvg-logo="https://i.imgur.com/ZLnSLh4.png" group-title="Italy",Iris HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/iris-hd.m3u8
+#EXTINF:-1 tvg-id="Italia1.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" group-title="Italy",Italia 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/italia-1.m3u8
+#EXTINF:-1 tvg-id="Italia1.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" group-title="Italy",Italia 1 HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/italia-1-hd.m3u8
+#EXTINF:-1 tvg-id="Italia2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png" group-title="Italy",Italia 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/italia-2.m3u8
+#EXTINF:-1 tvg-id="Italia2TV.it@SD" tvg-logo="https://i.imgur.com/TDSgG28.png" group-title="Italy",Italia2TV (480p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/italia2tv.m3u8
+#EXTINF:-1 tvg-id="Italia7.it@SD" tvg-logo="https://i.imgur.com/xc0kUHk.png" group-title="Italy",Italia 7 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/italia-7.m3u8
+#EXTINF:-1 tvg-id="ItalianFishingTV.it@SD" tvg-logo="https://i.imgur.com/qrn6tUO.png" group-title="Italy",Italian Fishing TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/italian-fishing-tv.m3u8
+#EXTINF:-1 tvg-id="Italiana.it@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Italy",Italiana (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/italiana.m3u8
+#EXTINF:-1 tvg-id="IuniorTV.it@SD" tvg-logo="https://i.imgur.com/FBOJnfT.png" group-title="Italy",Iunior TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/iunior-tv.m3u8
+#EXTINF:-1 tvg-id="Juwelo.it@SD" tvg-logo="https://i.imgur.com/T3r1khc.png" group-title="Italy",Juwelo (Italy) (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/juwelo-italy.m3u8
+#EXTINF:-1 tvg-id="K2.it@SD" tvg-logo="https://i.imgur.com/T1E8rFF.png" group-title="Italy",K2 (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/k2-italy.m3u8
+#EXTINF:-1 tvg-id="KissKissNapoliTV.it@SD" tvg-logo="https://i.imgur.com/RsGiBwE.png" group-title="Italy",Kiss Kiss Napoli TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/kiss-kiss-napoli-tv.m3u8
+#EXTINF:-1 tvg-id="KissKissTV.it@SD" tvg-logo="https://i.imgur.com/ja6c2YZ.png" group-title="Italy",Kiss Kiss TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kiss-kiss-tv.m3u8
+#EXTINF:-1 tvg-id="LaltroCorriereTV.it@SD" tvg-logo="https://i.imgur.com/05YWVCq.png" group-title="Italy",L'altro Corriere TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/l-altro-corriere-tv.m3u8
+#EXTINF:-1 tvg-id="La5.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/La5_Mediaset.svg/960px-La5_Mediaset.svg.png" group-title="Italy",La5 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/la5.m3u8
+#EXTINF:-1 tvg-id="LA7.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/LA7_-_Logo_2011.svg/960px-LA7_-_Logo_2011.svg.png" group-title="Italy",LA7 HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/la7-hd.m3u8
+#EXTINF:-1 tvg-id="La7Cinema.it@HD" tvg-logo="https://i.imgur.com/khPweok.png" group-title="Italy",La7 Cinema (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/la7-cinema.m3u8
+#EXTINF:-1 tvg-id="LA7d.it@SD" tvg-logo="https://i.imgur.com/sM0A3GD.png" group-title="Italy",LA7d (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/la7d.m3u8
+#EXTINF:-1 tvg-id="LaCTV.it@SD" tvg-logo="https://i.imgur.com/TF4LKp0.png" group-title="Italy",La C TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-c-tv.m3u8
+#EXTINF:-1 tvg-id="LaNuovaTV.it@SD" tvg-logo="https://i.imgur.com/OHMv86A.png" group-title="Italy",La Nuova TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-nuova-tv.m3u8
+#EXTINF:-1 tvg-id="LaTR3Marsala.it@SD" tvg-logo="https://i.imgur.com/R4sqZQu.png" group-title="Italy",La TR3 Marsala (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-tr3-marsala.m3u8
+#EXTINF:-1 tvg-id="LaCNews24.it@SD" tvg-logo="https://www.omnys.com/media/news/lac-news24-icona.png" group-title="Italy",LaC News 24 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/lac-news-24.m3u8
+#EXTINF:-1 tvg-id="LazioStyleChannel.it@HD" tvg-logo="https://i.imgur.com/vDB8HFq.png" group-title="Italy",Lazio Style Channel HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/lazio-style-channel-hd.m3u8
+#EXTINF:-1 tvg-id="LazioTV.it@SD" tvg-logo="https://i.imgur.com/TNLD9yD.png" group-title="Italy",Lazio TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/lazio-tv.m3u8
+#EXTINF:-1 tvg-id="LeCronacheTV.it@SD" tvg-logo="https://i.imgur.com/d8ziiEJ.png" group-title="Italy",Le Cronache TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/le-cronache-tv.m3u8
+#EXTINF:-1 tvg-id="LesorelleMcLeod.us@Italy" tvg-logo="https://i.imgur.com/OkGiH9a.png" group-title="Italy",Le sorelle McLeod
+https://echo-tv.mehmetbahar196842.workers.dev/le-sorelle-mcleod.m3u8
+#EXTINF:-1 tvg-id="LiraTV.it@SD" tvg-logo="https://i.imgur.com/sC9ELuY.jpg" group-title="Italy",Lira TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lira-tv.m3u8
+#EXTINF:-1 tvg-id="LombardiaTV.it@SD" tvg-logo="https://i.imgur.com/frVhm9q.png" group-title="Italy",Lombardia TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/lombardia-tv.m3u8
+#EXTINF:-1 tvg-id="LoveThePlanet.es@IT" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Italy",Love The Planet IT (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/love-the-planet-it.m3u8
+#EXTINF:-1 tvg-id="m2oTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Radio_m2o_-_Logo_2019.svg/500px-Radio_m2o_-_Logo_2019.svg.png" group-title="Italy",m2o TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/m2o-tv.m3u8
+#EXTINF:-1 tvg-id="MadeinBOTV.it@SD" tvg-logo="https://i.imgur.com/47X44DD.png" group-title="Italy",MadeinBO TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/madeinbo-tv.m3u8
+#EXTINF:-1 tvg-id="MariaVisionItalia.it@SD" tvg-logo="https://i.imgur.com/gP3XAlV.jpeg" group-title="Italy",Maria Vision Italia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/maria-vision-italia.m3u8
+#EXTINF:-1 tvg-id="MediasetExtra.it@SD" tvg-logo="https://i.imgur.com/G51Lvah.png" group-title="Italy",Mediaset Extra (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/mediaset-extra.m3u8
+#EXTINF:-1 tvg-id="MediasetItalia.it@SD" tvg-logo="https://i.imgur.com/F4gyqhw.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Italy",Mediaset Italia (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/mediaset-italia.m3u8
+#EXTINF:-1 tvg-id="MediterraniaTV.it@SD" tvg-logo="https://i.imgur.com/PJbXCoe.png" group-title="Italy",MediterraniaTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mediterraniatv.m3u8
+#EXTINF:-1 tvg-id="MedjugorjeItaliaTV.it@SD" tvg-logo="" group-title="Italy",Medjugorje Italia TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/medjugorje-italia-tv.m3u8
+#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="Italy",MGG TV
+https://echo-tv.mehmetbahar196842.workers.dev/mgg-tv.m3u8
+#EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://i.imgur.com/gAMQfUw.png" group-title="Italy",Milan TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/milan-tv.m3u8
+#EXTINF:-1 tvg-id="MinformoTV.it@SD" tvg-logo="https://i.imgur.com/9Oq6fLw.png" group-title="Italy",Minformo TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/minformo-tv.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@IT" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Italy",Mr Bean Animated IT (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mr-bean-animated-it.m3u8
+#EXTINF:-1 tvg-id="MTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Italy",MTV (Italy)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-italy.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="Italy",Nautical Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nautical-channel.m3u8
+#EXTINF:-1 tvg-id="NickJr.it@SD" tvg-logo="https://i.imgur.com/6p3eFgf.png" group-title="Italy",Nick Jr. (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-italy.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.it@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Italy",Nickelodeon (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-italy.m3u8
+#EXTINF:-1 tvg-id="Nove.it@SD" tvg-logo="https://i.imgur.com/rTjIkGO.png" group-title="Italy",Nove (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nove.m3u8
+#EXTINF:-1 tvg-id="NTN.it@SD" tvg-logo="https://i.imgur.com/AW5fJwa.png" group-title="Italy",NTN (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ntn-italy.m3u8
+#EXTINF:-1 tvg-id="Odeon24.it@SD" tvg-logo="https://i.imgur.com/Ho7SdXY.png" http-referrer="https://www.grupposciscione.it/odeon-2/#/?playlistId=0&videoId=0" group-title="Italy",Odeon 24 (576p)
+#EXTVLCOPT:http-referrer=https://www.grupposciscione.it/odeon-2/#/?playlistId=0&videoId=0
+https://echo-tv.mehmetbahar196842.workers.dev/odeon-24.m3u8
+#EXTINF:-1 tvg-id="OndaNovaraTV.it@SD" tvg-logo="https://i.imgur.com/DTxhOhT.png" group-title="Italy",Onda Novara TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/onda-novara-tv.m3u8
+#EXTINF:-1 tvg-id="OndaTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/9/99/Ondatv.jpg/512px-Ondatv.jpg" group-title="Italy",Onda TV (Italy) (568p)
+https://echo-tv.mehmetbahar196842.workers.dev/onda-tv-italy.m3u8
+#EXTINF:-1 tvg-id="OrlerTV.it@SD" tvg-logo="https://i.imgur.com/Ia7iULa.png" group-title="Italy",Orler TV (420p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/orler-tv.m3u8
+#EXTINF:-1 tvg-id="OttoChannel.it@SD" tvg-logo="https://i.imgur.com/zxdwM4f.png" group-title="Italy",Otto Channel (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/otto-channel.m3u8
+#EXTINF:-1 tvg-id="PaciContemporaryChannel.it@SD" tvg-logo="https://i.imgur.com/RtOvD2M.png" group-title="Italy",Paci Contemporary Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/paci-contemporary-channel.m3u8
+#EXTINF:-1 tvg-id="PadrePioTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/Padre_Pio_TV.jpg" group-title="Italy",Padre Pio TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/padre-pio-tv.m3u8
+#EXTINF:-1 tvg-id="ParadiseTV.it@SD" tvg-logo="https://i.imgur.com/OKhpyWr.png" group-title="Italy",Paradise TV [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/paradise-tv.m3u8
+#EXTINF:-1 tvg-id="ParolediVita.it@SD" tvg-logo="https://i.imgur.com/vkFlXbR.png" group-title="Italy",Parole di Vita (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/parole-di-vita.m3u8
+#EXTINF:-1 tvg-id="PassioneLotto.it@SD" tvg-logo="https://i.imgur.com/jYmy4G5.png" group-title="Italy",Passione Lotto (300p)
+https://echo-tv.mehmetbahar196842.workers.dev/passione-lotto.m3u8
+#EXTINF:-1 tvg-id="PeerTVAltoAdige.it@SD" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" group-title="Italy",Peer TV Alto Adige (1280p)
+https://echo-tv.mehmetbahar196842.workers.dev/peer-tv-alto-adige.m3u8
+#EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png" group-title="Italy",Peer TV South Tyrol (1280p)
+https://echo-tv.mehmetbahar196842.workers.dev/peer-tv-south-tyrol.m3u8
+#EXTINF:-1 tvg-id="PeerTVSudtirol.it@SD" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png" group-title="Italy",Peer TV Sudtirol (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/peer-tv-sudtirol.m3u8
+#EXTINF:-1 tvg-id="PescaeCaccia.it@SD" tvg-logo="https://i.imgur.com/nW5dJBl.png" group-title="Italy",Pesca e Caccia (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/pesca-e-caccia.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAlbertoSordi.de@IT" tvg-logo="https://images.pluto.tv/channels/661f8f01801af800083d9d81/colorLogoPNG.png" group-title="Italy",Pluto TV Alberto Sordi
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-alberto-sordi.m3u8
+#EXTINF:-1 tvg-id="PlutoTVChristmastuttolanno.de@IT" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoPNG_1770018716998.png" group-title="Italy",Pluto TV Christmas tutto l'anno
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-christmas-tutto-l-anno.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCinemaItaliano.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoPNG.png" group-title="Italy",Pluto TV Cinema Italiano
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-cinema-italiano.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCinemaOrientale.de@IT" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoPNG.png" group-title="Italy",Pluto TV Cinema Orientale
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-cinema-orientale.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCucina.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa718a8ec810007d87fee/colorLogoPNG_1774519163545.png" group-title="Italy",Pluto TV Cucina
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-cucina.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDocumentari.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoPNG.png" group-title="Italy",Pluto TV Documentari
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-documentari.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilm.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa17fb9f4490007e6419a/colorLogoPNG_1733013735186.png" group-title="Italy",Pluto TV Film (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-film-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmAzione.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoPNG.png" group-title="Italy",Pluto TV Film Azione
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-film-azione.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmCommedia.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa512d67fd900072323db/colorLogoPNG.png" group-title="Italy",Pluto TV Film Commedia
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-film-commedia.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa4a4cc92820007b663af/colorLogoPNG.png" group-title="Italy",Pluto TV Film Romantici
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-film-romantici.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmStorici.de@IT" tvg-logo="https://images.pluto.tv/channels/68750875759366af05a151ce/colorLogoPNG_1756144116606.png" group-title="Italy",Pluto TV Film Storici
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-film-storici.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmThriller.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa5e995132a00075f7005/colorLogoPNG.png" group-title="Italy",Pluto TV Film Thriller
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-film-thriller.m3u8
+#EXTINF:-1 tvg-id="PlutoTVLegamiLetali.de@IT" tvg-logo="https://images.pluto.tv/channels/64808a8c536e0c0008a276d1/colorLogoPNG_1747395859514.png" group-title="Italy",Pluto TV Legami Letali
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-legami-letali.m3u8
+#EXTINF:-1 tvg-id="PlutoTVNatura.de@IT" tvg-logo="https://images.pluto.tv/channels/60802b37709d6b0007b0c549/colorLogoPNG_1773147389391.png" group-title="Italy",Pluto TV Natura
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-natura.m3u8
+#EXTINF:-1 tvg-id="PlutoTVNottidiPassione.de@IT" tvg-logo="https://images.pluto.tv/channels/6911c9704316999535eb21cf/colorLogoPNG_1766041294522.png" group-title="Italy",Pluto TV Notti di Passione
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-notti-di-passione.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRealLife.de@IT" tvg-logo="https://images.pluto.tv/channels/60801976f92a750007a0699c/colorLogoPNG_1775123848385.png" group-title="Italy",Pluto TV Real Life
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-real-life.m3u8
+#EXTINF:-1 tvg-id="PlutoTVScherzierisate.de@IT" tvg-logo="https://images.pluto.tv/channels/609404b0a8ec810007d8de9d/colorLogoPNG.png" group-title="Italy",Pluto TV Scherzi e risate
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-scherzi-e-risate.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSerie.de@IT" tvg-logo="https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png" group-title="Italy",Pluto TV Serie IT
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-serie-it.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSerieCrime.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa777b907770007e5d05d/colorLogoPNG_1750402183051.png" group-title="Italy",Pluto TV Serie Crime
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-serie-crime.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSerieSciFi.de@IT" tvg-logo="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png" group-title="Italy",Pluto TV Serie Sci-Fi
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-serie-sci-fi.m3u8
+#EXTINF:-1 tvg-id="PlutoTVShore.de@IT" tvg-logo="https://images.pluto.tv/channels/67e3b0d2443f0671bc8a1297/colorLogoPNG_1747721158520.png" group-title="Italy",Pluto TV Shore
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-shore.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSport.de@IT" tvg-logo="https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png" group-title="Italy",Pluto TV Sport (Germany)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-sport-germany.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStoria.de@IT" tvg-logo="https://images.pluto.tv/channels/65253fdf3fd33c00080214a3/colorLogoPNG_1773147329671.png" group-title="Italy",Pluto TV Storia
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-storia.m3u8
+#EXTINF:-1 tvg-id="PlutoTVTeen.de@IT" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" group-title="Italy",Pluto TV Teen IT (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-teen-it.m3u8
+#EXTINF:-1 tvg-id="PlutoTVToto.de@IT" tvg-logo="https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoPNG_1774617972809.png" group-title="Italy",Pluto TV Toto
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-toto.m3u8
+#EXTINF:-1 tvg-id="PlutoTVViaggi.de@IT" tvg-logo="https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoPNG_1774882201565.png" group-title="Italy",Pluto TV Viaggi
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-viaggi.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWestern.de@IT" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="Italy",Pluto TV Western IT
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-it.m3u8
+#EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" group-title="Italy",Prima Free (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/prima-free.m3u8
+#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-logo="https://i.imgur.com/HE9c8Sk.png" group-title="Italy",Prima TV (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/prima-tv-italy.m3u8
+#EXTINF:-1 tvg-id="PrimAntennaTV.it@SD" tvg-logo="https://i.imgur.com/4Bx2321.png" group-title="Italy",PrimAntenna TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/primantenna-tv.m3u8
+#EXTINF:-1 tvg-id="Primocanale.it@SD" tvg-logo="https://i.imgur.com/eunZ2Sa.png" group-title="Italy",Primocanale (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/primocanale.m3u8
+#EXTINF:-1 tvg-id="PromovideoTV.it@SD" tvg-logo="https://i.imgur.com/eKpS5Ck.png" group-title="Italy",Promovideo TV (486p)
+https://echo-tv.mehmetbahar196842.workers.dev/promovideo-tv.m3u8
+#EXTINF:-1 tvg-id="QuartoCanaleFlegreo.it@SD" tvg-logo="https://i.imgur.com/XfNSWp0.png" group-title="Italy",Quarto Canale Flegreo (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/quarto-canale-flegreo.m3u8
+#EXTINF:-1 tvg-id="QVC.it@SD" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="Italy",QVC (Italy) (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/qvc-italy.m3u8
+#EXTINF:-1 tvg-id="R101TV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/R101_-_Logo_2015.svg/500px-R101_-_Logo_2015.svg.png" group-title="Italy",R101 TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/r101-tv.m3u8
+#EXTINF:-1 tvg-id="Radio51TV.it@SD" tvg-logo="https://i.imgur.com/UupkBt6.png" group-title="Italy",Radio 51 TV (480p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-51-tv.m3u8
+#EXTINF:-1 tvg-id="RadioBirikinaTV.it@SD" tvg-logo="https://i.imgur.com/CFAx6m5.png" group-title="Italy",Radio Birikina TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-birikina-tv.m3u8
+#EXTINF:-1 tvg-id="RadioBrunoTV.it@SD" tvg-logo="https://i.imgur.com/WBcwDb7.png" group-title="Italy",Radio Bruno TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-bruno-tv.m3u8
+#EXTINF:-1 tvg-id="RadioCapitalTiVu.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/3/38/Radio_Capital_logo_%282020%29.svg" group-title="Italy",Radio Capital TiVu (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-capital-tivu.m3u8
+#EXTINF:-1 tvg-id="RadioIbizaTV.it@SD" tvg-logo="https://i.imgur.com/KfFqYQi.png" group-title="Italy",Radio Ibiza TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-ibiza-tv.m3u8
+#EXTINF:-1 tvg-id="RadioIglesias.it@SD" tvg-logo="https://i.imgur.com/2OXQpZM.png" group-title="Italy",Radio Iglesias (576p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-iglesias.m3u8
+#EXTINF:-1 tvg-id="RadioIglesiasSardegna.it@SD" tvg-logo="https://i.imgur.com/KDtVpLl.png" group-title="Italy",Radio Iglesias Sardegna (576p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-iglesias-sardegna.m3u8
+#EXTINF:-1 tvg-id="RadioItaliaTV.it@SD" tvg-logo="https://i.imgur.com/XqNhQp6.png" group-title="Italy",Radio Italia TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-italia-tv.m3u8
+#EXTINF:-1 tvg-id="RadioMonteCarloTV.it@SD" tvg-logo="https://i.imgur.com/by9XvWF.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Radio Monte Carlo TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/radio-monte-carlo-tv.m3u8
+#EXTINF:-1 tvg-id="RadioNorbaTV.it@SD" tvg-logo="https://i.imgur.com/Tucoyzy.png" group-title="Italy",Radio Norba TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-norba-tv.m3u8
+#EXTINF:-1 tvg-id="RadioNumberOne.it@SD" tvg-logo="https://i.imgur.com/8cpuaG5.png" group-title="Italy",Radio Number One (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-number-one.m3u8
+#EXTINF:-1 tvg-id="RadioPiterPanTV.it@SD" tvg-logo="https://i.imgur.com/hbqVWV4.png" group-title="Italy",Radio Piter Pan TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-piter-pan-tv.m3u8
+#EXTINF:-1 tvg-id="RadioRadioTV.it@SD" tvg-logo="https://i.imgur.com/ZDHBfdI.png" group-title="Italy",Radio Radio TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-radio-tv.m3u8
+#EXTINF:-1 tvg-id="RadioStudioDeltaTV.it@SD" tvg-logo="https://i.imgur.com/xJqVOpn.png" group-title="Italy",Radio Studio Delta TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-studio-delta-tv.m3u8
+#EXTINF:-1 tvg-id="RadioTaorminaSicilia.it@SD" tvg-logo="https://i.imgur.com/SrhtocV.png" group-title="Italy",Radio Taormina Sicilia (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-taormina-sicilia.m3u8
+#EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" group-title="Italy",Radio TV Serie A
+https://echo-tv.mehmetbahar196842.workers.dev/radio-tv-serie-a.m3u8
+#EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-logo="https://i.imgur.com/K2xLMin.png" group-title="Italy",Radio Zeta (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-zeta.m3u8
+#EXTINF:-1 tvg-id="Radiofreccia.it@SD" tvg-logo="https://i.imgur.com/RxeRlar.png" group-title="Italy",Radiofreccia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radiofreccia.m3u8
+#EXTINF:-1 tvg-id="Rai1.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" group-title="Italy",Rai 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-1.m3u8
+#EXTINF:-1 tvg-id="Rai1.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" group-title="Italy",Rai 1 HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-1-hd.m3u8
+#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Italy",Rai 2 (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/rai-2.m3u8
+#EXTINF:-1 tvg-id="Rai2.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" group-title="Italy",Rai 2 HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-2-hd.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" group-title="Italy",Rai 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-3.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@BISFJK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" group-title="Italy",Rai 3 BIS FJK (408p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-3-bis-fjk.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@FriuliVeneziaGiulia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" group-title="Italy",Rai 3 Friuli Venezia Giulia (408p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-3-friuli-venezia-giulia.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@TrentinoAltoAdigeBolzano" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" group-title="Italy",Rai 3 Trentino-Alto Adige Bolzano (408p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-3-trentino-alto-adige-bolzano.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@TrentinoAltoAdigeTrento" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" group-title="Italy",Rai 3 Trentino-Alto Adige Trento (408p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-3-trentino-alto-adige-trento.m3u8
+#EXTINF:-1 tvg-id="Rai4.it@SD" tvg-logo="https://i.imgur.com/sEY21rg.png" group-title="Italy",Rai 4 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-4.m3u8
+#EXTINF:-1 tvg-id="Rai4.it@HD" tvg-logo="https://i.imgur.com/sEY21rg.png" group-title="Italy",Rai 4 HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-4-hd.m3u8
+#EXTINF:-1 tvg-id="Rai5.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png" group-title="Italy",Rai 5 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-5.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it@SD" tvg-logo="https://i.imgur.com/irAhPJM.png" group-title="Italy",Rai Gulp (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-gulp.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it@SD" tvg-logo="https://i.imgur.com/0FjxXU9.png" group-title="Italy",Rai Movie (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-movie.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it@HD" tvg-logo="https://i.imgur.com/0FjxXU9.png" group-title="Italy",Rai Movie HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-movie-hd.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it@SD" tvg-logo="https://i.imgur.com/n2u57y3.png" group-title="Italy",Rai News 24 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-news-24.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-logo="https://i.imgur.com/n2u57y3.png" group-title="Italy",Rai News 24 HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-news-24-hd.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it@SD" tvg-logo="https://i.imgur.com/40g5Urz.png" group-title="Italy",Rai Premium (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-premium.m3u8
+#EXTINF:-1 tvg-id="RaiScuola.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Rai_Scuola_-_Logo_2017.svg/960px-Rai_Scuola_-_Logo_2017.svg.png" group-title="Italy",Rai Scuola (576p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/rai-scuola.m3u8
+#EXTINF:-1 tvg-id="RaiSport.it@SD" tvg-logo="https://i.imgur.com/6PEevOM.png" group-title="Italy",Rai Sport (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-sport.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="Italy",Rai Storia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-storia.m3u8
+#EXTINF:-1 tvg-id="RaiSudtirol.it@SD" tvg-logo="https://i.imgur.com/Z3npd4M.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Italy",Rai Sudtirol (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/rai-sudtirol.m3u8
+#EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-logo="https://i.imgur.com/9gCxiDy.png" group-title="Italy",Rai Yoyo (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rai-yoyo.m3u8
+#EXTINF:-1 tvg-id="RDSSocialTV.it@SD" tvg-logo="https://i.imgur.com/bxGvE8C.png" group-title="Italy",RDS Social TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rds-social-tv.m3u8
+#EXTINF:-1 tvg-id="RealTime.it@SD" tvg-logo="https://i.imgur.com/SPlk2Gx.png" group-title="Italy",Real Time (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/real-time.m3u8
+#EXTINF:-1 tvg-id="RealTime.it@HD" tvg-logo="https://i.imgur.com/SPlk2Gx.png" group-title="Italy",Real Time HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/real-time-hd.m3u8
+#EXTINF:-1 tvg-id="ReggioTV.it@SD" tvg-logo="https://i.imgur.com/cEwJkRV.png" group-title="Italy",ReggioTV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/reggiotv.m3u8
+#EXTINF:-1 tvg-id="ReiTV.it@SD" tvg-logo="" group-title="Italy",Rei TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rei-tv.m3u8
+#EXTINF:-1 tvg-id="Rete4.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Rete_4_-_Logo_2018.svg/500px-Rete_4_-_Logo_2018.svg.png" group-title="Italy",Rete 4 HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rete-4-hd.m3u8
+#EXTINF:-1 tvg-id="Rete8.it@SD" tvg-logo="https://i.imgur.com/jojCxg3.png" group-title="Italy",Rete 8 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rete-8.m3u8
+#EXTINF:-1 tvg-id="Rete55.it@SD" tvg-logo="https://i.imgur.com/UtS9YLc.png" group-title="Italy",Rete 55
+https://echo-tv.mehmetbahar196842.workers.dev/rete-55.m3u8
+#EXTINF:-1 tvg-id="ReteBiellaTV.it@SD" tvg-logo="https://i.imgur.com/I4OVxIb.png" group-title="Italy",Rete Biella TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rete-biella-tv.m3u8
+#EXTINF:-1 tvg-id="ReteOro.it@SD" tvg-logo="https://i.imgur.com/3oYiBSz.png" group-title="Italy",Rete Oro (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rete-oro.m3u8
+#EXTINF:-1 tvg-id="ReteTVItalia.it@SD" tvg-logo="https://i.imgur.com/BR7QfUF.png" group-title="Italy",Rete TV Italia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rete-tv-italia.m3u8
+#EXTINF:-1 tvg-id="Retemia.it@SD" tvg-logo="https://i.imgur.com/IbzQpfn.png" group-title="Italy",Retemia (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/retemia.m3u8
+#EXTINF:-1 tvg-id="Reteveneta.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/d/df/Logo_Rete_Veneta.png" group-title="Italy",Reteveneta (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/reteveneta.m3u8
+#EXTINF:-1 tvg-id="RomanticaTV.it@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Romantica%20TV.jpeg" group-title="Italy",Romantica TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/romantica-tv.m3u8
+#EXTINF:-1 tvg-id="RossiniTV.it@SD" tvg-logo="https://i.imgur.com/wGKsAk3.png" group-title="Italy",Rossini TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rossini-tv.m3u8
+#EXTINF:-1 tvg-id="RTCTelecalabria.it@SD" tvg-logo="https://i.imgur.com/NnFopuS.png" group-title="Italy",RTC Telecalabria (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rtc-telecalabria.m3u8
+#EXTINF:-1 tvg-id="RTL1025Best.it@SD" tvg-logo="https://i.imgur.com/9PNlbaq.png" group-title="Italy",RTL 102.5 Best (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-102-5-best.m3u8
+#EXTINF:-1 tvg-id="RTL1025BroSis.it@SD" tvg-logo="https://i.imgur.com/EWbK4XZ.png" group-title="Italy",RTL 102.5 Bro&Sis (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-102-5-bro-sis.m3u8
+#EXTINF:-1 tvg-id="RTL1025Caliente.it@SD" tvg-logo="https://i.imgur.com/P0zsi6I.png" group-title="Italy",RTL 102.5 Caliente (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-102-5-caliente.m3u8
+#EXTINF:-1 tvg-id="RTL1025Disco.it@SD" tvg-logo="https://i.imgur.com/JA1OPrz.png" group-title="Italy",RTL 102.5 Disco (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-102-5-disco.m3u8
+#EXTINF:-1 tvg-id="RTL1025Napule.it@SD" tvg-logo="https://i.imgur.com/HFPw1YW.png" group-title="Italy",RTL 102.5 Napule (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-102-5-napule.m3u8
+#EXTINF:-1 tvg-id="RTL1025Traffic.it@SD" tvg-logo="https://i.imgur.com/EBftMcB.png" group-title="Italy",RTL 102.5 Traffic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-102-5-traffic.m3u8
+#EXTINF:-1 tvg-id="RTL1025TV.it@SD" tvg-logo="https://i.imgur.com/75qUdR7.png" group-title="Italy",RTL 102.5 TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtl-102-5-tv.m3u8
+#EXTINF:-1 tvg-id="RTMTV.it@SD" tvg-logo="https://i.imgur.com/w9Twxsi.png" group-title="Italy",RTM TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtm-tv.m3u8
+#EXTINF:-1 tvg-id="RTP.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/8/86/Logo_Radio_Televisione_Peloritana.svg/512px-Logo_Radio_Televisione_Peloritana.svg.png" group-title="Italy",RTP (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtp-italy.m3u8
+#EXTINF:-1 tvg-id="RTTRTrento.it@SD" tvg-logo="https://i.imgur.com/6DyzN8M.png" group-title="Italy",RTTR Trento (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rttr-trento.m3u8
+#EXTINF:-1 tvg-id="RTV38.it@SD" tvg-logo="https://i.imgur.com/YOlwudm.png" group-title="Italy",RTV38 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtv38.m3u8
+#EXTINF:-1 tvg-id="SanMarinoRTV.sm@SD" tvg-logo="https://i.imgur.com/ZJSWusT.png" group-title="Italy",San Marino RTV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/san-marino-rtv.m3u8
+#EXTINF:-1 tvg-id="SanMarinoRTVSport.sm@SD" tvg-logo="https://i.imgur.com/PGm944g.png" group-title="Italy",San Marino RTV Sport (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/san-marino-rtv-sport.m3u8
+#EXTINF:-1 tvg-id="SenatoTV.it@SD" tvg-logo="https://i.imgur.com/h4NyN5d.png" group-title="Italy",Senato TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/senato-tv.m3u8
+#EXTINF:-1 tvg-id="SkyArte.it@HD" tvg-logo="https://i.imgur.com/IK4Hlwt.png" group-title="Italy",Sky Arte (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-arte.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaAction.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Action
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-action.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaCollection.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Collection
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-collection.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png" group-title="Italy",Sky Cinema Comedy (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-comedy.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png" group-title="Italy",Sky Cinema Drama (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-drama.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDue.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Due
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-due.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaFamily.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Family
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-family.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaSuspense.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sky_Cinema_Suspense_-_Logo_2021.svg/960px-Sky_Cinema_Suspense_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Suspense
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-suspense.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaUno.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Sky_Cinema_Uno_-_Logo_2021.svg/960px-Sky_Cinema_Uno_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Uno
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-uno.m3u8
+#EXTINF:-1 tvg-id="SkyCrime.it@HD" tvg-logo="https://i.imgur.com/GtzBChY.png" group-title="Italy",Sky Crime (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-crime.m3u8
+#EXTINF:-1 tvg-id="SkyDocumentaries.it@SD" tvg-logo="https://i.imgur.com/bCJZZo6.png" group-title="Italy",Sky Documentaries (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-documentaries.m3u8
+#EXTINF:-1 tvg-id="SkyInvestigation.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png" group-title="Italy",Sky Investigation (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/sky-investigation.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-1.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-2.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 4 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-4.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 5 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-5.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 10 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-10.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 16 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-16.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 18 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-18.m3u8
+#EXTINF:-1 tvg-id="SkySerie.it@SD" tvg-logo="https://i.imgur.com/ofaaIKf.png" group-title="Italy",Sky Serie (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/sky-serie.m3u8
+#EXTINF:-1 tvg-id="SkySportMax.it@SD" tvg-logo="https://i.imgur.com/WS3JZ4F.png" group-title="Italy",Sky Sport Max (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-max.m3u8
+#EXTINF:-1 tvg-id="SkySportMotoGP.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="Italy",Sky Sport Moto GP (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-moto-gp.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="Italy",Sky Sport Tennis (Italy) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-tennis-italy.m3u8
+#EXTINF:-1 tvg-id="SkySportUno.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="Italy",Sky Sport Uno (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-uno.m3u8
+#EXTINF:-1 tvg-id="SophiaTV.it@SD" tvg-logo="https://i.imgur.com/RPXusvS.png" group-title="Italy",Sophia TV (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/sophia-tv-italy.m3u8
+#EXTINF:-1 tvg-id="Sportitalia24.it@SD" tvg-logo="https://i.imgur.com/RSwnoLn.png" group-title="Italy",Sportitalia 24 (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/sportitalia-24.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-logo="https://i.imgur.com/0CJGGgd.png" group-title="Italy",Sportitalia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sportitalia.m3u8
+#EXTINF:-1 tvg-id="SportitaliaMotori.it@SD" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Italy",Sportitalia Motori (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/sportitalia-motori.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Italy",Sportitalia Solocalcio (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sportitalia-solocalcio.m3u8
+#EXTINF:-1 tvg-id="Stereo5TV.it@SD" tvg-logo="https://i.imgur.com/sCDcYFW.png" group-title="Italy",Stereo 5 TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/stereo-5-tv.m3u8
+#EXTINF:-1 tvg-id="StorieCriminali.es@IT" tvg-logo="https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png" group-title="Italy",Storie Criminali
+https://echo-tv.mehmetbahar196842.workers.dev/storie-criminali.m3u8
+#EXTINF:-1 tvg-id="SuperJTVTeramo.it@SD" tvg-logo="https://i.imgur.com/H3uItqg.png" group-title="Italy",Super J TV Teramo (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/super-j-tv-teramo.m3u8
+#EXTINF:-1 tvg-id="SuperSix.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png" group-title="Italy",Super Six (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/super-six.m3u8
+#EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-logo="https://i.imgur.com/hxF3yhw.png" group-title="Italy",Super TV (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/super-tv-italy.m3u8
+#EXTINF:-1 tvg-id="SuperTVOristano.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/2/22/Logosupertvoristano.png" group-title="Italy",Super TV Oristano (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/super-tv-oristano.m3u8
+#EXTINF:-1 tvg-id="Super.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" group-title="Italy",Super! (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/super.m3u8
+#EXTINF:-1 tvg-id="SuperiCarly.us@Italy" tvg-logo="https://i.imgur.com/IWcQfF2.png" group-title="Italy",Super! iCarly
+https://echo-tv.mehmetbahar196842.workers.dev/super-icarly.m3u8
+#EXTINF:-1 tvg-id="SuperPop.us@Italy" tvg-logo="https://i.imgur.com/2FfREQE.png" group-title="Italy",Super! Pop
+https://echo-tv.mehmetbahar196842.workers.dev/super-pop.m3u8
+#EXTINF:-1 tvg-id="SuperSpongeBob.us@Italy" tvg-logo="https://i.imgur.com/65wxNn4.png" group-title="Italy",Super! SpongeBob (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/super-spongebob.m3u8
+#EXTINF:-1 tvg-id="SuperTennis.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png" group-title="Italy",SuperTennis (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/supertennis.m3u8
+#EXTINF:-1 tvg-id="T9.it@SD" tvg-logo="https://i.imgur.com/kQKzpYj.png" group-title="Italy",T9 (288p)
+https://echo-tv.mehmetbahar196842.workers.dev/t9.m3u8
+#EXTINF:-1 tvg-id="TaurianovaTV.it@HD" tvg-logo="https://www.taurianovatv.it/wp-content/uploads/2024/04/cropped-FotoJet-2-HD15.jpg" group-title="Italy",Taurianova TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/taurianova-tv.m3u8
+#EXTINF:-1 tvg-id="TeatroTV.it@SD" tvg-logo="https://i.imgur.com/GbyLSc2.png" group-title="Italy",Teatro TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/teatro-tv.m3u8
+#EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de@IT" tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png" group-title="Italy",Teenage Mutant Ninja Turtles (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/teenage-mutant-ninja-turtles.m3u8
+#EXTINF:-1 tvg-id="TeleAbruzzo.it@SD" tvg-logo="https://i.imgur.com/XymK2PR.png" group-title="Italy",Tele Abruzzo (384p)
+https://echo-tv.mehmetbahar196842.workers.dev/tele-abruzzo.m3u8
+#EXTINF:-1 tvg-id="TeleChiara.it@SD" tvg-logo="https://i.imgur.com/LpXeY4v.png" group-title="Italy",Tele Chiara (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tele-chiara.m3u8
+#EXTINF:-1 tvg-id="TeleLiguriaSud.it@SD" tvg-logo="https://i.imgur.com/OxgSGUW.png" group-title="Italy",Tele Liguria Sud (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/tele-liguria-sud.m3u8
+#EXTINF:-1 tvg-id="TeleOne16.it@SD" tvg-logo="" group-title="Italy",Tele One 16 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tele-one-16.m3u8
+#EXTINF:-1 tvg-id="TelePegasoCatania.it@SD" tvg-logo="https://i.imgur.com/2syaOJz.png" group-title="Italy",Tele Pegaso Catania (404p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tele-pegaso-catania.m3u8
+#EXTINF:-1 tvg-id="TeleQuattro.it@SD" tvg-logo="https://telequattro.medianordest.it/wp-content/uploads/2020/10/T4Logo120.png" group-title="Italy",Tele Quattro (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tele-quattro.m3u8
+#EXTINF:-1 tvg-id="TeleRadioSciacca.it@SD" tvg-logo="https://i.imgur.com/uyNOVUW.png" group-title="Italy",Tele Radio Sciacca (240p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tele-radio-sciacca.m3u8
+#EXTINF:-1 tvg-id="Teleacras.it@SD" tvg-logo="https://i.imgur.com/c3Kw2XT.png" group-title="Italy",Teleacras (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/teleacras.m3u8
+#EXTINF:-1 tvg-id="TeleArena.it@SD" tvg-logo="https://i.imgur.com/cTmsGJD.png" group-title="Italy",TeleArena (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/telearena.m3u8
+#EXTINF:-1 tvg-id="TelecityLombardia.it@SD" tvg-logo="https://i.imgur.com/TxApoQf.png" group-title="Italy",Telecity Lombardia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telecity-lombardia.m3u8
+#EXTINF:-1 tvg-id="TelecolorLombardia.it@SD" tvg-logo="https://i.imgur.com/QfJqBno.png" group-title="Italy",Telecolor Lombardia (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telecolor-lombardia.m3u8
+#EXTINF:-1 tvg-id="Telecyan.us@HD" tvg-logo="https://i.imgur.com/9BnHCj5.png" group-title="Italy",Telecyan (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telecyan.m3u8
+#EXTINF:-1 tvg-id="Telefoggia.it@SD" tvg-logo="https://i.imgur.com/ImvO2rV.png" group-title="Italy",Telefoggia (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telefoggia.m3u8
+#EXTINF:-1 tvg-id="Telefriuli.it@SD" tvg-logo="https://i.imgur.com/He3uCs6.png" group-title="Italy",Telefriuli (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telefriuli.m3u8
+#EXTINF:-1 tvg-id="Telegela647.it@SD" tvg-logo="https://i.imgur.com/ppkX45f.png" group-title="Italy",Telegela 647 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telegela-647.m3u8
+#EXTINF:-1 tvg-id="Telegranda.it@SD" tvg-logo="https://i.imgur.com/j3r0URO.png" group-title="Italy",Telegranda (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telegranda.m3u8
+#EXTINF:-1 tvg-id="Telejato.it@SD" tvg-logo="https://i.imgur.com/2EJdCJO.png" group-title="Italy",Telejato (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telejato.m3u8
+#EXTINF:-1 tvg-id="Teleliberta.it@SD" tvg-logo="https://i.imgur.com/424KS6J.png" group-title="Italy",Teleliberta (486p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/teleliberta.m3u8
+#EXTINF:-1 tvg-id="TeleMajg.it@SD" tvg-logo="https://i.imgur.com/j5fnQ1h.png" group-title="Italy",TeleMajg (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemajg.m3u8
+#EXTINF:-1 tvg-id="Telemantova.it@SD" tvg-logo="https://i.imgur.com/WYXiov6.png" group-title="Italy",Telemantova (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemantova.m3u8
+#EXTINF:-1 tvg-id="TeleMia.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Telemia.png" group-title="Italy",TeleMia (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemia.m3u8
+#EXTINF:-1 tvg-id="TeleMiaExtra.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Telemia.png" group-title="Italy",TeleMia Extra (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemia-extra.m3u8
+#EXTINF:-1 tvg-id="TeleMistretta.it@SD" tvg-logo="https://i.imgur.com/BLhvyEi.png" group-title="Italy",TeleMistretta (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemistretta.m3u8
+#EXTINF:-1 tvg-id="Telemolise.it@SD" tvg-logo="https://i.imgur.com/aTs88Es.png" group-title="Italy",Telemolise (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemolise.m3u8
+#EXTINF:-1 tvg-id="Telemontecarlo.it@SD" tvg-logo="https://i.imgur.com/B0NbjcT.png" group-title="Italy",Telemontecarlo (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemontecarlo.m3u8
+#EXTINF:-1 tvg-id="teleMonteneve.it@SD" tvg-logo="https://i.imgur.com/UAtEkvI.png" group-title="Italy",teleMonteneve (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telemonteneve.m3u8
+#EXTINF:-1 tvg-id="Telenord.it@SD" tvg-logo="https://telenord.it/assets/images/logo.png" group-title="Italy",Telenord (Italy) (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telenord-italy.m3u8
+#EXTINF:-1 tvg-id="Telenova.it@SD" tvg-logo="https://i.imgur.com/lo9OiWg.png" group-title="Italy",Telenova (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telenova.m3u8
+#EXTINF:-1 tvg-id="Telepace1.it@SD" tvg-logo="https://i.imgur.com/TpdsPWG.png" group-title="Italy",Telepace 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telepace-1.m3u8
+#EXTINF:-1 tvg-id="Telepace2.it@SD" tvg-logo="https://i.imgur.com/qvcf6QC.png" group-title="Italy",Telepace 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telepace-2.m3u8
+#EXTINF:-1 tvg-id="Telepace3.it@SD" tvg-logo="https://i.imgur.com/hE4i2ft.png" group-title="Italy",Telepace 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telepace-3.m3u8
+#EXTINF:-1 tvg-id="Telepace4.it@SD" tvg-logo="https://i.imgur.com/JKHEL1H.png" group-title="Italy",Telepace 4 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telepace-4.m3u8
+#EXTINF:-1 tvg-id="TelepaceTrento.it@SD" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" group-title="Italy",Telepace Trento (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/telepace-trento.m3u8
+#EXTINF:-1 tvg-id="Telepavia.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/LOGO_telePAVIA.png" group-title="Italy",Telepavia (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telepavia.m3u8
+#EXTINF:-1 tvg-id="TeleRama.it@SD" tvg-logo="https://i.imgur.com/0YTYXB9.png" group-title="Italy",TeleRama (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/telerama-2.m3u8
+#EXTINF:-1 tvg-id="Teleromagna.it@SD" tvg-logo="https://i.imgur.com/GGPtHX3.png" group-title="Italy",Teleromagna (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/teleromagna.m3u8
+#EXTINF:-1 tvg-id="TeleSanDomenico.it@SD" tvg-logo="https://i.imgur.com/l52v9uv.png" group-title="Italy",TeleSanDomenico (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telesandomenico.m3u8
+#EXTINF:-1 tvg-id="Telestense.it@SD" tvg-logo="https://i.imgur.com/E3ZVcJ3.png" group-title="Italy",Telestense (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telestense.m3u8
+#EXTINF:-1 tvg-id="TelesudTrapani.it@SD" tvg-logo="https://i.imgur.com/JNohS1G.png" group-title="Italy",Telesud Trapani (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telesud-trapani.m3u8
+#EXTINF:-1 tvg-id="Teletricolore.it@SD" tvg-logo="https://i.imgur.com/GajzIN6.png" group-title="Italy",Teletricolore (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/teletricolore.m3u8
+#EXTINF:-1 tvg-id="TeleTusciaSabina2000.it@SD" tvg-logo="https://i.imgur.com/cfexNL9.png" group-title="Italy",TeleTusciaSabina 2000 (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/teletusciasabina-2000.m3u8
+#EXTINF:-1 tvg-id="Televallo.it@SD" tvg-logo="https://i.imgur.com/SfGVu6a.png" group-title="Italy",Televallo (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/televallo.m3u8
+#EXTINF:-1 tvg-id="TeleVenezia.it@SD" tvg-logo="https://i.imgur.com/RG4o4Ni.png" group-title="Italy",TeleVenezia (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/televenezia.m3u8
+#EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-logo="https://i.imgur.com/fPmvbGH.png" group-title="Italy",TGCom24 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tgcom24.m3u8
+#EXTINF:-1 tvg-id="ThePetCollective.us@Italy" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="Italy",The Pet Collective Italy (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/the-pet-collective-italy.m3u8
+#EXTINF:-1 tvg-id="TLTMolise.it@SD" tvg-logo="https://i.imgur.com/4G8fqtn.png" group-title="Italy",TLT Molise (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tlt-molise.m3u8
+#EXTINF:-1 tvg-id="TopCrime.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Top_Crime_-_Logo_2013.svg/960px-Top_Crime_-_Logo_2013.svg.png" group-title="Italy",Top Crime (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/top-crime.m3u8
+#EXTINF:-1 tvg-id="TRSport.it@SD" tvg-logo="https://i.imgur.com/ELXmaqg.png" group-title="Italy",TR Sport (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/tr-sport.m3u8
+#EXTINF:-1 tvg-id="TrentinoTV.it@SD" tvg-logo="https://i.imgur.com/Xcw3TRB.png" group-title="Italy",Trentino TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/trentino-tv.m3u8
+#EXTINF:-1 tvg-id="TSNTeleSondrioNews.it@SD" tvg-logo="https://i.imgur.com/eE37h7Q.png" group-title="Italy",TSN TeleSondrio News (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tsn-telesondrio-news.m3u8
+#EXTINF:-1 tvg-id="TV7Benevento.it@SD" tvg-logo="https://i.imgur.com/VBhVaKB.png" group-title="Italy",TV7 Benevento (288p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv7-benevento.m3u8
+#EXTINF:-1 tvg-id="TV7Triveneta.it@SD" tvg-logo="https://i.imgur.com/ndFoo4V.png" group-title="Italy",TV7 Triveneta (562p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv7-triveneta.m3u8
+#EXTINF:-1 tvg-id="TV8.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TV8_logo.svg/500px-TV8_logo.svg.png" group-title="Italy",TV8 (Italy) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv8-italy.m3u8
+#EXTINF:-1 tvg-id="tv9Telemaremma.it@HD" tvg-logo="https://i.imgur.com/3WAyf6H.png" group-title="Italy",tv9 Telemaremma (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv9-telemaremma.m3u8
+#EXTINF:-1 tvg-id="TV2000.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" group-title="Italy",TV2000 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv2000.m3u8
+#EXTINF:-1 tvg-id="TVCampane1.it@SD" tvg-logo="https://i.imgur.com/GsdVpll.png" group-title="Italy",TV Campane 1 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-campane-1.m3u8
+#EXTINF:-1 tvg-id="TVPrato.it@SD" tvg-logo="https://i.imgur.com/72mAJtf.png" group-title="Italy",TV Prato (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-prato.m3u8
+#EXTINF:-1 tvg-id="TVQuiModena.it@SD" tvg-logo="https://i.imgur.com/YfMVNDE.png" group-title="Italy",TV Qui Modena (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-qui-modena.m3u8
+#EXTINF:-1 tvg-id="TVSei.it@SD" tvg-logo="https://i.imgur.com/H8fklOG.png" group-title="Italy",TV Sei (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-sei.m3u8
+#EXTINF:-1 tvg-id="TVYesItalia.it@SD" tvg-logo="https://i.imgur.com/3CDxatu.png" group-title="Italy",TV Yes Italia (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-yes-italia.m3u8
+#EXTINF:-1 tvg-id="TVAVicenza.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0f/TVA_Vicenza_-_Logo_2018.svg/512px-TVA_Vicenza_-_Logo_2018.svg.png" group-title="Italy",TVA Vicenza (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tva-vicenza.m3u8
+#EXTINF:-1 tvg-id="TVL.it@SD" tvg-logo="https://i.imgur.com/2wkSHNI.png" group-title="Italy",TVL (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tvl.m3u8
+#EXTINF:-1 tvg-id="TVRS.it@SD" tvg-logo="https://i.imgur.com/6bxtL6D.png" group-title="Italy",TVRS (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tvrs.m3u8
+#EXTINF:-1 tvg-id="Twentyseven.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Twentyseven_logo.svg/960px-Twentyseven_logo.svg.png" http-user-agent="HbbTV/1.6.1" group-title="Italy",Twentyseven HD (1080p) [Geo-blocked]
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+https://echo-tv.mehmetbahar196842.workers.dev/twentyseven-hd.m3u8
+#EXTINF:-1 tvg-id="UmbriaTV.it@SD" tvg-logo="https://i.imgur.com/olJIJ7c.png" group-title="Italy",Umbria TV (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/umbria-tv.m3u8
+#EXTINF:-1 tvg-id="UniNettunoUniversityTV.it@SD" tvg-logo="https://i.imgur.com/c9So8nf.png" group-title="Italy",UniNettuno University TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/uninettuno-university-tv.m3u8
+#EXTINF:-1 tvg-id="Value24TV.it@SD" tvg-logo="https://i.imgur.com/FdEyI96.png" group-title="Italy",Value 24 TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/value-24-tv.m3u8
+#EXTINF:-1 tvg-id="VeraTV.it@SD" tvg-logo="https://i.imgur.com/7o1bq3p.png" group-title="Italy",Vera TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/vera-tv.m3u8
+#EXTINF:-1 tvg-id="VideoMediterraneo.it@SD" tvg-logo="" group-title="Italy",Video Mediterraneo (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/video-mediterraneo.m3u8
+#EXTINF:-1 tvg-id="VideoRola.it@SD" tvg-logo="https://i.imgur.com/9w54eVy.png" group-title="Italy",Video Rola (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/video-rola.m3u8
+#EXTINF:-1 tvg-id="VideolinaSardegna.it@SD" tvg-logo="https://i.imgur.com/nQwXaef.png" group-title="Italy",Videolina Sardegna (404p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/videolina-sardegna.m3u8
+#EXTINF:-1 tvg-id="VisualRadio.it@SD" tvg-logo="https://i.imgur.com/ah14ah0.png" group-title="Italy",Visual Radio (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/visual-radio.m3u8
+#EXTINF:-1 tvg-id="WaterBear.ch@SD" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" group-title="Italy",WaterBear (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/waterbear.m3u8
+#EXTINF:-1 tvg-id="WeddingTV.it@SD" tvg-logo="https://i.imgur.com/dFCrfbk.png" group-title="Italy",Wedding TV
+https://echo-tv.mehmetbahar196842.workers.dev/wedding-tv.m3u8
+#EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="Italy",Zona DAZN (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/zona-dazn.m3u8

@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BonceTV.cw@SD" tvg-logo="https://i.imgur.com/7cVkllH.png" group-title="Curacao",Bonce TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/bonce-tv.m3u8
+#EXTINF:-1 tvg-id="EnergiaTV.bq@SD" tvg-logo="https://i.imgur.com/GVKjI5c.jpeg" group-title="Curacao",Energia TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/energia-tv.m3u8
+#EXTINF:-1 tvg-id="HypeRadioTV.cw@SD" tvg-logo="https://i.imgur.com/yYAW34T.png" group-title="Curacao",Hype Radio TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hype-radio-tv.m3u8
+#EXTINF:-1 tvg-id="NosPais.cw@SD" tvg-logo="https://i.imgur.com/ZUob2uZ.png" group-title="Curacao",Nos Pais (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/nos-pais.m3u8
+#EXTINF:-1 tvg-id="TVDirect13.cw@SD" tvg-logo="https://i.imgur.com/T2IbQqv.png" group-title="Curacao",TV Direct 13 (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-direct-13.m3u8
+#EXTINF:-1 tvg-id="VAMTV.cw@SD" tvg-logo="https://i.imgur.com/CD1PffA.png" group-title="Curacao",VAM TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/vam-tv.m3u8
