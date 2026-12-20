@@ -1,21 +1,46 @@
 [
  {
   "name": "90210",
-  "logo": "https://images.pluto.tv/channels/65a67dd13af63d0008257f17/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/65a67dd13af63d0008257f17",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/65a67dd13af63d0008257f17/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29951/",
   "play": "/90210.m3u8"
  },
  {
+  "name": "Akiba Anime",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69690c6ea1b03f531587d2c2/solidLogoPNG_1784549597168.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32014/"
+ },
+ {
   "name": "Alle hassen Chris",
-  "logo": "https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/622f6e1e2792150007e0b2ff",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/622f6e1e2792150007e0b2ff/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18863/",
   "play": "/alle-hassen-chris.m3u8"
  },
  {
-  "name": "Awkward (Germany)",
-  "logo": "https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/62bc1784120ba80007935aaa",
+  "name": "Anger Management",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/655ca57e4261ca00080b3a04/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29952/"
+ },
+ {
+  "name": "Auction Hunters",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5ede45d077746000072be0fe/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30234/"
+ },
+ {
+  "name": "Auto Motor Sport",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5f760c3d41aa2d0007bfde19/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29499/"
+ },
+ {
+  "name": "Awkward",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/62bc1784120ba80007935aaa/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30208/",
   "play": "/awkward-germany.m3u8"
+ },
+ {
+  "name": "Axel!",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/667d63d236a2f90008f72269/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30133/"
  },
  {
   "name": "Beauty and the Beast",
@@ -23,21 +48,61 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/32883/"
  },
  {
-  "name": "Becker (Germany)",
-  "logo": "https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/630348a54c48ce00077eb6c7",
+  "name": "Becker",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/630348a54c48ce00077eb6c7/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29699/",
   "play": "/becker-germany.m3u8"
  },
  {
+  "name": "Beverly Hills 90210",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/60afb576053df900076fa2f0/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30399/"
+ },
+ {
   "name": "BIG BROTHER CLASSIC",
-  "logo": "https://images.pluto.tv/channels/663e09e4b18d700008e48dcf/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/663e09e4b18d700008e48dcf",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/663e09e4b18d700008e48dcf/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29706/",
   "play": "/big-brother-classic.m3u8"
  },
  {
-  "name": "CC Pluto TV",
-  "logo": "https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/5d4947590ba40f75dc29c26b",
+  "name": "Blue Mountain State",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/67ff7dd84906b1acfad97330/solidLogoPNG_1748596737095.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30382/"
+ },
+ {
+  "name": "BVB-Frauen",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/66337ea1307fa300082c28a0/solidLogoPNG_1755794338758.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31330/"
+ },
+ {
+  "name": "Büro, Büro",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/697a05f9539a4a433a64cb53/solidLogoPNG_1789479440129.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32491/"
+ },
+ {
+  "name": "Cagney & Lacey",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6a7066ff2cfd341eb5f95300/solidLogoPNG_1785751652415.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32423/"
+ },
+ {
+  "name": "Call My Agent!",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69776f2b2c00406316a01945/solidLogoPNG_1770911802379.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30270/"
+ },
+ {
+  "name": "Chaos City",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/60afbad343e3840007164348/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18887/"
+ },
+ {
+  "name": "Cheers",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/611e7f224676bf00076a4d8d/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30360/"
+ },
+ {
+  "name": "Comedy Central Pluto TV",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5d4947590ba40f75dc29c26b/solidLogoPNG_1789028182543.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30049/",
   "play": "/cc-pluto-tv.m3u8"
  },
  {
@@ -46,16 +111,56 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/18827/"
  },
  {
+  "name": "Dating hinter Gittern",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/691b2b690d121b44ad4a53ef/solidLogoPNG_1768906011060.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29416/"
+ },
+ {
+  "name": "Dating Naked UK",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64be826b0e086a0009d95779/solidLogoPNG_1781187966236.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32025/"
+ },
+ {
   "name": "DAZN Darts x Pluto TV",
-  "logo": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64b67f0424ade50008a3be17/solidLogoPNG.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/28930/",
   "play": "/dazn-darts-x-pluto-tv.m3u8"
  },
  {
   "name": "DAZN Heldinnen x Pluto TV",
-  "logo": "https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/64afe50c5dc16600087f3227",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64afe50c5dc16600087f3227/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29816/",
   "play": "/dazn-heldinnen-x-pluto-tv.m3u8"
+ },
+ {
+  "name": "Der Bergdoktor",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69b0167477cdde1f05c8a625/solidLogoPNG_1777303231853.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31126/"
+ },
+ {
+  "name": "Der Chef",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/67dc21ce5a15c0759a07ee19/solidLogoPNG_1762189766126.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31515/"
+ },
+ {
+  "name": "Der Denver-Clan",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/62cebd7302478b00073a6b71/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29461/"
+ },
+ {
+  "name": "Der Fahnder",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/68aec817c9b5923e05e43bc5/solidLogoPNG_1789031034654.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32490/"
+ },
+ {
+  "name": "Die Addams Family",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6a7066a121d112e4a8635f36/solidLogoPNG_1787660991761.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32294/"
+ },
+ {
+  "name": "Die fliegenden Ärzte",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/688734b9035d6ef9c34aac16/solidLogoPNG_1758284320479.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29104/"
  },
  {
   "name": "Die Nanny",
@@ -63,15 +168,40 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/29672/"
  },
  {
+  "name": "Die Straßen von San Francisco",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6a0c2206a7b5a6c5604f7f9d/solidLogoPNG_1792766972957.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32618/"
+ },
+ {
   "name": "DMAX",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6a9a94817b2b887bbcb7b79a/solidLogoPNG_1797253325808.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/32895/"
+ },
+ {
+  "name": "Dominance FC TV",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/685aaec481c345899e4458bb/solidLogoPNG_1750773594483.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/20047/"
+ },
+ {
+  "name": "Don Matteo",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/686d004094a028da3aac8cb0/solidLogoPNG_1759148249146.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30084/"
  },
  {
   "name": "Drake & Josh",
   "logo": "https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png",
   "url": "https://pluto.tv/gsa/live-tv/65a67c494a10d800085cab06",
   "play": "/drake-josh.m3u8"
+ },
+ {
+  "name": "Dyn Sport Mix",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6866525c8a412a0e95c438b4/solidLogoPNG_1753770799666.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31682/"
+ },
+ {
+  "name": "Ein Hauch von Himmel",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/682452dbb19ce6d4a30b496c/solidLogoPNG_1753686999998.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32228/"
  },
  {
   "name": "Eine himmlische Familie",
@@ -84,10 +214,40 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/29446/"
  },
  {
+  "name": "F.B.I. Files",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64eddce19001910008df22b8/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30387/"
+ },
+ {
+  "name": "FIFA+",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/660bfc032433010008def35a/solidLogoPNG_1750064741520.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31483/"
+ },
+ {
+  "name": "Flipper",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/68d277fb12bf71eaaed3e9f1/solidLogoPNG_1765786137783.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30037/"
+ },
+ {
+  "name": "Frasier",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/62cebf042ffc6d0007c4e59a/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30161/"
+ },
+ {
   "name": "Germany Shore",
-  "logo": "https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/6447dea7e94c380008dba94c",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6447dea7e94c380008dba94c/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/28804/",
   "play": "/germany-shore.m3u8"
+ },
+ {
+  "name": "Hausmeister Krause",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/622f6faf65be650007f57aab/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30193/"
+ },
+ {
+  "name": "Hell's Kitchen",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/644257fe7cb4b100081ed874/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29829/"
  },
  {
   "name": "HGTV",
@@ -95,10 +255,70 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/32915/"
  },
  {
-  "name": "McLeods Tochter",
-  "logo": "https://images.pluto.tv/channels/66c6fcfc6838ee00085beb1a/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/66c6fcfc6838ee00085beb1a",
+  "name": "Ice Pilots",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5ce40f42ba7f7f5ea9518fe1/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18878/"
+ },
+ {
+  "name": "Jane the Virgin",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6ae0d2d16cf9bbab9965faf8/solidLogoPNG_1794572902370.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32770/"
+ },
+ {
+  "name": "Kommissar Rex",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69f0802b40ffd5e0717dd952/solidLogoPNG_1785145798565.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32040/"
+ },
+ {
+  "name": "KultKrimi",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5cb5cfe5caf83414128f209e/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29364/"
+ },
+ {
+  "name": "KultKrimi: Der Alte",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/65dde5ef28730900089af7cf/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29693/"
+ },
+ {
+  "name": "KultKrimi: Der Kommissar",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/65dde626ec9fda0008b3dc89/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/19868/"
+ },
+ {
+  "name": "KultKrimi: Derrick",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/65dde5848145cb00083277f6/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29069/"
+ },
+ {
+  "name": "KultKrimi: Ein Fall für zwei",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/68590366010ddd78ef837d29/solidLogoPNG_1751971998356.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29397/"
+ },
+ {
+  "name": "Ladykracher",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/667d3534ca74680008696051/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/19858/"
+ },
+ {
+  "name": "Love Boat",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/655ca3d1fbc15b00081f1186/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29091/"
+ },
+ {
+  "name": "McLeods Töchter",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/66c6fcfc6838ee00085beb1a/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/20075/",
   "play": "/mcleods-tochter.m3u8"
+ },
+ {
+  "name": "Melrose Place",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64be745340962900080b55e7/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/20260/"
+ },
+ {
+  "name": "Merhaba Türkische Serien",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6864e8f264d94c1425fb4563/solidLogoPNG_1781707031535.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31732/"
  },
  {
   "name": "MODUS Super Series Darts",
@@ -106,9 +326,54 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/28912/"
  },
  {
+  "name": "MTV Catfish TV Show",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5db6a697d5f34a000934cd13/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31859/"
+ },
+ {
+  "name": "MTV Caught in the Act",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64c11d0f060e830008ed3eee/solidLogoPNG_1780494661155.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31797/"
+ },
+ {
+  "name": "MTV Ink Master",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5caf330ea5068259a32320fd/solidLogoPNG_1783598886471.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31691/"
+ },
+ {
+  "name": "MTV Pluto TV",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5caf325764025859afdd6c4d/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30042/"
+ },
+ {
+  "name": "MTV Reality",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/685136fb33a52de120bbb086/solidLogoPNG_1783324321044.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31744/"
+ },
+ {
+  "name": "MTV Ridiculousness",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5f9847fd513250000728a9a5/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31929/"
+ },
+ {
+  "name": "MTV Teen Mom",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5cffcf5686dfe15595fb3f56/solidLogoPNG_1750154726374.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31858/"
+ },
+ {
+  "name": "Naruto",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/65d5fc39a25d5e00082895c4/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/28847/"
+ },
+ {
   "name": "NCIS: New Orleans",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69fca82ff6ac24413f5338fa/solidLogoPNG_1778165914933.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/31815/"
+ },
+ {
+  "name": "NFL Channel",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6a6a02dc05520fcba93df783/solidLogoPNG_1785333546555.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32022/"
  },
  {
   "name": "Nick Jr. Club (Germany) (720p)",
@@ -133,9 +398,14 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/30063/"
  },
  {
+  "name": "Perry Mason",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64eddc3485efec00085b0369/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29723/"
+ },
+ {
   "name": "Pluto TV Adult Animation",
-  "logo": "https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png",
-  "url": "https://pluto.tv/gsa/live-tv/67f68bd2135aeda9ddf0ef54",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/67f68bd2135aeda9ddf0ef54/solidLogoPNG_1746816412495.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30398/",
   "play": "/pluto-tv-adult-animation.m3u8"
  },
  {
@@ -145,9 +415,14 @@
   "play": "/pluto-tv-animals.m3u8"
  },
  {
+  "name": "Pluto TV Anime",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/608181d420fc8500075f612a/solidLogoPNG_1747395462797.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18832/"
+ },
+ {
   "name": "Pluto TV Britische Serien",
-  "logo": "https://images.pluto.tv/channels/677e5a3d7bffa6000808dbf2/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/677e5a3d7bffa6000808dbf2",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/677e5a3d7bffa6000808dbf2/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30747/",
   "play": "/pluto-tv-britische-serien.m3u8"
  },
  {
@@ -157,15 +432,20 @@
   "play": "/pluto-tv-bud-terence-germany.m3u8"
  },
  {
+  "name": "Pluto TV Christmas",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dc29179c928a600093a7747/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32662/"
+ },
+ {
   "name": "Pluto TV Crime",
-  "logo": "https://images.pluto.tv/channels/5e7b6c60fd20c50007910bf5/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/5e7b6c60fd20c50007910bf5",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5e7b6c60fd20c50007910bf5/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30425/",
   "play": "/pluto-tv-crime.m3u8"
  },
  {
   "name": "Pluto TV Deutsche Comedy",
-  "logo": "https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png",
-  "url": "https://pluto.tv/gsa/live-tv/6672f49f61a39900089db68e",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6672f49f61a39900089db68e/solidLogoPNG_1748857140549.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/27338/",
   "play": "/pluto-tv-deutsche-comedy.m3u8"
  },
  {
@@ -173,6 +453,11 @@
   "logo": "https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoPNG.png",
   "url": "https://pluto.tv/gsa/live-tv/5ad9b8551b95267e225e59c1",
   "play": "/pluto-tv-explore.m3u8"
+ },
+ {
+  "name": "Pluto TV Fireplace",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5be1c0d81843b56328bc3fba/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32664/"
  },
  {
   "name": "Pluto TV Food",
@@ -187,9 +472,14 @@
   "play": "/pluto-tv-haialarm.m3u8"
  },
  {
+  "name": "Pluto TV Horror",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/62f4f4b88157cf00075c22db/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29658/"
+ },
+ {
   "name": "Pluto TV Horror-Serien",
-  "logo": "https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoPNG_1749796239058.png",
-  "url": "https://pluto.tv/gsa/live-tv/67ff7d9c7fc25e0e72451bc9",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/67ff7d9c7fc25e0e72451bc9/solidLogoPNG_1749796238419.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30630/",
   "play": "/pluto-tv-horror-serien.m3u8"
  },
  {
@@ -203,6 +493,11 @@
   "logo": "https://images.pluto.tv/channels/5dde47b63585b500099f74ec/colorLogoPNG.png",
   "url": "https://pluto.tv/gsa/live-tv/5dde47b63585b500099f74ec",
   "play": "/pluto-tv-kultfilme.m3u8"
+ },
+ {
+  "name": "Pluto TV Mistletoe",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5d767a76367b89cf0032550d/solidLogoPNG_1761128648702.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32663/"
  },
  {
   "name": "Pluto TV Movies",
@@ -223,21 +518,26 @@
   "play": "/pluto-tv-nature.m3u8"
  },
  {
+  "name": "Pluto TV Paranormal",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5f98487036af340008da1e37/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30052/"
+ },
+ {
   "name": "Pluto TV Polizeiserien",
-  "logo": "https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png",
-  "url": "https://pluto.tv/gsa/live-tv/64be64445dc166000899ce75",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64be64445dc166000899ce75/solidLogoPNG_1753350668619.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29771/",
   "play": "/pluto-tv-polizeiserien.m3u8"
  },
  {
   "name": "Pluto TV Serie",
-  "logo": "https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/5dc190f7bfed110009d934c3",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dc190f7bfed110009d934c3/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29679/",
   "play": "/pluto-tv-serie.m3u8"
  },
  {
   "name": "Pluto TV Sitcoms",
-  "logo": "https://images.pluto.tv/channels/5d767ab2b456c8cf265ce921/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/5d767ab2b456c8cf265ce921",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5d767ab2b456c8cf265ce921/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30323/",
   "play": "/pluto-tv-sitcoms.m3u8"
  },
  {
@@ -264,6 +564,11 @@
   "play": "/pluto-tv-star-trek-animation.m3u8"
  },
  {
+  "name": "Pluto TV True Crime",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/615333098185f00008715a56/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29712/"
+ },
+ {
   "name": "Pluto TV Western",
   "logo": "https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png",
   "url": "https://pluto.tv/gsa/live-tv/630dd3b2605f140007e002f5",
@@ -276,34 +581,94 @@
   "play": "/pluto-tv-western-serien.m3u8"
  },
  {
-  "name": "Red Bull TV DE (1080p)",
-  "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/5e7cb84a172a0f0007da69e4",
+  "name": "Profiling Paris",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/67d984c989788ef7f058b084/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18925/"
+ },
+ {
+  "name": "Red Bull TV",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5e7cb84a172a0f0007da69e4/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29809/",
   "play": "/red-bull-tv-de.m3u8"
  },
  {
-  "name": "Sabrina: Total verhext!",
-  "logo": "https://images.pluto.tv/channels/622f40c901d4b70007ad7609/colorLogoPNG.png",
+  "name": "Rules of Engagement",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64be635a40962900080aaca5/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/20381/"
+ },
+ {
+  "name": "Sabrina - Total verhext!",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/622f40c901d4b70007ad7609/solidLogoPNG.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/29094/",
   "play": "/sabrina-total-verhext.m3u8"
  },
  {
-  "name": "South Park: Butters Collection (Germany)",
-  "logo": "https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/646b14a0e94c3800082a8d3a",
+  "name": "Sanctuary",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5e7de99bc5200300072e971a/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32474/"
+ },
+ {
+  "name": "Saving Hope",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/666fe4768768aa0008c31ddf/solidLogoPNG_1768982344485.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31374/"
+ },
+ {
+  "name": "Schlosshotel Orth",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69b01641a9b840a456a11c18/solidLogoPNG_1775134475322.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31117/"
+ },
+ {
+  "name": "Schnell ermittelt",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69b968a58323ef2714d1aa36/solidLogoPNG_1773832058732.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31119/"
+ },
+ {
+  "name": "Scorpion",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/66c6fb43489bab0008b6f7cd/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32685/"
+ },
+ {
+  "name": "South Park: Butters Collection",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/646b14a0e94c3800082a8d3a/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18927/",
   "play": "/south-park-butters-collection-germany.m3u8"
  },
  {
+  "name": "South Park: Cartman Collection",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/646b14747cb4b1000875724d/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18855/"
+ },
+ {
+  "name": "South Park: Kenny Collection",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/646b1404ee6a2f00082b5d66/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/19106/"
+ },
+ {
+  "name": "South Park: Kyle Collection",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/646b14d0e1979c0008915a09/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18859/"
+ },
+ {
   "name": "South Park: Original Version",
-  "logo": "https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/646b150a15939400089e2702",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/646b150a15939400089e2702/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18898/",
   "play": "/south-park-original-version.m3u8"
+ },
+ {
+  "name": "South Park: Stan Collection",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/646b1438e94c3800082a8cff/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/19300/"
  },
  {
   "name": "SpongeBob Schwammkopf (720p)",
   "logo": "https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoPNG.png",
   "url": "https://pluto.tv/gsa/live-tv/5d00e8adaab96b5635b2a005",
   "play": "/spongebob-schwammkopf.m3u8"
+ },
+ {
+  "name": "Stand-up Comedy",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/663e09b341af640008c1b68c/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31725/"
  },
  {
   "name": "Star Trek: The Next Generation",
@@ -317,10 +682,20 @@
   "play": "/star-trek-the-original-series-germany.m3u8"
  },
  {
+  "name": "Stromberg",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/686cff3224918d4300fa542b/solidLogoPNG_1753976762555.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/20012/"
+ },
+ {
   "name": "Takeshi's Castle",
-  "logo": "https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoPNG.png",
-  "url": "https://pluto.tv/gsa/live-tv/6054a9f4bc8a5f000771504c",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6054a9f4bc8a5f000771504c/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30209/",
   "play": "/takeshi-s-castle.m3u8"
+ },
+ {
+  "name": "Talk?Now!",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69fdad036979c4ef42dd4115/solidLogoPNG_1789565117731.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32754/"
  },
  {
   "name": "Tele 5",
@@ -328,10 +703,25 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/32913/"
  },
  {
+  "name": "Telenovela ZDF",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5cb5d043a461406ffe3fb2de/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29488/"
+ },
+ {
+  "name": "Tennis Channel",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6870c9333ffa5e0c914e9205/solidLogoPNG_1756708387279.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/28834/"
+ },
+ {
   "name": "The L Word – Wenn Frauen lieben",
-  "logo": "https://images.pluto.tv/channels/68d2759a59fd82da3226492d/colorLogoPNG_1769617985920.png",
-  "url": "https://pluto.tv/gsa/live-tv/68d2759a59fd82da3226492d",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/68d2759a59fd82da3226492d/solidLogoPNG_1769617985920.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/28785/",
   "play": "/the-l-word-wenn-frauen-lieben.m3u8"
+ },
+ {
+  "name": "The Real Housewives",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/677fb0231da79bfe4fb0bf4e/solidLogoPNG_1761917751246.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29044/"
  },
  {
   "name": "TLC",
@@ -339,14 +729,64 @@
   "url": "https://pluto.tv/gsa/watch/live-tv/32912/"
  },
  {
+  "name": "Top Gear",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/64c109735dc1660008a4a2dc/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30080/"
+ },
+ {
+  "name": "TV TOTAL",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6ad9ddefad2a7ff10b4e72c8/solidLogoPNG_1792663079896.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32867/"
+ },
+ {
+  "name": "Täterjagd",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/642abea1283aa4000805bb5b/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30396/"
+ },
+ {
   "name": "Ultimate Hype",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6a8eaea2fad3326545c281f1/solidLogoPNG_1789638704317.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/32529/"
  },
  {
+  "name": "Unentdeckt – Mörder unter uns",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/650adc3198020f000862eed4/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31898/"
+ },
+ {
+  "name": "Vier Frauen und ein Todesfall",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69b0160da9b840a456a11b4a/solidLogoPNG_1775136896726.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/31116/"
+ },
+ {
+  "name": "Voll daneben, voll im Leben",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/63763b405a978700078011a8/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32737/"
+ },
+ {
+  "name": "Weihnachtskino",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/684ac14b5965a2fd49583311/solidLogoPNG_1757587714338.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/26904/"
+ },
+ {
+  "name": "Wicked Tuna",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/65253d66c52b3600083d8dd2/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/29100/"
+ },
+ {
   "name": "Will&Grace",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/697a0577f9c3aa5a215a4ef8/solidLogoPNG_1769604535866.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/31670/"
+ },
+ {
+  "name": "World Poker Tour",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5ad9b7aae738977e2c312132/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/18928/"
+ },
+ {
+  "name": "X-Factor: Das Unfassbare",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/642d7e029189ce0008958af5/solidLogoPNG.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/30118/"
  },
  {
   "name": "Yu-Gi-Oh!",
