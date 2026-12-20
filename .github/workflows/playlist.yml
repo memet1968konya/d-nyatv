@@ -37,7 +37,7 @@ jobs:
       - run: python3 scripts/stable.py
       - name: Değişen listeyi kaydet
         run: |
-          git add -f playlists/dunya.m3u playlists/count.txt playlists/routes playlists/sabit.m3u
+          git add -f playlists/aliases.json playlists/countries.json playlists/countries playlists/dunya.m3u playlists/count.txt playlists/routes playlists/sabit.m3u
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
