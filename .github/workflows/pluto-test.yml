@@ -12,6 +12,10 @@ jobs:
       - name: Tele 5 ve kontrol kanalı
         run: |
           python3 -u - <<'PY'
+          import subprocess,shutil
+          if not shutil.which("ffmpeg"):
+              subprocess.run(['sudo','apt-get','update','-qq'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+              subprocess.run(['sudo','apt-get','install','-qq','-y','ffmpeg'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
           from urllib.request import urlopen, HTTPRedirectHandler,build_opener
           from urllib.parse import urljoin,urlsplit
           class Trace(HTTPRedirectHandler):
@@ -22,6 +26,11 @@ jobs:
           for label,url in [('Tele5-Worker','https://echo-tv.mehmetbahar196842.workers.dev/pluto-6b083805edfa1ae713a664d9.m3u8'),('Tele5','https://jmp2.uk/plu-6b083805edfa1ae713a664d9.m3u8'),('90210','https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8')]:
               print('TEST',label)
               try:
+                  if label=='Tele5' and shutil.which('ffmpeg'):
+                      try:
+                          p=subprocess.run(['ffmpeg','-nostdin','-v','error','-i',url,'-map','0:v:0','-frames:v','1','-f','framemd5','-'],capture_output=True,timeout=32)
+                          print('TEST frame',p.returncode,any(l.startswith(b'0,') for l in p.stdout.splitlines()),[x for x in ['403','404','Invalid data','Unable to open','error when loading','Invalid key','timed out'] if x.encode() in p.stderr])
+                      except subprocess.TimeoutExpired:print('TEST timeout')
                   for depth in range(4):
                       with opener.open(url,timeout=10) as r:
                           data=r.read(150000 if depth<2 else 4096)
@@ -34,5 +43,9 @@ jobs:
                           links=[v for v in s.splitlines() if v and not v.startswith('#')]
                           if not links:break
                           url=urljoin(r.url,links[0] if '#EXT-X-STREAM-INF' in s else links[-2 if len(links)>1 else -1])
-              except Exception as e: print('TEST error',type(e).__name__,getattr(e,'code',0),urlsplit(url).hostname)
+              except Exception as e:
+                  print('TEST error',type(e).__name__,getattr(e,'code',0),urlsplit(url).hostname)
+                  if hasattr(e,'headers') and label=='Tele5-Worker':
+                      body=e.read(20000).lower()
+                      print('TEST response',e.headers.get('server'),e.headers.get('cf-mitigated'),[s for s in ['error 1010','error 1020','error 1003','error 1033','forbidden','attention required','just a moment','blocked','access denied','challenge-platform'] if s.encode() in body])
           PY
