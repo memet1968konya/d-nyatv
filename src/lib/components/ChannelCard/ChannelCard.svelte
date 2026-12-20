@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SITE_BASE as siteBase } from '$lib/constants'
   import type { ModalContext } from '$lib/modal.svelte'
   import type { Channel, Logo } from '$lib/types'
   import { toast } from '@zerodevx/svelte-toast'
@@ -31,7 +32,7 @@
 
   async function showLogos() {
     try {
-      const logosBuffer = await fetch(channel.logosPath).then(res => res.arrayBuffer())
+      const logosBuffer = await fetch(siteBase + channel.logosPath).then(res => res.arrayBuffer())
 
       const logos = unpack<Logo.Type>(logosBuffer)
 

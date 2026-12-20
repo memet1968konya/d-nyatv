@@ -1,3 +1,4 @@
+import { SITE_BASE as siteBase } from '$lib/constants'
 import { toast } from '@zerodevx/svelte-toast'
 import { unpackObject } from '$lib/utils'
 import type { Channel } from '$lib/types'
@@ -25,7 +26,7 @@ class ChannelModalManager {
 
     try {
       const channelBuffer = await fetch(
-        `/data/channels/${countryCode}/${channelSlug}/_data.msgpack`,
+        `${siteBase}/data/channels/${countryCode}/${channelSlug}/_data.msgpack`,
         { signal: this.#abortController.signal }
       ).then(res => res.arrayBuffer())
 

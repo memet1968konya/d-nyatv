@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SITE_BASE as siteBase } from '$lib/constants'
   import { scrollToSelected } from '$lib/actions'
   import type { Channel } from '$lib/types'
   import * as Icon from '$lib/icons'
@@ -27,7 +28,7 @@
   function openChannel() {
     const [channelSlug, countryCode] = channel.id.split('.')
 
-    pushState(`/channels/${countryCode}/${channelSlug}`, {
+    pushState(`${siteBase}/channels/${countryCode}/${channelSlug}`, {
       channelId: channel.id
     })
   }
@@ -37,7 +38,7 @@
   class="p-2.5 rounded-md cursor-pointer"
   class:selected={isSelected}
   onclick={onClick}
-  href={channel.pagePath}
+  href={siteBase + channel.pagePath}
   data-sveltekit-reload={page.url.pathname !== '/'}
   tabindex="0"
   title={channel.uniqueName}

@@ -1,3 +1,4 @@
+import { SITE_BASE as siteBase } from '$lib/constants'
 import type { Channel } from '$lib/types'
 import sjs from '@freearhey/search-js'
 import { unpack } from '$lib/utils'
@@ -12,7 +13,7 @@ self.onmessage = async (event: MessageEvent) => {
   try {
     switch (type) {
       case 'INIT': {
-        const searchableBuffer = await fetch('/data/searchable.msgpack').then(res =>
+        const searchableBuffer = await fetch(siteBase + '/data/searchable.msgpack').then(res =>
           res.arrayBuffer()
         )
 

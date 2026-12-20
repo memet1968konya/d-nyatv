@@ -1,14 +1,14 @@
 import { build, files, version } from '$service-worker'
 
-const ASSETS_CACHE_KEY = `assets_${version}`
-const OFFLINE_CACHE_KEY = `offline_${version}`
+const ASSETS_CACHE_KEY = `d-nyatv-assets_${version}`
+const OFFLINE_CACHE_KEY = `d-nyatv-offline_${version}`
 
 const filteredFiles = files.filter(
 	file =>
-		!file.startsWith('/data/channels/') &&
-		!file.startsWith('/data/channels.') &&
-		!file.startsWith('/data/streams.') &&
-		!file.startsWith('/data/feeds.')
+		!file.includes('/data/channels/') &&
+		!file.includes('/data/channels.') &&
+		!file.includes('/data/streams.') &&
+		!file.includes('/data/feeds.')
 )
 const assetsToCache = [...build, ...filteredFiles]
 const assetsMap = new Set(assetsToCache)
@@ -31,7 +31,7 @@ self.addEventListener('activate', event => {
 			.keys()
 			.then(async keys => {
 				for (const key of keys) {
-					if (key !== ASSETS_CACHE_KEY) await caches.delete(key)
+					if (key.startsWith('d-nyatv-') && key !== ASSETS_CACHE_KEY && key !== OFFLINE_CACHE_KEY) await caches.delete(key)
 				}
 
 				self.clients.claim()
@@ -66,7 +66,7 @@ self.addEventListener('fetch', event => {
 	const isSameOrigin = url.host === self.location.host
 	const isStaticAsset = isSameOrigin && assetsMap.has(url.pathname)
 	const skipBecauseUncached = event.request.cache === 'only-if-cached' && !isStaticAsset
-	if (isHttp && isSameOrigin && !isDevServerRequest && !skipBecauseUncached) {
+	if (url.href.startsWith(self.registration.scope) && isHttp && isSameOrigin && !isDevServerRequest && !skipBecauseUncached) {
 		event.respondWith(
 			(async () => {
 				const cachedAsset = isStaticAsset && (await caches.match(event.request))

@@ -2,7 +2,7 @@
   "name": "iptv-org",
   "short_name": "iptv-org",
   "description": "User editable database for TV channels",
-  "id": "/",
+  "id": "/d-nyatv/",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -27,7 +27,7 @@
     }
   ],
   "share_target": {
-    "action": "/",
+    "action": "./",
     "method": "GET",
     "params": {
       "text": "q"

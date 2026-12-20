@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SITE_BASE as siteBase } from '$lib/constants'
   import { downloadMode } from '$lib/downloadMode.svelte'
   import { channelModal } from '$lib/channelModal.svelte'
   import type { ModalContext } from '$lib/modal.svelte'
@@ -49,7 +50,7 @@
     const [channelSlug, countryCode] = channel.id.split('.')
 
     channelModal.setOriginUrl(new URL(window.location.href))
-    pushState(`/channels/${countryCode}/${channelSlug}`, { channelId: channel.id })
+    pushState(`${siteBase}/channels/${countryCode}/${channelSlug}`, { channelId: channel.id })
   }
 
   const modal = getContext<ModalContext>('modal')
@@ -59,7 +60,7 @@
     event.stopPropagation()
 
     try {
-      const feedsBuffer = await fetch(channel.feedsPath).then(res => res.arrayBuffer())
+      const feedsBuffer = await fetch(siteBase + channel.feedsPath).then(res => res.arrayBuffer())
 
       const feeds = unpack<Feed.Type>(feedsBuffer)
 
@@ -92,7 +93,7 @@
   async function loadStreamsIfNeeded() {
       if(cachedStreams === null) {
         try {
-          const feedsBuffer = await fetch(channel.feedsPath).then(res => res.arrayBuffer())
+          const feedsBuffer = await fetch(siteBase + channel.feedsPath).then(res => res.arrayBuffer())
           cachedStreams = extractStreamsFromFeeds(unpack<Feed.Type>(feedsBuffer))
         } catch (error) {
           toast.push(error.message)
@@ -129,7 +130,7 @@
     event.stopPropagation()
 
     try {
-      const logosBuffer = await fetch(channel.logosPath).then(res => res.arrayBuffer())
+      const logosBuffer = await fetch(siteBase + channel.logosPath).then(res => res.arrayBuffer())
 
       const logos = unpack<Logo.Type>(logosBuffer)
 
@@ -185,7 +186,7 @@
       <div class="flex items-center space-x-2 text-left">
         <a
           onclick={openChannel}
-          href={channel.pagePath}
+          href={siteBase + channel.pagePath}
           tabindex="0"
           class="text-gray-600 dark:text-white hover:underline hover:text-blue-400 truncate whitespace-nowrap"
           title={channel.name}

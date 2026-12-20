@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SITE_BASE as siteBase } from '$lib/constants'
   import { afterNavigate, beforeNavigate, pushState, replaceState } from '$app/navigation'
   import { downloadMode } from '$lib/downloadMode.svelte'
   import { channelModal } from '$lib/channelModal.svelte'
@@ -30,8 +31,8 @@
   onMount(async () => {
     try {
       const [countriesBuffer, channelStubsBuffer] = await Promise.all([
-        fetch('/data/countries.msgpack').then(res => res.arrayBuffer()),
-        fetch('/data/channelStubs.msgpack').then(res => res.arrayBuffer())
+        fetch(siteBase + '/data/countries.msgpack').then(res => res.arrayBuffer()),
+        fetch(siteBase + '/data/channelStubs.msgpack').then(res => res.arrayBuffer())
       ])
 
       countries = unpack(countriesBuffer)
@@ -153,7 +154,7 @@
     <title>iptv-org</title>
   {/if}
   <meta name="description" content="iptv-org is user editable database for TV channels" />
-  <link rel="canonical" href="https://iptv-org.github.io/" />
+  <link rel="canonical" href="https://memet1968konya.github.io/d-nyatv/" />
 </svelte:head>
 
 <header
