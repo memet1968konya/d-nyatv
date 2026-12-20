@@ -32,15 +32,15 @@ for slug in ['avusturya','almanya','isvicre']:
         live[key]=dict(name=name,logo=img[1],url='https://pluto.tv/gsa/live-tv/'+key,play=route)
 
 catalog={'movies':{},'shows':{}}
-paths=['/gsa/movies/','/gsa/shows/','/gsa/watch/live-tv/','/gsa/sitemap/']
+paths=['/gsa/movies/','/gsa/shows/','/gsa/watch/live-tv/']
 queue=set(paths)
 channels={}
 for path in paths:
     try:s=page(path)
     except Exception as e:
         print('PLUTO skip',path,str(e)[:80]);continue
-    for p in sorted(set(re.findall(r'href="(/gsa/(?:movies|shows)/category/[a-z0-9-]+/)"',s))):
-        if p not in queue and len(queue)<40:
+    for p in sorted(set(re.findall(r'href="(/gsa/(?:movies|shows|watch/live-tv)/category/[a-z0-9-]+/)"',s))):
+        if p not in queue and len(queue)<88:
             queue.add(p);paths.append(p)
     before=sum(map(len,catalog.values()))
     for x in objects(s):
@@ -48,7 +48,8 @@ for path in paths:
         if not isinstance(href,str):continue
         if x.get('channelName') and href:
             if not channels:print('PLUTO channel',str({k:x.get(k) for k in ('originId','channelName','href','resolvedfilePathLogo','slug')})[:380])
-            key=str(x.get('originId') or x['id'])
+            pic=re.search(r'/channels/([a-f0-9]{24})/',x.get('resolvedfilePathLogo') or '')
+            key=pic[1] if pic else str(x.get('originId') or x['id'])
             channels[key]=dict(name=x['channelName'],logo=x.get('resolvedfilePathLogo') or '',url='https://pluto.tv/gsa/'+href[href.index('watch/'):] if 'watch/' in href else 'https://pluto.tv/gsa/watch/live-tv/')
         m=re.fullmatch(r'/(?:gsa/|de/)?(movies|shows)/([^/?#]+)/?',href)
         if not m or not isinstance(x.get('title'),str) or not x['title'] or m[2]=='category':continue
@@ -64,7 +65,7 @@ byname={norm(x['name']):k for k,x in live.items()}
 for k,x in channels.items():
     match=k if k in live else byname.get(norm(x['name']))
     if match:
-        live[match]['url']=x['url']
+        live[match].update(x)
     else:live[k]=x
 catalog['live']=live
 folder=root/'pluto'
