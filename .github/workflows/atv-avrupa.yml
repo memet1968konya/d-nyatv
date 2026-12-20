@@ -10,22 +10,24 @@ jobs:
     timeout-minutes: 3
     steps:
       - run: |
+          pip install -q playwright==1.56.0
           python3 - <<'PY'
-          from urllib.request import urlopen
-          from urllib.parse import urljoin,urlsplit
-          import re,html
-          site='https://www.atvavrupa.tv/canli-yayin'
-          urls=[]
-          try:
-              with urlopen(site,timeout=12) as res:
-                  data=html.unescape(res.read().decode('utf8','replace')).replace('\\/','/')
-                  print('ATV page',res.status)
-                  for l in data.splitlines():
-                      if re.search(r'player|\.m3u8|iframe|data-video|<video|livestream|live-stream|data-live',l,re.I):
-                          print('ATV markup',l.strip().split('?')[0][:190])
-                  for link in re.findall(r'https://[a-zA-Z0-9._/-]+\.m3u8',data):
-                      if 'atvavrupa' in link.lower() and urlsplit(link).hostname.endswith('.ercdn.net') and link not in urls:urls.append(link)
-                  print('ATV page links',urls)
-                  print('ATV player',list(set(re.findall(r'(?:https:)?//[\w.-]+(?:/[\w.-]+)*atvavrupa[\w./-]*',data,re.I)))[:8])
-          except Exception as e:print('ATV site error',type(e).__name__)
+          from playwright.sync_api import sync_playwright
+          from urllib.parse import urlsplit
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path='/usr/bin/google-chrome')
+              p=b.new_page()
+              def report(r):
+                  u=urlsplit(r.url)
+                  if '.m3u8' in u.path or '.mpd' in u.path or r.request.resource_type=='media':
+                      print('ATV media',r.status,u.hostname,u.path[:110],bool(u.query))
+              p.on('response',report)
+              p.goto('https://www.atvavrupa.tv/canli-yayin',wait_until='domcontentloaded',timeout=45000)
+              p.wait_for_timeout(5000)
+              print('ATV video',p.locator('video').count())
+              if p.locator('video').count():
+                  p.locator('video').first.evaluate('v=>{v.muted=true;v.play().catch(()=>{})}')
+              p.wait_for_timeout(9000)
+              print('ATV oynatma',p.locator('video').evaluate_all('vs=>vs.map(v=>[v.readyState,v.currentTime])'))
+              b.close()
           PY
