@@ -20,23 +20,12 @@ jobs:
               with urlopen(site,timeout=12) as res:
                   data=html.unescape(res.read().decode('utf8','replace')).replace('\\/','/')
                   print('ATV page',res.status)
+                  for l in data.splitlines():
+                      if re.search(r'player|\.m3u8|iframe|data-video|<video|livestream|live-stream|data-live',l,re.I):
+                          print('ATV markup',l.strip().split('?')[0][:190])
                   for link in re.findall(r'https://[a-zA-Z0-9._/-]+\.m3u8',data):
                       if 'atvavrupa' in link.lower() and urlsplit(link).hostname.endswith('.ercdn.net') and link not in urls:urls.append(link)
                   print('ATV page links',urls)
                   print('ATV player',list(set(re.findall(r'(?:https:)?//[\w.-]+(?:/[\w.-]+)*atvavrupa[\w./-]*',data,re.I)))[:8])
           except Exception as e:print('ATV site error',type(e).__name__)
-          for u in ['https://trkvz-live.ercdn.net/atvavrupa/atvavrupa.m3u8','https://tgn.bozztv.com/dvrfl05/gin-atvavrupa/tracks-v1a1/mono.m3u8']:
-              if u not in urls:urls.append(u)
-          for u in urls[:5]:
-              print('ATV test',u)
-              try:
-                  for i in range(3):
-                      with urlopen(u,timeout=10) as res:
-                          d=res.read(2048 if i==2 else 120000)
-                          print('ATV',i,res.status,urlsplit(res.url).hostname,res.headers.get_content_type(),d.startswith(b'#EXTM3U'),d.count(b'#EXTINF'),d[:1]==b'G' and d[188:189]==b'G')
-                          if not d.startswith(b'#EXTM3U'):break
-                          paths=[x for x in d.decode().splitlines() if x and not x.startswith('#')]
-                          u=urljoin(res.url,paths[0] if b'#EXT-X-STREAM-INF' in d else paths[-2])
-                          if not u.startswith('https://'):break
-              except Exception as e:print('ATV error',type(e).__name__,getattr(e,'code',0))
           PY
