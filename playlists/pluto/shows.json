@@ -17,7 +17,7 @@
  {
   "name": "2027 PDC World Darts Championship",
   "url": "https://pluto.tv/gsa/shows/world-darts-championship/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b1c5eb380b0f280ee209155/poster_1797725327282.jpg?format=webp"
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b1c5eb380b0f280ee209155/poster_1797844576694.jpg?format=webp"
  },
  {
   "name": "21 Jump Street",
@@ -681,13 +681,13 @@
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
  },
  {
   "name": "Die Australien-Saga",
@@ -1340,11 +1340,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa8c37516100013eb0f17/poster_1767386882976.jpg?format=webp"
  },
  {
-  "name": "Mutant X",
-  "url": "https://pluto.tv/gsa/shows/mutant-x-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60eeecb56525fb00134118fc/poster_1767404286847.jpg?format=webp"
- },
- {
   "name": "My Hero Academia",
   "url": "https://pluto.tv/gsa/shows/my-hero-academia/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6ae35a4a4452050dd556e9ce/standard2_3_1793884321743.jpg?format=webp"
@@ -1398,11 +1393,6 @@
   "name": "Perry Mason",
   "url": "https://pluto.tv/gsa/shows/perry-mason-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64f981a4f439aa001301b5dc/standard2_3_1789458841370.jpg?format=webp"
- },
- {
-  "name": "Pimp my Ride",
-  "url": "https://pluto.tv/gsa/shows/pimp-my-ride-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5ce649f5268a0b08eedf94fa/standard2_3_1790722442626.jpg?format=webp"
  },
  {
   "name": "Polizeiruf 110",
@@ -1590,6 +1580,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6970e22351ef20e55565c17b/standard2_3_1773855765118.jpg?format=webp"
  },
  {
+  "name": "Star Trek: Short Treks",
+  "url": "https://pluto.tv/gsa/shows/star-trek-short-treks-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65ae3556debc810013c6aa8a/standard2_3_1790722443794.jpg?format=webp"
+ },
+ {
   "name": "Star Trek: The Next Generation",
   "url": "https://pluto.tv/gsa/shows/star-trek-the-next-generation-ptv5/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/697a0850cd24a9501e1b3b61/standard2_3_1785359161578.jpg?format=webp"
@@ -1686,13 +1681,13 @@
  },
  {
   "name": "The Challenge",
-  "url": "https://pluto.tv/gsa/shows/the-challenge-double-agents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60d483547d70330014d4e4ce/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-challenge-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6528edc091ee7c001a9e8019/standard2_3_1787061961823.jpg?format=webp"
  },
  {
   "name": "The Challenge",
-  "url": "https://pluto.tv/gsa/shows/the-challenge-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6528edc091ee7c001a9e8019/standard2_3_1787061961823.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-challenge-double-agents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60d483547d70330014d4e4ce/poster.jpg?format=webp"
  },
  {
   "name": "The Dresden Files",
@@ -1858,11 +1853,6 @@
   "name": "Will & Grace",
   "url": "https://pluto.tv/gsa/shows/will-and-grace-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b16d0f8fe67523d97c968ee/standard2_3_1796657401708.jpg?format=webp"
- },
- {
-  "name": "Wipeout Canada",
-  "url": "https://pluto.tv/gsa/shows/wipeout-canada-ptv2/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf66/poster_1784613016851.jpg?format=webp"
  },
  {
   "name": "Women Behind Bars",
