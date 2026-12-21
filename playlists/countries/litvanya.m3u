@@ -3,6 +3,8 @@
 https://echo-tv.mehmetbahar196842.workers.dev/2tv.m3u8
 #EXTINF:-1 tvg-id="DelfiTV.lt@SD" tvg-logo="https://i.imgur.com/IFoHP5M.png" group-title="Lithuania",Delfi TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/delfi-tv.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelScandinavia.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Lithuania",Disney Channel Scandinavia (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-scandinavia.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@UkraineBaltics" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" group-title="Lithuania",FILMBOX+ One Ukraine & Baltics (450p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/filmbox-one-ukraine-baltics.m3u8
 #EXTINF:-1 tvg-id="InfoTV.lt@SD" tvg-logo="https://i.imgur.com/EjQtIpM.png" group-title="Lithuania",Info TV (1080p)

@@ -7,6 +7,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/arb-24.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ayaz-tv.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" tvg-logo="https://i.imgur.com/snBMMeH.png" group-title="Azerbaijan",Az TV
 https://echo-tv.mehmetbahar196842.workers.dev/az-tv.m3u8
+#EXTINF:-1 tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="Azerbaijan",CBC (Azerbaijan) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/cbc-azerbaijan.m3u8
 #EXTINF:-1 tvg-id="CBCSport.az@HD" tvg-logo="https://i.imgur.com/3mEdjuq.png" group-title="Azerbaijan",CBC Sport [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbc-sport.m3u8
 #EXTINF:-1 tvg-id="KanalS.az@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" group-title="Azerbaijan",Kanal S

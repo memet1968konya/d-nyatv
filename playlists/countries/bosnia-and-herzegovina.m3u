@@ -12,9 +12,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/federalna-televizija.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/kanal-6.m3u8
 #EXTINF:-1 tvg-id="MariaPlusVisionMedjugorje.ba@SD" tvg-logo="https://i.imgur.com/xUOspBx.png" group-title="Bosnia and Herzegovina",Maria+Vision Medjugorje (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/maria-vision-medjugorje.m3u8
-#EXTINF:-1 tvg-id="MezzoLive.fr@SD" tvg-logo="https://i.imgur.com/H9ytKPN.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Bosnia and Herzegovina",Mezzo Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/mezzo-live.m3u8
 #EXTINF:-1 tvg-id="NewsmaxBalkans.ba@SD" tvg-logo="https://i.imgur.com/BXFPz8c.png" group-title="Bosnia and Herzegovina",Newsmax Balkans (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/newsmax-balkans.m3u8
 #EXTINF:-1 tvg-id="NicktoonsAdria.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Bosnia and Herzegovina",Nicktoons Adria (528p)

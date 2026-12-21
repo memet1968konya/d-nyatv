@@ -31,6 +31,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/one-tv-algeria.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/qudsuna-tv.m3u8
 #EXTINF:-1 tvg-id="StoryChannelTV.ma@SD" tvg-logo="https://i.imgur.com/ZBV6xph.png" group-title="Algeria",StoryChannel TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/storychannel-tv.m3u8
+#EXTINF:-1 tvg-id="TV1.dz@SD" tvg-logo="https://i.imgur.com/F0DOrxX.png" group-title="Algeria",TV1 (Algeria) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv1-algeria.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="Algeria",TV2 (Algeria) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv2-algeria.m3u8
 #EXTINF:-1 tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png" group-title="Algeria",TV3 (Algeria) (1080p)

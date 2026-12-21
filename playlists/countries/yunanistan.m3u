@@ -161,3 +161,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/tv-rodopi.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/vergina-tv.m3u8
 #EXTINF:-1 tvg-id="Xplore.gr@SD" tvg-logo="https://i.imgur.com/8oy62fX.png" group-title="Greece",Xplore (714p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/xplore.m3u8
+#EXTINF:-1 tvg-id="ZouglaTV.gr@SD" tvg-logo="https://i.imgur.com/AmW9d6H.jpg" group-title="Greece",Zougla TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zougla-tv.m3u8

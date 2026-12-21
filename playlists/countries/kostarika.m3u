@@ -47,7 +47,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/extrema-kids-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/extrema-tv-costa-rica.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Costa Rica",FOX Central (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-central.m3u8
-#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="Costa Rica",FUTV (1080p)
+#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="Costa Rica",FUTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/futv.m3u8
 #EXTINF:-1 tvg-id="GAMTVcr.cr@SD" tvg-logo="https://i.ibb.co/xFCS7wM/GAMTVCR.png" group-title="Costa Rica",GAMTV.cr (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/gamtv-cr.m3u8

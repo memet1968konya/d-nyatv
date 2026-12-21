@@ -120,8 +120,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/discovery-kids-latin-america-colom
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Colombia",Disney Channel Latin America Center (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america-center.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@PanregionalHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Colombia",Disney Channel Latin America PanregionalHD (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america-panregionalhd.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Colombia",Disney Jr. Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@NorthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Colombia",Disney Jr. Latin America North HD (1080p)

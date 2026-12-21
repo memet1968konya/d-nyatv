@@ -245,8 +245,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/sipse-tv-8-1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sipse-tvcun-8-1.m3u8
 #EXTINF:-1 tvg-id="SistemaMichoacanodeTV.mx@SD" tvg-logo="https://i.imgur.com/7MXF4Fd.png" group-title="Mexico",Sistema Michoacano de TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/sistema-michoacano-de-tv.m3u8
-#EXTINF:-1 tvg-id="SkySports1.mx@SD" tvg-logo="https://i.imgur.com/9onSfMi.png" group-title="Mexico",Sky Sports 1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-sports-1.m3u8
 #EXTINF:-1 tvg-id="SkySports2.mx@SD" tvg-logo="https://i.imgur.com/VM0a8Ny.png" group-title="Mexico",Sky Sports 2 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sky-sports-2.m3u8
 #EXTINF:-1 tvg-id="SonyChannel.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="Mexico",Sony Channel (Mexico) (720p)

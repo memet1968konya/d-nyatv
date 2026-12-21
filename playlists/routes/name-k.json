@@ -25,7 +25,7 @@
  "kalaignar-murasu": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8",
  "kalaignar-seithigal": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8",
  "kalaignar-tv": "https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8",
- "kalemeh-tv": "https://kalemeh.tv/live/hls/gate.php?p=/live/ngrp:kalemeh_all/playlist.m3u8",
+ "kalemeh-tv": "https://klmhls.wns.live/hls/stream.m3u8",
  "kalinga-tv": "https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8",
  "kaloopy-tv": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8",
  "kalu-tv": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",

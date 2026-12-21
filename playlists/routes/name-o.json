@@ -190,6 +190,7 @@
  "oroszlanyi-varosi-televizio": "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8",
  "orszaggyules-ogy-plenaris": "http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8",
  "orszaggyules-ogy-tab": "http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8",
+ "ortb-tv": "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8",
  "ortm-1": "https://cs2.push2stream.com/ORTM-DVR/playlist.m3u8",
  "orts-tv": "https://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.smil/playlist.m3u8",
  "osbc-tv": "https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8",
@@ -232,6 +233,7 @@
  "oxir-tv": "https://hls.oxir.live/hls/stream.m3u8",
  "oxitv": "https://5790d294af2dc.streamlock.net/oxitv/live/playlist.m3u8",
  "oxygen-music": "https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8",
+ "oxygen-true-crime": "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8",
  "ozdi-varosi-tv": "http://stream.nmih.hu:7980/live.m3u8",
  "ozone-tv": "http://88.212.7.14/live/ozone/index.m3u8",
  "ozono-tv": "https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8"

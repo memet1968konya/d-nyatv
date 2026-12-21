@@ -13,6 +13,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/dancetv-house-floor.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dancetv-minimal-tech.m3u8
 #EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee@SD" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png" group-title="Estonia",DanceTV Techno Warehouse (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dancetv-techno-warehouse.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelScandinavia.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Estonia",Disney Channel Scandinavia (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-scandinavia.m3u8
 #EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-logo="https://i.imgur.com/fUjGHDa.png" group-title="Estonia",ETV 2 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/etv-2.m3u8
 #EXTINF:-1 tvg-id="ETV.ee@SD" tvg-logo="https://i.imgur.com/5URjPgG.png" group-title="Estonia",ETV (Estonia) (720p)

@@ -358,6 +358,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/naturetime-uk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-news-now.m3u8
 #EXTINF:-1 tvg-id="NewMediaTV.uk@SD" tvg-logo="https://i.imgur.com/oKPQX1q.png" group-title="United Kingdom",New Media TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/new-media-tv.m3u8
+#EXTINF:-1 tvg-id="NickJr.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="United Kingdom",Nick Jr. (United Kingdom) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-united-kingdom.m3u8
+#EXTINF:-1 tvg-id="NickJrToo.uk@SD" tvg-logo="https://i.imgur.com/Fa9Nqt9.png" group-title="United Kingdom",Nick Jr. Too (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-too.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.uk@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="United Kingdom",Nickelodeon (United Kingdom) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="NollyAfrica.uk@SD" tvg-logo="https://i.imgur.com/IxtGpti.png" group-title="United Kingdom",Nolly Africa (1080p)

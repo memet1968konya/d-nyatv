@@ -9,6 +9,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/abaza-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/apsua-tv.m3u8
 #EXTINF:-1 tvg-id="BMGTV.ge@SD" tvg-logo="https://i.imgur.com/vGLkTPA.png" group-title="Georgia",BMG TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bmg-tv.m3u8
+#EXTINF:-1 tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="Georgia",CBC (Azerbaijan) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/cbc-azerbaijan.m3u8
 #EXTINF:-1 tvg-id="Ertsulovneba.ge@SD" tvg-logo="https://i.imgur.com/KuuODMM.png" group-title="Georgia",Ertsulovneba (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ertsulovneba.m3u8
 #EXTINF:-1 tvg-id="EuronewsGeorgia.ge@SD" tvg-logo="https://i.imgur.com/VNJ4soR.png" group-title="Georgia",Euronews Georgia

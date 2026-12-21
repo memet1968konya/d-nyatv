@@ -35,6 +35,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/da-nang-tv-1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/da-nang-tv2.m3u8
 #EXTINF:-1 tvg-id="DaVinciAsia.de@Vietnam" tvg-logo="https://i.imgur.com/iBx7K1M.png" group-title="Vietnam",Da Vinci Asia Vietnam (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/da-vinci-asia-vietnam.m3u8
+#EXTINF:-1 tvg-id="DakLakTV.vn@SD" tvg-logo="https://i.imgur.com/gFfZvTW.png" group-title="Vietnam",Dak Lak TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/dak-lak-tv.m3u8
 #EXTINF:-1 tvg-id="DienBienTV.vn@SD" tvg-logo="https://i.imgur.com/u308o8q.png" group-title="Vietnam",Dien Bien TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dien-bien-tv.m3u8
 #EXTINF:-1 tvg-id="DongNaiTV1.vn@SD" tvg-logo="https://i.imgur.com/oQyioVa.png" group-title="Vietnam",Dong Nai TV 1 (1080p)
@@ -67,7 +69,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/htv3.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/htv4.m3u8
 #EXTINF:-1 tvg-id="HTV5.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png" group-title="Vietnam",HTV5 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/htv5.m3u8
-#EXTINF:-1 tvg-id="HTV7.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp" group-title="Vietnam",HTV7 (720p)
+#EXTINF:-1 tvg-id="HTV7.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp" group-title="Vietnam",HTV7 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/htv7.m3u8
 #EXTINF:-1 tvg-id="HTV9.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp" group-title="Vietnam",HTV9 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/htv9.m3u8
@@ -89,6 +91,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/htvc-women.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hung-yen-tv.m3u8
 #EXTINF:-1 tvg-id="LangSonTV.vn@SD" tvg-logo="https://i.imgur.com/Sj7EjYT.png" group-title="Vietnam",Lang Son TV (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/lang-son-tv.m3u8
+#EXTINF:-1 tvg-id="LaoCaiTV.vn@SD" tvg-logo="https://i.imgur.com/TLvrDHa.png" group-title="Vietnam",Lao Cai TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lao-cai-tv.m3u8
 #EXTINF:-1 tvg-id="LaoSVTV.vn@SD" tvg-logo="https://i.imgur.com/ZIXtazI.png" group-title="Vietnam",Lao SV TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/lao-sv-tv.m3u8
 #EXTINF:-1 tvg-id="LaoThaiTV.us@SD" tvg-logo="https://i.imgur.com/q6cQzbv.png" group-title="Vietnam",Lao-Thai TV (720p)
@@ -98,7 +102,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/lao-thai-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mnb-world.m3u8
 #EXTINF:-1 tvg-id="MusicBox.vn@SD" tvg-logo="https://i.ibb.co/cSHpm7qf/Music-Box.webp" group-title="Vietnam",Music Box SD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/music-box-sd.m3u8
-#EXTINF:-1 tvg-id="NgheAnTV.vn@SD" tvg-logo="https://i.imgur.com/d9YEEwC.png" group-title="Vietnam",Nghe An TV (720p)
+#EXTINF:-1 tvg-id="NgheAnTV.vn@SD" tvg-logo="https://i.imgur.com/d9YEEwC.png" group-title="Vietnam",Nghe An TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nghe-an-tv.m3u8
 #EXTINF:-1 tvg-id="ONBiBi.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png" group-title="Vietnam",ON BiBi (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/on-bibi.m3u8
@@ -142,6 +146,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/outdoor-channel-vietnam.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/qpvn-hd.m3u8
 #EXTINF:-1 tvg-id="QuangNamTV.vn@SD" tvg-logo="https://i.imgur.com/uWiOoVg.png" group-title="Vietnam",Quang Nam TV
 https://echo-tv.mehmetbahar196842.workers.dev/quang-nam-tv.m3u8
+#EXTINF:-1 tvg-id="QuangNgaiTV.vn@SD" tvg-logo="https://i.imgur.com/QckiN3H.png" group-title="Vietnam",Quang Ngai TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/quang-ngai-tv.m3u8
 #EXTINF:-1 tvg-id="SCTV2.vn@SD" tvg-logo="https://i.imgur.com/8i5DXIg.png" group-title="Vietnam",SCTV2 SD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/sctv2-sd.m3u8
 #EXTINF:-1 tvg-id="SCTV3.vn@SD" tvg-logo="https://i.imgur.com/tfk298I.png" group-title="Vietnam",SCTV3 (720p)

@@ -51,7 +51,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/girasol-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/globo-tv-honduras.m3u8
 #EXTINF:-1 tvg-id="GuayapeTV.hn@SD" tvg-logo="https://i.imgur.com/cteBdAJ.jpg" group-title="Honduras",Guayape TV
 https://echo-tv.mehmetbahar196842.workers.dev/guayape-tv.m3u8
-#EXTINF:-1 tvg-id="HCH.hn@SD" tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH (720p)
+#EXTINF:-1 tvg-id="HCH.hn@SD" tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/hch.m3u8
 #EXTINF:-1 tvg-id="ICNDigital.hn@SD" tvg-logo="https://i.imgur.com/UCZVQgj.png" group-title="Honduras",ICN Digital
 https://echo-tv.mehmetbahar196842.workers.dev/icn-digital.m3u8

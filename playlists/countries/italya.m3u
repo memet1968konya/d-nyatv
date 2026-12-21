@@ -398,6 +398,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/radio-ibiza-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/radio-iglesias.m3u8
 #EXTINF:-1 tvg-id="RadioIglesiasSardegna.it@SD" tvg-logo="https://i.imgur.com/KDtVpLl.png" group-title="Italy",Radio Iglesias Sardegna (576p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/radio-iglesias-sardegna.m3u8
+#EXTINF:-1 tvg-id="RadioItaliaTrendTV.it@SD" tvg-logo="https://i.imgur.com/HNrKqGM.png" group-title="Italy",Radio Italia Trend TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-italia-trend-tv.m3u8
 #EXTINF:-1 tvg-id="RadioItaliaTV.it@SD" tvg-logo="https://i.imgur.com/XqNhQp6.png" group-title="Italy",Radio Italia TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-italia-tv.m3u8
 #EXTINF:-1 tvg-id="RadioMonteCarloTV.it@SD" tvg-logo="https://i.imgur.com/by9XvWF.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Radio Monte Carlo TV
@@ -415,6 +417,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/radio-radio-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/radio-studio-delta-tv.m3u8
 #EXTINF:-1 tvg-id="RadioTaorminaSicilia.it@SD" tvg-logo="https://i.imgur.com/SrhtocV.png" group-title="Italy",Radio Taormina Sicilia (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/radio-taormina-sicilia.m3u8
+#EXTINF:-1 tvg-id="RadioTicinoChannel.it@SD" tvg-logo="https://i.imgur.com/aY715xZ.png" group-title="Italy",Radio Ticino Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-ticino-channel.m3u8
 #EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" group-title="Italy",Radio TV Serie A
 https://echo-tv.mehmetbahar196842.workers.dev/radio-tv-serie-a.m3u8
 #EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-logo="https://i.imgur.com/K2xLMin.png" group-title="Italy",Radio Zeta (1080p)

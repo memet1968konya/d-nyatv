@@ -80,6 +80,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/alacanti-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/alcarria-tv.m3u8
 #EXTINF:-1 tvg-id="Almeria24hTV.es@SD" tvg-logo="https://i.imgur.com/GFjWtrV.png" group-title="Spain",Almeria 24h TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/almeria-24h-tv.m3u8
+#EXTINF:-1 tvg-id="AMCBreak.es@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="Spain",AMC Break (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/amc-break.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Spain",AMC Europe Spain (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/amc-europe-spain.m3u8
 #EXTINF:-1 tvg-id="Anaylos7.us@Spain" tvg-logo="https://i.imgur.com/X5g6gXS.png" group-title="Spain",Ana y los 7
@@ -123,7 +125,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/beteve.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/betis-tv.m3u8
 #EXTINF:-1 tvg-id="BobEsponja.de@ES" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" group-title="Spain",Bob Esponja (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bob-esponja.m3u8
-#EXTINF:-1 tvg-id="Boing.es@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Spain",Boing (Spain)
+#EXTINF:-1 tvg-id="Boing.es@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Spain",Boing (Spain) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/boing-spain.m3u8
 #EXTINF:-1 tvg-id="BomCine.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" group-title="Spain",Bom Cine (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/bom-cine.m3u8
@@ -135,6 +137,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/burrianateve.m3u8
 #EXTINF:-1 tvg-id="CadenaEliteGranada.es@SD" tvg-logo="https://i.imgur.com/3yeGDTP.png" group-title="Spain",Cadena Elite Granada (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/cadena-elite-granada.m3u8
+#EXTINF:-1 tvg-id="Calle13Universal.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/Calle13_logo.svg" group-title="Spain",Calle 13 Universal (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/calle-13-universal.m3u8
 #EXTINF:-1 tvg-id="Canal3TVBiar.es@SD" tvg-logo="https://i.imgur.com/cnKCZkK.png" group-title="Spain",Canal 3 TV Biar (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/canal-3-tv-biar.m3u8
 #EXTINF:-1 tvg-id="Canal4Catalunya.es@SD" tvg-logo="https://i.imgur.com/tQh8C3s.png" group-title="Spain",Canal 4 Catalunya (1080p)
@@ -226,8 +230,16 @@ https://echo-tv.mehmetbahar196842.workers.dev/corts-valencianes.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/costa-noroeste-tv-sanlucar-de-barrameda.m3u8
 #EXTINF:-1 tvg-id="CrimenHistoria.es@SD" tvg-logo="https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png" group-title="Spain",Crimen & Historia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/crimen-historia.m3u8
+#EXTINF:-1 tvg-id="Cuatro.es@SD" tvg-logo="https://i.imgur.com/NYLnABb.png" group-title="Spain",Cuatro (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/cuatro.m3u8
 #EXTINF:-1 tvg-id="CurroJimenez.us@Spain" tvg-logo="https://i.imgur.com/e3biTY5.png" group-title="Spain",Curro Jimenez
 https://echo-tv.mehmetbahar196842.workers.dev/curro-jimenez.m3u8
+#EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="Spain",DAZN 1 Spain
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-1-spain.m3u8
+#EXTINF:-1 tvg-id="DAZN3.uk@Spain" tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="Spain",DAZN 3 Spain (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-3-spain.m3u8
+#EXTINF:-1 tvg-id="DAZNF1.uk@Spain" tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="Spain",DAZN F1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dazn-f1.m3u8
 #EXTINF:-1 tvg-id="DejatedeHistoriasTV.es@SD" tvg-logo="https://i.imgur.com/Vortgm7.png" group-title="Spain",Dejate de Historias TV
 https://echo-tv.mehmetbahar196842.workers.dev/dejate-de-historias-tv.m3u8
 #EXTINF:-1 tvg-id="DetectiveConan.us@Spain" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512" group-title="Spain",Detective Conan
@@ -238,6 +250,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/diez-tv-las-villas.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/diez-tv-ubeda.m3u8
 #EXTINF:-1 tvg-id="DistritoTV.es@SD" tvg-logo="https://i.imgur.com/AqGIoIt.png" group-title="Spain",Distrito TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/distrito-tv.m3u8
+#EXTINF:-1 tvg-id="Divinity.es@SD" tvg-logo="https://i.imgur.com/o7fvEr6.png" group-title="Spain",Divinity (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/divinity.m3u8
+#EXTINF:-1 tvg-id="DKISS.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/DKISS_2019_logo.svg/960px-DKISS_2019_logo.svg.png" group-title="Spain",DKISS (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dkiss.m3u8
 #EXTINF:-1 tvg-id="DMAX.es@SD" tvg-logo="https://i.imgur.com/En2sLlW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Spain",DMAX (Spain)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-spain.m3u8
@@ -346,6 +362,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/la-8-mediterraneo.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/la-rosa-de-guadalupe.m3u8
 #EXTINF:-1 tvg-id="LaSeptima.es@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649" group-title="Spain",La Septima (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/la-septima.m3u8
+#EXTINF:-1 tvg-id="LaSexta.es@SD" tvg-logo="https://i.imgur.com/aKV5voq.png" group-title="Spain",La Sexta (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-sexta.m3u8
 #EXTINF:-1 tvg-id="LancelotTVLanzarote.es@SD" tvg-logo="https://i.imgur.com/RlzVIJP.png" group-title="Spain",Lancelot TV Lanzarote (404p)
 https://echo-tv.mehmetbahar196842.workers.dev/lancelot-tv-lanzarote.m3u8
 #EXTINF:-1 tvg-id="LiraTV.es@SD" tvg-logo="https://i.imgur.com/hBswXYZ.png" group-title="Spain",LiraTV (720p)
@@ -398,6 +416,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/mytime-movie-network-spain.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/naturetime-es.m3u8
 #EXTINF:-1 tvg-id="NegociosTV.es@SD" tvg-logo="https://m.media-amazon.com/images/I/21HEgSJn2gL.png" group-title="Spain",Negocios TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/negocios-tv.m3u8
+#EXTINF:-1 tvg-id="Neox.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png" group-title="Spain",Neox (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/neox.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.es@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Spain",Nickelodeon (Spain) HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-spain-hd.m3u8
 #EXTINF:-1 tvg-id="Nortevision.es@SD" tvg-logo="https://i.imgur.com/C5SYw7B.png" group-title="Spain",Nortevision (1080p)
@@ -541,8 +561,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/spektratv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/squirrel-2.m3u8
 #EXTINF:-1 tvg-id="Squirrel.es@SD" tvg-logo="https://i.imgur.com/9y8VcBr.png" group-title="Spain",Squirrel (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/squirrel.m3u8
+#EXTINF:-1 tvg-id="StarChannel.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Spain",Star Channel (Spain) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/star-channel-spain.m3u8
 #EXTINF:-1 tvg-id="SX3.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/960px-SX3_logo.svg.png" group-title="Spain",SX3 (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/sx3.m3u8
+#EXTINF:-1 tvg-id="Syfy.es@SD" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="Spain",Syfy (Spain) (406p)
+https://echo-tv.mehmetbahar196842.workers.dev/syfy-spain.m3u8
 #EXTINF:-1 tvg-id="Tac12CampdeTarragona.es@SD" tvg-logo="https://i.imgur.com/XHOVbSu.png" group-title="Spain",Tac12 Camp de Tarragona (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tac12-camp-de-tarragona.m3u8
 #EXTINF:-1 tvg-id="Taroteame.es@SD" tvg-logo="" group-title="Spain",Taroteame (576p)
@@ -563,6 +587,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/tele-safor.m3u8
 #EXTINF:-1 tvg-id="TeleBilbao.es@SD" tvg-logo="https://i.imgur.com/x2HmBq1.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Spain",TeleBilbao (384p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://echo-tv.mehmetbahar196842.workers.dev/telebilbao.m3u8
+#EXTINF:-1 tvg-id="Telecinco.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Telecinco.svg/500px-Telecinco.svg.png" group-title="Spain",Telecinco (Spain) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telecinco-spain.m3u8
 #EXTINF:-1 tvg-id="Teledeporte.es@SD" tvg-logo="https://i.ibb.co/0jxLdjnY/TDP.png" group-title="Spain",Teledeporte (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/teledeporte.m3u8
 #EXTINF:-1 tvg-id="Teleganes.es@SD" tvg-logo="https://i.imgur.com/BXyplMX.png" group-title="Spain",Teleganes (720p)
