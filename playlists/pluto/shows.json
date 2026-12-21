@@ -355,11 +355,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/678646810721a57e774463d3/poster_1767651485717.jpg?format=webp"
  },
  {
-  "name": "Bloch erklärt",
-  "url": "https://pluto.tv/gsa/shows/bloch-erklart-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f7d78d2e657fb0013101db3/poster.jpg?format=webp"
- },
- {
   "name": "Bloodline Detectives: Die DNA der Täter",
   "url": "https://pluto.tv/gsa/shows/bloodline-detectives-unhosted-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64dcbe78a5aa6e0013be882d/poster_1767652931386.jpg?format=webp"
@@ -526,13 +521,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -670,11 +665,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5cff784c1462a9ddb5cbeef5/standard2_3_1785403801553.jpg?format=webp"
  },
  {
-  "name": "Despoten",
-  "url": "https://pluto.tv/gsa/shows/despoten-1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b51c41a6a2c9acc73666655/poster.jpg?format=webp"
- },
- {
   "name": "Deutschland grillt - Feuer und Flamme für grenzenlosen Genuss",
   "url": "https://pluto.tv/gsa/shows/deutschland-grillt-feuer-und-flamme-fur-grenzenlosen-genuss/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/68c91363b76cf0ad37fe3a76/poster_1790722096134.jpg?format=webp"
@@ -691,13 +681,13 @@
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
  },
  {
   "name": "Die Australien-Saga",
@@ -803,6 +793,11 @@
   "name": "Die Schlacht an der Somme",
   "url": "https://pluto.tv/gsa/shows/the-somme-1916-from-both-sides-of-the-wire-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6139dda0913987001374ccad/poster_1767673539432.jpg?format=webp"
+ },
+ {
+  "name": "Die wilden Flüsse Afrikas",
+  "url": "https://pluto.tv/gsa/shows/wild-africa-rivers-of-life/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a720decd8618839a6615acb/poster_1785859565015.jpg?format=webp"
  },
  {
   "name": "Disaster Date",
@@ -1135,6 +1130,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf85e67a5624e68d6c7063/standard2_3_1793033702956.jpg?format=webp"
  },
  {
+  "name": "Just Tattoo Of Us",
+  "url": "https://pluto.tv/gsa/shows/just-tattoo-of-us-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60c0e800413741001af9c1cb/standard2_3_1790722088911.jpg?format=webp"
+ },
+ {
   "name": "Karagül – Black Rose",
   "url": "https://pluto.tv/gsa/shows/karagul/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a5e03e8099657513d3fc2fc/poster_1784620801948.jpg?format=webp"
@@ -1203,6 +1203,11 @@
   "name": "Kurz vor Ewig - Wie wir den Code des Alterns knacken",
   "url": "https://pluto.tv/gsa/shows/more-life-decoding-the-secret-of-aging/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/67c6dd301e81deb9605b93bd/poster_1767657138735.jpg?format=webp"
+ },
+ {
+  "name": "Königliche Mythen entlarvt",
+  "url": "https://pluto.tv/gsa/shows/royal-historys-myths-and-secrets/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66e2b8d2e087310013f5d646/poster_1767639605641.jpg?format=webp"
  },
  {
   "name": "Küstenwache",
@@ -1440,14 +1445,14 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b55c27072836037a528f5c5/poster_1784266727856.jpg?format=webp"
  },
  {
-  "name": "Rezepte vom Land",
-  "url": "https://pluto.tv/gsa/shows/rezepte-vom-land/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66bcbb3d7e51670013379da2/poster.jpg?format=webp"
- },
- {
   "name": "Rick Azas",
   "url": "https://pluto.tv/gsa/shows/rick-azas/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
+ },
+ {
+  "name": "Roast Battle",
+  "url": "https://pluto.tv/gsa/shows/roast-battle-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f4803ea17dc86001a79e17e/standard2_3_1790722089402.jpg?format=webp"
  },
  {
   "name": "Room Raiders",
@@ -1740,16 +1745,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/646e08eb13c2c2001a4581b2/standard2_3_1784722685304.jpg?format=webp"
  },
  {
-  "name": "The Ultimate HYPE – Round Zero",
-  "url": "https://pluto.tv/gsa/shows/the-ultimate-hype-round-zero/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6acc93849abe27364c9f91be/poster_1792160641364.jpg?format=webp"
- },
- {
-  "name": "The Ultimate HYPE – Unlocked",
-  "url": "https://pluto.tv/gsa/shows/the-ultimate-hype-unlocked/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6acc992e73415cc4ae5f7e16/poster_1791815762548.jpg?format=webp"
- },
- {
   "name": "The Yellow Couch Mit Patrick Owomoyela",
   "url": "https://pluto.tv/gsa/shows/the-yellow-couch-mit-patrick-owomoyela/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a0430e828834670fb37d5ec/poster_1786008962143.jpg?format=webp"
@@ -1773,6 +1768,11 @@
   "name": "Tops Tops Tops - der Darts-Podcast",
   "url": "https://pluto.tv/gsa/shows/tops-tops-tops-der-darts-podcast/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6811ec349f0436e1abb90f72/poster_1746005045210.jpg?format=webp"
+ },
+ {
+  "name": "Total Wipeout UK",
+  "url": "https://pluto.tv/gsa/shows/total-wipeout-uk-ptv2/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf64/standard2_3_1797615022206.jpg?format=webp"
  },
  {
   "name": "Trajectory: Meilenstiene in der Erkundungs des Weltraums",
@@ -1815,6 +1815,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66bcbc9f61ac50001444ba1e/poster.jpg?format=webp"
  },
  {
+  "name": "Venus Club",
+  "url": "https://pluto.tv/gsa/shows/venus-club/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6afeee9de94c65a6a1c8eba5/poster_1795092126524.jpg?format=webp"
+ },
+ {
   "name": "Verbrechen unterm Mikroskop",
   "url": "https://pluto.tv/gsa/shows/catching-historys-criminals-the-forensic-story-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/612ddb8186e1e000167324ce/poster_1767398767082.jpg?format=webp"
@@ -1850,19 +1855,9 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/646e26ac649e97001b5c55ae/poster_1785862801909.jpg?format=webp"
  },
  {
-  "name": "Wildfire",
-  "url": "https://pluto.tv/gsa/shows/wildfire-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60d341e1b8187f00136a13a1/standard2_3_1790722088385.jpg?format=webp"
- },
- {
   "name": "Will & Grace",
   "url": "https://pluto.tv/gsa/shows/will-and-grace-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b16d0f8fe67523d97c968ee/standard2_3_1796657401708.jpg?format=webp"
- },
- {
-  "name": "Wipeout Australia",
-  "url": "https://pluto.tv/gsa/shows/wipeout-australia-ptv2/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f593f77ef4cad2da95e/poster_1784613013936.jpg?format=webp"
  },
  {
   "name": "Wipeout Canada",
