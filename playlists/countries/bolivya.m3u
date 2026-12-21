@@ -73,6 +73,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-south-hd.m
 https://echo-tv.mehmetbahar196842.workers.dev/dmoda-channel.m3u8
 #EXTINF:-1 tvg-id="DTPlay.bo@SD" tvg-logo="https://i.imgur.com/2nVIjho.png" group-title="Bolivia",DT Play (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/dt-play.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Bolivia",E! Latin America Andes (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/e-latin-america-andes.m3u8
 #EXTINF:-1 tvg-id="ELDEBER.bo@SD" tvg-logo="https://www.trabajopolis.bo/attachment/images/cw600_ch315_sw585_sh300_clfff_q100_id618378_8e3aaf1db590f10.jpeg" group-title="Bolivia",EL DEBER (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/el-deber.m3u8
 #EXTINF:-1 tvg-id="EnVivoTV.bo@SD" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d3971ef0-0005-4a40-a152-390ce681a7a7-profile_image-150x150.png" group-title="Bolivia",En Vivo TV (1080p)

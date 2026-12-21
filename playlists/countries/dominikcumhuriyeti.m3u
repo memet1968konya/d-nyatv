@@ -134,6 +134,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/digital-15.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/digital-vision-63.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Dominican Republic",Disney Channel Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Dominican Republic",E! Latin America Andes (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/e-latin-america-andes.m3u8
 #EXTINF:-1 tvg-id="EcosCanal57.do@HD" tvg-logo="https://imgur.com/ccFwraQ.png" group-title="Dominican Republic",Ecos Canal 57 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ecos-canal-57.m3u8
 #EXTINF:-1 tvg-id="Ecovision.do@SD" tvg-logo="https://imgur.com/Y4ahiYu.png" group-title="Dominican Republic",Ecovision (720p)

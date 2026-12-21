@@ -1069,6 +1069,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/fairground-ai-creator-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/faith-tv.m3u8
 #EXTINF:-1 tvg-id="FamilyTies.us@SD" tvg-logo="https://i.imgur.com/WJEkKCb.png" group-title="United States",Family Ties
 https://echo-tv.mehmetbahar196842.workers.dev/family-ties.m3u8
+#EXTINF:-1 tvg-id="FanDuelTV.us@SD" tvg-logo="https://i.imgur.com/YPHrFU0.png" group-title="United States",FanDuel TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fanduel-tv.m3u8
 #EXTINF:-1 tvg-id="Farscape.us@SD" tvg-logo="https://i.imgur.com/2WH4lSc.png" group-title="United States",Farscape
 https://echo-tv.mehmetbahar196842.workers.dev/farscape.m3u8
 #EXTINF:-1 tvg-id="FashionFinds.us@SD" tvg-logo="https://i.imgur.com/GvDRZgq.png" group-title="United States",Fashion Finds (720p)

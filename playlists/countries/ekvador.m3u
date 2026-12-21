@@ -37,6 +37,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/dsports.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/duende-tv.m3u8
 #EXTINF:-1 tvg-id="DuranTV.ec@SD" tvg-logo="https://i.imgur.com/8k8DsBL.png" group-title="Ecuador",Duran TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/duran-tv.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Ecuador",E! Latin America Andes (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/e-latin-america-andes.m3u8
 #EXTINF:-1 tvg-id="EcotelTV.ec@SD" tvg-logo="https://i.imgur.com/pVlZUSV.png" group-title="Ecuador",Ecotel TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ecotel-tv.m3u8
 #EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" tvg-logo="https://i.imgur.com/tnFZY5O.png" group-title="Ecuador",Ecua Stereo Radio TV (720p)
