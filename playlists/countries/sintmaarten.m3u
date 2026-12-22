@@ -5,9 +5,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/98-1-pearl-fm.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tvcarib.m3u8
 #EXTINF:-1 tvg-id="TVCARiBCinema.sx@SD" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="Sint Maarten",TVCARiB Cinema (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tvcarib-cinema.m3u8
-#EXTINF:-1 tvg-id="TVCARiBGospel.sx@SD" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="Sint Maarten",TVCARiB Gospel (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tvcarib-gospel.m3u8
 #EXTINF:-1 tvg-id="TVCARiBKidsTeens.sx@SD" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="Sint Maarten",TVCARiB Kids & Teens (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tvcarib-kids-teens.m3u8
 #EXTINF:-1 tvg-id="TVCARiBLatino.sx@SD" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="Sint Maarten",TVCARiB Latino (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tvcarib-latino.m3u8
+#EXTINF:-1 tvg-id="TVCARiBGospel.sx@SD" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="Sint Maarten",TVCARiB Gospel (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tvcarib-gospel.m3u8

@@ -1,11 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="BebTV.cg@SD" tvg-logo="https://i.imgur.com/3XOk1lP.jpeg" group-title="Republic of the Congo",Beb TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/beb-tv.m3u8
-#EXTINF:-1 tvg-id="DRTVInternational.cg@SD" tvg-logo="https://i.imgur.com/rGbTvtZ.png" group-title="Republic of the Congo",DRTV International
-https://echo-tv.mehmetbahar196842.workers.dev/drtv-international.m3u8
-#EXTINF:-1 tvg-id="Esaie45Tele.cg@SD" tvg-logo="https://i.imgur.com/nc9QBnD.png" group-title="Republic of the Congo",Esaie 45 Tele
-https://echo-tv.mehmetbahar196842.workers.dev/esaie-45-tele.m3u8
 #EXTINF:-1 tvg-id="Evtele.cg@SD" tvg-logo="https://i.imgur.com/iBlXl2T.png" group-title="Republic of the Congo",Ev-tele (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ev-tele.m3u8
 #EXTINF:-1 tvg-id="TeleCongo.cg@SD" tvg-logo="https://i.imgur.com/gbFtP14.png" group-title="Republic of the Congo",Tele Congo (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tele-congo.m3u8
+#EXTINF:-1 tvg-id="DRTVInternational.cg@SD" tvg-logo="https://i.imgur.com/rGbTvtZ.png" group-title="Republic of the Congo",DRTV International
+https://echo-tv.mehmetbahar196842.workers.dev/drtv-international.m3u8
+#EXTINF:-1 tvg-id="Esaie45Tele.cg@SD" tvg-logo="https://i.imgur.com/nc9QBnD.png" group-title="Republic of the Congo",Esaie 45 Tele
+https://echo-tv.mehmetbahar196842.workers.dev/esaie-45-tele.m3u8

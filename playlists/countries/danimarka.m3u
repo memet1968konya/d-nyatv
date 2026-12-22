@@ -1,23 +1,49 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="DRTV.dk@SD" tvg-logo="https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png" group-title="Denmark",DRTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/drtv.m3u8
+#EXTINF:-1 tvg-id="TV2Fyn.dk@SD" tvg-logo="https://i.imgur.com/4L6AIMH.png" group-title="Denmark",TV 2 Fyn (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-2-fyn.m3u8
+#EXTINF:-1 tvg-id="TVMarineret.dk@SD" tvg-logo="https://i.imgur.com/r1Caske.jpg" group-title="Denmark",TVMarineret (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvmarineret.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Denmark",BTL TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Denmark",Nicktoons Scandinavia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nicktoons-scandinavia.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.se@DK" tvg-logo="https://images.pluto.tv/channels/61c0989431084d0007eab12d/colorLogoPNG.png" group-title="Denmark",Comedy Central DK (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-sweden-dk.m3u8
+#EXTINF:-1 tvg-id="PlutoTVJuniorklubben.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" group-title="Denmark",Pluto TV Juniorklubben DK (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-juniorklubben-dk.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKlassisketegnefilm.se@DK" tvg-logo="https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/colorLogoPNG_1748955041610.png" group-title="Denmark",Pluto TV Klassiske tegnefilm (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-klassiske-tegnefilm.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.se@DK" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="Denmark",Pluto TV Snooker 900 DK (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-snooker-900-sweden-dk.m3u8
+#EXTINF:-1 tvg-id="PlutoTVTegnefilm.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png" group-title="Denmark",Pluto TV Tegnefilm (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-tegnefilm.m3u8
+#EXTINF:-1 tvg-id="PlutoTVUngdomsserier.se@DK" tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png" group-title="Denmark",Pluto TV Ungdomsserier DK (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-ungdomsserier-dk.m3u8
+#EXTINF:-1 tvg-id="SvampeBobFirkant.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png" group-title="Denmark",SvampeBob Firkant (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/svampebob-firkant.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelScandinavia.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Denmark",Disney Channel Scandinavia (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-scandinavia.m3u8
 #EXTINF:-1 tvg-id="7thHeaven.se@DK" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png" group-title="Denmark",7th Heaven DK
 https://echo-tv.mehmetbahar196842.workers.dev/7th-heaven-dk.m3u8
 #EXTINF:-1 tvg-id="2900Happiness.se@DK" tvg-logo="https://images.pluto.tv/channels/6720bc6cdaad7f000872a6e2/colorLogoPNG.png" group-title="Denmark",2900 Happiness
 https://echo-tv.mehmetbahar196842.workers.dev/2900-happiness.m3u8
 #EXTINF:-1 tvg-id="AreYouTheOne.se@DK" tvg-logo="https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoPNG.png" group-title="Denmark",Are You The One? DK
 https://echo-tv.mehmetbahar196842.workers.dev/are-you-the-one-dk.m3u8
-#EXTINF:-1 tvg-id="AuctionHunters.se@DK" tvg-logo="https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png" group-title="Denmark",Auction Hunters (Sweden) DK
+#EXTINF:-1 tvg-id="AuctionHunters.se@DK" tvg-logo="https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png" group-title="Denmark",Auction Hunters DK
 https://echo-tv.mehmetbahar196842.workers.dev/auction-hunters-sweden-dk.m3u8
-#EXTINF:-1 tvg-id="Avatar.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png" group-title="Denmark",Avatar (Sweden)
+#EXTINF:-1 tvg-id="Avatar.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png" group-title="Denmark",Avatar
 https://echo-tv.mehmetbahar196842.workers.dev/avatar-sweden.m3u8
-#EXTINF:-1 tvg-id="Awkward.se@DK" tvg-logo="https://images.pluto.tv/channels/61c0925c738ecd000882450a/colorLogoPNG.png" group-title="Denmark",Awkward (Sweden)
+#EXTINF:-1 tvg-id="Awkward.se@DK" tvg-logo="https://images.pluto.tv/channels/61c0925c738ecd000882450a/colorLogoPNG.png" group-title="Denmark",Awkward
 https://echo-tv.mehmetbahar196842.workers.dev/awkward-sweden.m3u8
 #EXTINF:-1 tvg-id="BeavisandButtHead.se@DK" tvg-logo="https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoPNG.png" group-title="Denmark",Beavis and Butt-Head DK
 https://echo-tv.mehmetbahar196842.workers.dev/beavis-and-butt-head-dk.m3u8
-#EXTINF:-1 tvg-id="Becker.se@DK" tvg-logo="https://images.pluto.tv/channels/672e157d7d5da5000812872d/colorLogoPNG-1731073515797.png" group-title="Denmark",Becker (Sweden) DK
+#EXTINF:-1 tvg-id="Becker.se@DK" tvg-logo="https://images.pluto.tv/channels/672e157d7d5da5000812872d/colorLogoPNG-1731073515797.png" group-title="Denmark",Becker DK
 https://echo-tv.mehmetbahar196842.workers.dev/becker-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="BestofMTV.se@DK" tvg-logo="https://images.pluto.tv/channels/632aff5e44111b00076ad9b1/colorLogoPNG_1767773210944.png" group-title="Denmark",Best of MTV DK
 https://echo-tv.mehmetbahar196842.workers.dev/best-of-mtv-dk.m3u8
-#EXTINF:-1 tvg-id="BET.se@DK" tvg-logo="https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png" group-title="Denmark",BET (Sweden) DK
+#EXTINF:-1 tvg-id="BET.se@DK" tvg-logo="https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png" group-title="Denmark",BET DK
 https://echo-tv.mehmetbahar196842.workers.dev/bet-dk.m3u8
 #EXTINF:-1 tvg-id="Boligkobiblinde.se@DK" tvg-logo="https://images.pluto.tv/channels/63c6a27a4faf1c0007b48f7b/colorLogoPNG.png" group-title="Denmark",Boligkob i blinde
 https://echo-tv.mehmetbahar196842.workers.dev/boligkob-i-blinde.m3u8
@@ -27,16 +53,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/britain-s-next-top-model-dk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/broad-city-dk.m3u8
 #EXTINF:-1 tvg-id="BrondbyTV.se@DK" tvg-logo="https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png" group-title="Denmark",Brondby TV
 https://echo-tv.mehmetbahar196842.workers.dev/brondby-tv.m3u8
-#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Denmark",BTL TV (Netherlands) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
 #EXTINF:-1 tvg-id="Bull.se@DK" tvg-logo="https://images.pluto.tv/channels/6964b982ca459f9b939da8e6/colorLogoPNG_1770900947317.png" group-title="Denmark",Bull DK
 https://echo-tv.mehmetbahar196842.workers.dev/bull-dk.m3u8
 #EXTINF:-1 tvg-id="CarolineintheCity.se@DK" tvg-logo="https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoPNG.png" group-title="Denmark",Caroline in the City DK
 https://echo-tv.mehmetbahar196842.workers.dev/caroline-in-the-city-dk.m3u8
 #EXTINF:-1 tvg-id="ChappellesShow.se@DK" tvg-logo="https://images.pluto.tv/channels/65e976ad0d456100082d9b74/colorLogoPNG.png" group-title="Denmark",Chappelle's Show DK
 https://echo-tv.mehmetbahar196842.workers.dev/chappelle-s-show-dk.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.se@DK" tvg-logo="https://images.pluto.tv/channels/61c0989431084d0007eab12d/colorLogoPNG.png" group-title="Denmark",Comedy Central (Sweden) DK (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralRoast.se@DK" tvg-logo="https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png" group-title="Denmark",Comedy Central Roast
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-roast.m3u8
 #EXTINF:-1 tvg-id="DallasCowboysCheerleaders.se@DK" tvg-logo="https://images.pluto.tv/channels/64e87c6b28cec700088ceb55/colorLogoPNG.png" group-title="Denmark",Dallas Cowboys Cheerleaders DK
@@ -45,18 +67,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/dallas-cowboys-cheerleaders-dk.m3u
 https://echo-tv.mehmetbahar196842.workers.dev/dating-naked-uk-dk.m3u8
 #EXTINF:-1 tvg-id="DengulesofamedAllanSindberg.se@DK" tvg-logo="https://images.pluto.tv/channels/66b22714d512590008c3d573/colorLogoPNG.png" group-title="Denmark",Den gule sofa med Allan Sindberg
 https://echo-tv.mehmetbahar196842.workers.dev/den-gule-sofa-med-allan-sindberg.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelScandinavia.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Denmark",Disney Channel Scandinavia (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-scandinavia.m3u8
-#EXTINF:-1 tvg-id="DR1.dk@SD" tvg-logo="https://i.imgur.com/OETzsOI.png" group-title="Denmark",DR1 (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/dr1.m3u8
-#EXTINF:-1 tvg-id="DR2.dk@SD" tvg-logo="https://i.imgur.com/7bYtukP.png" group-title="Denmark",DR2 (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/dr2.m3u8
-#EXTINF:-1 tvg-id="DRRamasjang.dk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/DR_Ramasjang_2020.svg/960px-DR_Ramasjang_2020.svg.png" group-title="Denmark",DR Ramasjang (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/dr-ramasjang.m3u8
-#EXTINF:-1 tvg-id="DRTV.dk@SD" tvg-logo="https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png" group-title="Denmark",DRTV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/drtv.m3u8
 #EXTINF:-1 tvg-id="EverybodyHatesChris.se@DK" tvg-logo="https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/colorLogoPNG.png" group-title="Denmark",Everybody Hates Chris DK
 https://echo-tv.mehmetbahar196842.workers.dev/everybody-hates-chris-dk.m3u8
+#EXTINF:-1 tvg-id="MTVExOnTheBeach.se@DK" tvg-logo="https://images.pluto.tv/channels/61c0909b872c650008ed42e4/colorLogoPNG.png" group-title="Denmark",MTV Ex On The Beach DK
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-ex-on-the-beach-dk.m3u8
 #EXTINF:-1 tvg-id="FamilienfraBryggen.se@DK" tvg-logo="https://images.pluto.tv/channels/61c19c8c9863900007acaa57/colorLogoPNG.png" group-title="Denmark",Familien fra Bryggen
 https://echo-tv.mehmetbahar196842.workers.dev/familien-fra-bryggen.m3u8
 #EXTINF:-1 tvg-id="FBoyIsland.se@DK" tvg-logo="https://images.pluto.tv/channels/6790d6c7bc03978b9bfbfd44/colorLogoPNG.png" group-title="Denmark",FBoy Island
@@ -67,7 +81,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/fck-lovinderne.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/for-laekker-til-love.m3u8
 #EXTINF:-1 tvg-id="Forsidefruer.se@DK" tvg-logo="https://images.pluto.tv/channels/61c19dcefbb4b50007d242e1/colorLogoPNG.png" group-title="Denmark",Forsidefruer
 https://echo-tv.mehmetbahar196842.workers.dev/forsidefruer.m3u8
-#EXTINF:-1 tvg-id="GeordieShore.se@DK" tvg-logo="https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png" group-title="Denmark",Geordie Shore (Sweden) DK
+#EXTINF:-1 tvg-id="GeordieShore.se@DK" tvg-logo="https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png" group-title="Denmark",Geordie Shore DK
 https://echo-tv.mehmetbahar196842.workers.dev/geordie-shore-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="GustavLinsepaudebane.se@DK" tvg-logo="https://images.pluto.tv/channels/69c290eeed1b1f1acb446dd8/colorLogoPNG_1778675778733.png" group-title="Denmark",Gustav & Linse pa udebane
 https://echo-tv.mehmetbahar196842.workers.dev/gustav-linse-pa-udebane.m3u8
@@ -75,18 +89,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/gustav-linse-pa-udebane.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/house-of-lies-dk.m3u8
 #EXTINF:-1 tvg-id="JerseyShoreFamilyVacation.se@DK" tvg-logo="https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png" group-title="Denmark",Jersey Shore Family Vacation DK
 https://echo-tv.mehmetbahar196842.workers.dev/jersey-shore-family-vacation-dk.m3u8
-#EXTINF:-1 tvg-id="JudgeJudy.se@DK" tvg-logo="https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoPNG.png" group-title="Denmark",Judge Judy (Sweden) DK
+#EXTINF:-1 tvg-id="JudgeJudy.se@DK" tvg-logo="https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoPNG.png" group-title="Denmark",Judge Judy DK
 https://echo-tv.mehmetbahar196842.workers.dev/judge-judy-sweden-dk.m3u8
-#EXTINF:-1 tvg-id="KanalHovedstaden.dk@SD" tvg-logo="https://i.imgur.com/afujBQs.jpeg" group-title="Denmark",Kanal Hovedstaden (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-hovedstaden.m3u8
 #EXTINF:-1 tvg-id="KeyPeele.se@DK" tvg-logo="https://images.pluto.tv/channels/65cba715dc10a40008034917/colorLogoPNG.png" group-title="Denmark",Key & Peele DK
 https://echo-tv.mehmetbahar196842.workers.dev/key-peele-dk.m3u8
-#EXTINF:-1 tvg-id="KKRtv.dk@SD" tvg-logo="https://i.imgur.com/TbtjWHI.png" group-title="Denmark",KKRtv (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kkrtv.m3u8
 #EXTINF:-1 tvg-id="Kochenpatoppen.se@DK" tvg-logo="https://images.pluto.tv/channels/660d667519ca71000849a1e1/colorLogoPNG.png" group-title="Denmark",Koch'en pa toppen
 https://echo-tv.mehmetbahar196842.workers.dev/koch-en-pa-toppen.m3u8
-#EXTINF:-1 tvg-id="KTO.fr@SD" tvg-logo="https://i.imgur.com/EY6TsdV.png" group-title="Denmark",KTO (404p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kto.m3u8
 #EXTINF:-1 tvg-id="LangtfraBryggen.se@DK" tvg-logo="https://images.pluto.tv/channels/654a3fe6986ad20008a42add/colorLogoPNG.png" group-title="Denmark",Langt fra Bryggen
 https://echo-tv.mehmetbahar196842.workers.dev/langt-fra-bryggen.m3u8
 #EXTINF:-1 tvg-id="Luksusfaelden.se@DK" tvg-logo="https://images.pluto.tv/channels/61c19b7785706b00072d421a/colorLogoPNG.png" group-title="Denmark",Luksusfaelden
@@ -97,22 +105,16 @@ https://echo-tv.mehmetbahar196842.workers.dev/man-with-a-plan-dk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/masterchef-danmarks-storste-madtalenter.m3u8
 #EXTINF:-1 tvg-id="Medknivenforstruben.se@DK" tvg-logo="https://images.pluto.tv/channels/63e3b33e8795f300087e6a46/colorLogoPNG.png" group-title="Denmark",Med kniven for struben
 https://echo-tv.mehmetbahar196842.workers.dev/med-kniven-for-struben.m3u8
-#EXTINF:-1 tvg-id="Medium.se@DK" tvg-logo="https://images.pluto.tv/channels/68f0f54ca362b63a8df4d5a9/colorLogoPNG_1760622009795.png" group-title="Denmark",Medium (Sweden) DK
+#EXTINF:-1 tvg-id="Medium.se@DK" tvg-logo="https://images.pluto.tv/channels/68f0f54ca362b63a8df4d5a9/colorLogoPNG_1760622009795.png" group-title="Denmark",Medium DK
 https://echo-tv.mehmetbahar196842.workers.dev/medium-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="MerryChristmasfromViafree.se@DK" tvg-logo="https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoPNG.png" group-title="Denmark",Merry Christmas from Viafree DK
 https://echo-tv.mehmetbahar196842.workers.dev/merry-christmas-from-viafree-dk.m3u8
 #EXTINF:-1 tvg-id="Mitplastikmareridt.se@DK" tvg-logo="https://images.pluto.tv/channels/643814ef479f6400086ff043/colorLogoPNG.png" group-title="Denmark",Mit plastikmareridt
 https://echo-tv.mehmetbahar196842.workers.dev/mit-plastikmareridt.m3u8
-#EXTINF:-1 tvg-id="MTVExOnTheBeach.se@DK" tvg-logo="https://images.pluto.tv/channels/61c0909b872c650008ed42e4/colorLogoPNG.png" group-title="Denmark",MTV Ex On The Beach DK
-https://echo-tv.mehmetbahar196842.workers.dev/mtv-ex-on-the-beach-dk.m3u8
-#EXTINF:-1 tvg-id="MTVTheHills.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09039ebd75200072587f9/colorLogoPNG.png" group-title="Denmark",MTV The Hills DK
-https://echo-tv.mehmetbahar196842.workers.dev/mtv-the-hills-dk.m3u8
 #EXTINF:-1 tvg-id="NCISDetbedstemedGibbs.se@DK" tvg-logo="https://images.pluto.tv/channels/6901d952ec12c3c759fdc7cd/colorLogoPNG_1763121346503.png" group-title="Denmark",NCIS: Det bedste med Gibbs
 https://echo-tv.mehmetbahar196842.workers.dev/ncis-det-bedste-med-gibbs.m3u8
 #EXTINF:-1 tvg-id="NCISDetbedstemedTonyZiva.se@DK" tvg-logo="https://images.pluto.tv/channels/68921b2f4fa995eff24df6c8/colorLogoPNG_1756105299557.png" group-title="Denmark",NCIS: Det bedste med Tony & Ziva
 https://echo-tv.mehmetbahar196842.workers.dev/ncis-det-bedste-med-tony-ziva.m3u8
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Denmark",Nicktoons Scandinavia (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/nicktoons-scandinavia.m3u8
 #EXTINF:-1 tvg-id="NonStopKungFu.se@DK" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" group-title="Denmark",NonStop Kung Fu DK
 https://echo-tv.mehmetbahar196842.workers.dev/nonstop-kung-fu-dk.m3u8
 #EXTINF:-1 tvg-id="Paradise.se@DK" tvg-logo="https://images.pluto.tv/channels/629e095e511d4b00070c9f44/colorLogoPNG.png" group-title="Denmark",Paradise DK
@@ -121,15 +123,15 @@ https://echo-tv.mehmetbahar196842.workers.dev/paradise-dk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/paradise-hotel-dk.m3u8
 #EXTINF:-1 tvg-id="ParadiseHotelUnderlagnerne.se@DK" tvg-logo="https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png" group-title="Denmark",Paradise Hotel: Under lagnerne
 https://echo-tv.mehmetbahar196842.workers.dev/paradise-hotel-under-lagnerne.m3u8
-#EXTINF:-1 tvg-id="PlutoTVAlienInvasion.se@DK" tvg-logo="https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png" group-title="Denmark",Pluto TV Alien Invasion (Sweden)
+#EXTINF:-1 tvg-id="PlutoTVAlienInvasion.se@DK" tvg-logo="https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png" group-title="Denmark",Pluto TV Alien Invasion
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-alien-invasion-sweden.m3u8
-#EXTINF:-1 tvg-id="PlutoTVBudTerence.se@DK" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" group-title="Denmark",Pluto TV Bud & Terence (Sweden) DK
+#EXTINF:-1 tvg-id="PlutoTVBudTerence.se@DK" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" group-title="Denmark",Pluto TV Bud & Terence DK
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-bud-terence-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDanskeklassikere.se@DK" tvg-logo="https://images.pluto.tv/channels/67d2b814fe36d6e7b1d2318a/colorLogoPNG.png" group-title="Denmark",Pluto TV Danske klassikere
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-danske-klassikere.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDokumentar.se@DK" tvg-logo="https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png" group-title="Denmark",Pluto TV Dokumentar DK
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-dokumentar-dk.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilm.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Denmark",Pluto TV Film (Sweden) DK
+#EXTINF:-1 tvg-id="PlutoTVFilm.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Denmark",Pluto TV Film DK
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-film-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFishing.se@DK" tvg-logo="https://images.pluto.tv/channels/619e1874e0d3a7000729a036/colorLogoPNG.png" group-title="Denmark",Pluto TV Fishing
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-fishing.m3u8
@@ -141,28 +143,18 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-handbold-live.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-harlequin-dk.m3u8
 #EXTINF:-1 tvg-id="PlutoTVJohnWayne.se@DK" tvg-logo="https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png" group-title="Denmark",Pluto TV John Wayne DK
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-john-wayne-dk.m3u8
-#EXTINF:-1 tvg-id="PlutoTVJuniorklubben.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" group-title="Denmark",Pluto TV Juniorklubben DK (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-juniorklubben-dk.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKlassisketegnefilm.se@DK" tvg-logo="https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/colorLogoPNG_1748955041610.png" group-title="Denmark",Pluto TV Klassiske tegnefilm (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-klassiske-tegnefilm.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKultfilm.se@DK" tvg-logo="https://images.pluto.tv/channels/63dbe7ed51f5d000083e9499/colorLogoPNG.png" group-title="Denmark",Pluto TV Kultfilm
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-kultfilm.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMotor.se@DK" tvg-logo="https://images.pluto.tv/channels/68ac51dede4a734954b5a67a/colorLogoPNG_1761126157471.png" group-title="Denmark",Pluto TV Motor (Sweden) DK
+#EXTINF:-1 tvg-id="PlutoTVMotor.se@DK" tvg-logo="https://images.pluto.tv/channels/68ac51dede4a734954b5a67a/colorLogoPNG_1761126157471.png" group-title="Denmark",Pluto TV Motor DK
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-motor-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRomantik.se@DK" tvg-logo="https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoPNG_1767773445743.png" group-title="Denmark",Pluto TV Romantik DK
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-romantik-dk.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSnooker900.se@DK" tvg-logo="https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png" group-title="Denmark",Pluto TV Snooker 900 (Sweden) DK (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-snooker-900-sweden-dk.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSpace.se@DK" tvg-logo="https://images.pluto.tv/channels/61b86c6ef30f5d0007e4c6d1/colorLogoPNG.png" group-title="Denmark",Pluto TV Space (Sweden)
+#EXTINF:-1 tvg-id="PlutoTVSpace.se@DK" tvg-logo="https://images.pluto.tv/channels/61b86c6ef30f5d0007e4c6d1/colorLogoPNG.png" group-title="Denmark",Pluto TV Space
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-space-sweden.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSport.se@DK" tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png" group-title="Denmark",Pluto TV Sport (Sweden) DK
+#EXTINF:-1 tvg-id="PlutoTVSport.se@DK" tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png" group-title="Denmark",Pluto TV Sport DK
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-sport-sweden-dk.m3u8
-#EXTINF:-1 tvg-id="PlutoTVStarTrek.se@DK" tvg-logo="https://images.pluto.tv/channels/61c1979dfa307000070bbe4d/colorLogoPNG.png" group-title="Denmark",Pluto TV Star Trek (Sweden)
+#EXTINF:-1 tvg-id="PlutoTVStarTrek.se@DK" tvg-logo="https://images.pluto.tv/channels/61c1979dfa307000070bbe4d/colorLogoPNG.png" group-title="Denmark",Pluto TV Star Trek
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-star-trek-sweden.m3u8
-#EXTINF:-1 tvg-id="PlutoTVTegnefilm.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png" group-title="Denmark",Pluto TV Tegnefilm (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-tegnefilm.m3u8
-#EXTINF:-1 tvg-id="PlutoTVUngdomsserier.se@DK" tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png" group-title="Denmark",Pluto TV Ungdomsserier DK (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-ungdomsserier-dk.m3u8
 #EXTINF:-1 tvg-id="PlutoTVVerdenskrigene.se@DK" tvg-logo="https://images.pluto.tv/channels/677d397b60fbeb00084b0bff/colorLogoPNG_1759437735629.png" group-title="Denmark",Pluto TV Verdenskrigene
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-verdenskrigene.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWildWest.se@DK" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" group-title="Denmark",Pluto TV Wild West DK
@@ -187,18 +179,18 @@ https://echo-tv.mehmetbahar196842.workers.dev/skonne-ombygninger.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/south-park-armageddon-dk.m3u8
 #EXTINF:-1 tvg-id="SouthParkRockinOut.se@DK" tvg-logo="https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoPNG.png" group-title="Denmark",South Park Rockin' Out DK
 https://echo-tv.mehmetbahar196842.workers.dev/south-park-rockin-out-dk.m3u8
-#EXTINF:-1 tvg-id="SouthParkButtersCollection.se@DK" tvg-logo="https://images.pluto.tv/channels/65d87a66ec9fda0008a5ac11/colorLogoPNG.png" group-title="Denmark",South Park: Butters Collection (Sweden) DK
+#EXTINF:-1 tvg-id="SouthParkButtersCollection.se@DK" tvg-logo="https://images.pluto.tv/channels/65d87a66ec9fda0008a5ac11/colorLogoPNG.png" group-title="Denmark",South Park: Butters Collection DK
 https://echo-tv.mehmetbahar196842.workers.dev/south-park-butters-collection-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="SouthParkIntotheStars.se@DK" tvg-logo="https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoPNG.png" group-title="Denmark",South Park: Into the Stars DK
 https://echo-tv.mehmetbahar196842.workers.dev/south-park-into-the-stars-dk.m3u8
 #EXTINF:-1 tvg-id="StarTrekMovies.se@DK" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" group-title="Denmark",Star Trek Movies DK
 https://echo-tv.mehmetbahar196842.workers.dev/star-trek-movies-dk.m3u8
-#EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.se@DK" tvg-logo="https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png" group-title="Denmark",Star Trek: The Original Series (Sweden) DK
+#EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.se@DK" tvg-logo="https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png" group-title="Denmark",Star Trek: The Original Series DK
 https://echo-tv.mehmetbahar196842.workers.dev/star-trek-the-original-series-sweden-dk.m3u8
-#EXTINF:-1 tvg-id="SvampeBobFirkant.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png" group-title="Denmark",SvampeBob Firkant (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/svampebob-firkant.m3u8
 #EXTINF:-1 tvg-id="TheDailyShow.se@DK" tvg-logo="https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoPNG.png" group-title="Denmark",The Daily Show DK
 https://echo-tv.mehmetbahar196842.workers.dev/the-daily-show-dk.m3u8
+#EXTINF:-1 tvg-id="MTVTheHills.se@DK" tvg-logo="https://images.pluto.tv/channels/61c09039ebd75200072587f9/colorLogoPNG.png" group-title="Denmark",MTV The Hills DK
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-the-hills-dk.m3u8
 #EXTINF:-1 tvg-id="TheLWord.se@DK" tvg-logo="https://images.pluto.tv/channels/693ae48864476d678e9b6235/colorLogoPNG_1768226798170.png" group-title="Denmark",The L Word DK
 https://echo-tv.mehmetbahar196842.workers.dev/the-l-word-dk.m3u8
 #EXTINF:-1 tvg-id="TheMillers.se@DK" tvg-logo="https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoPNG_1776168453662.png" group-title="Denmark",The Millers DK
@@ -209,17 +201,25 @@ https://echo-tv.mehmetbahar196842.workers.dev/the-twilight-zone-dk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/til-julefrokost-hos-r8dio.m3u8
 #EXTINF:-1 tvg-id="TilMiddagHos.se@DK" tvg-logo="https://images.pluto.tv/channels/61c1a05ef30f5d0007e562f3/colorLogoPNG.png" group-title="Denmark",Til Middag Hos
 https://echo-tv.mehmetbahar196842.workers.dev/til-middag-hos.m3u8
-#EXTINF:-1 tvg-id="TV2Bornholm.dk@SD" tvg-logo="https://i.imgur.com/cEOpXU6.png" group-title="Denmark",TV 2/Bornholm (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-2-bornholm.m3u8
-#EXTINF:-1 tvg-id="TV2Fyn.dk@SD" tvg-logo="https://i.imgur.com/4L6AIMH.png" group-title="Denmark",TV 2 Fyn (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-2-fyn.m3u8
-#EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk@SD" tvg-logo="https://i.imgur.com/RqQDUzX.png" group-title="Denmark",TV from the Danish Parliament (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-from-the-danish-parliament.m3u8
-#EXTINF:-1 tvg-id="TVStorbyen.dk@SD" tvg-logo="https://i.ibb.co/X5h3hJL/tvstb.png" group-title="Denmark",TV Storbyen (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-storbyen.m3u8
-#EXTINF:-1 tvg-id="TVMarineret.dk@SD" tvg-logo="https://i.imgur.com/r1Caske.jpg" group-title="Denmark",TVMarineret (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tvmarineret.m3u8
 #EXTINF:-1 tvg-id="ViafreeMovies.se@DK" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" group-title="Denmark",Viafree Movies DK
 https://echo-tv.mehmetbahar196842.workers.dev/viafree-movies-dk.m3u8
 #EXTINF:-1 tvg-id="Wildfire.se@DK" tvg-logo="https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png" group-title="Denmark",Wildfire DK
 https://echo-tv.mehmetbahar196842.workers.dev/wildfire-dk.m3u8
+#EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk@SD" tvg-logo="https://i.imgur.com/RqQDUzX.png" group-title="Denmark",TV from the Danish Parliament (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-from-the-danish-parliament.m3u8
+#EXTINF:-1 tvg-id="TV2Bornholm.dk@SD" tvg-logo="https://i.imgur.com/cEOpXU6.png" group-title="Denmark",TV 2/Bornholm (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-2-bornholm.m3u8
+#EXTINF:-1 tvg-id="TVStorbyen.dk@SD" tvg-logo="https://i.ibb.co/X5h3hJL/tvstb.png" group-title="Denmark",TV Storbyen (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-storbyen.m3u8
+#EXTINF:-1 tvg-id="KanalHovedstaden.dk@SD" tvg-logo="https://i.imgur.com/afujBQs.jpeg" group-title="Denmark",Kanal Hovedstaden (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-hovedstaden.m3u8
+#EXTINF:-1 tvg-id="KKRtv.dk@SD" tvg-logo="https://i.imgur.com/TbtjWHI.png" group-title="Denmark",KKRtv (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kkrtv.m3u8
+#EXTINF:-1 tvg-id="KTO.fr@SD" tvg-logo="https://i.imgur.com/EY6TsdV.png" group-title="Denmark",KTO (404p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kto.m3u8
+#EXTINF:-1 tvg-id="DR1.dk@SD" tvg-logo="https://i.imgur.com/OETzsOI.png" group-title="Denmark",DR1 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/dr1.m3u8
+#EXTINF:-1 tvg-id="DR2.dk@SD" tvg-logo="https://i.imgur.com/7bYtukP.png" group-title="Denmark",DR2 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/dr2.m3u8
+#EXTINF:-1 tvg-id="DRRamasjang.dk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/DR_Ramasjang_2020.svg/960px-DR_Ramasjang_2020.svg.png" group-title="Denmark",DR Ramasjang (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/dr-ramasjang.m3u8

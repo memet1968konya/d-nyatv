@@ -3,53 +3,53 @@
 https://echo-tv.mehmetbahar196842.workers.dev/boricua-tv.m3u8
 #EXTINF:-1 tvg-id="BuenaTV.pr@SD" tvg-logo="https://i.imgur.com/tsajuxi.png" group-title="Puerto Rico",Buena TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/buena-tv.m3u8
-#EXTINF:-1 tvg-id="CandelitaTV.pr@SD" tvg-logo="https://i.imgur.com/34BvVDl.png" group-title="Puerto Rico",Candelita TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/candelita-tv.m3u8
-#EXTINF:-1 tvg-id="CAtv.pr@SD" tvg-logo="https://caribbeanadvantage.com/images/CAtv-logo-512.png" group-title="Puerto Rico",CAtv (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/catv.m3u8
-#EXTINF:-1 tvg-id="CDMInternacional.pr@SD" tvg-logo="https://i.imgur.com/N7IneVk.png" group-title="Puerto Rico",CDM Internacional (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/cdm-internacional.m3u8
-#EXTINF:-1 tvg-id="DeFianceMedia.pr@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698943bac4421ebc533695/images/logo_20231219_193005_68.png" group-title="Puerto Rico",DeFiance Media (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/defiance-media.m3u8
 #EXTINF:-1 tvg-id="EBNTelevision.pr@WIDP" tvg-logo="https://i.imgur.com/4OCptwT.png" group-title="Puerto Rico",EBN Television WIDP (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ebn-television-widp.m3u8
-#EXTINF:-1 tvg-id="FarodeSantidadTV.pr@SD" tvg-logo="https://i.imgur.com/GoNBFzI.png" group-title="Puerto Rico",Faro de Santidad TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/faro-de-santidad-tv.m3u8
-#EXTINF:-1 tvg-id="LaX.pr@SD" tvg-logo="https://i.imgur.com/i2GnQTq.png" group-title="Puerto Rico",La-X (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/la-x.m3u8
 #EXTINF:-1 tvg-id="MasterVideo.pr@SD" tvg-logo="https://i.imgur.com/0jj9Vx0.png" group-title="Puerto Rico",Master Video (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/master-video.m3u8
-#EXTINF:-1 tvg-id="ParaisoTV.pr@SD" tvg-logo="https://i.imgur.com/wE31GIP.jpg" group-title="Puerto Rico",Paraiso TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/paraiso-tv.m3u8
-#EXTINF:-1 tvg-id="PuraPalabra.pr@SD" tvg-logo="https://i.imgur.com/nl5vyIw.png" group-title="Puerto Rico",Pura Palabra (718p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/pura-palabra.m3u8
 #EXTINF:-1 tvg-id="RadioIslaTV.pr@SD" tvg-logo="https://i.ibb.co/PDThYr5/Logo-Radio-Isla.png" group-title="Puerto Rico",Radio Isla TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-isla-tv.m3u8
-#EXTINF:-1 tvg-id="SalvacionTV.pr@SD" tvg-logo="https://i.imgur.com/6HOViG9.png" group-title="Puerto Rico",Salvacion TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/salvacion-tv.m3u8
-#EXTINF:-1 tvg-id="Telenorte.pr@SD" tvg-logo="https://i.imgur.com/LCiYFrh.jpg" group-title="Puerto Rico",Telenorte (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/telenorte.m3u8
 #EXTINF:-1 tvg-id="TeleOnce.pr@HD" tvg-logo="https://i.imgur.com/Crt3P4N.png" group-title="Puerto Rico",TeleOnce (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/teleonce.m3u8
-#EXTINF:-1 tvg-id="TheRetroChannel.pr@HD" tvg-logo="https://i.imgur.com/t3i1HtE.jpg" group-title="Puerto Rico",The Retro Channel (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/the-retro-channel.m3u8
-#EXTINF:-1 tvg-id="Triunfo969FM.pr@SD" tvg-logo="https://i.ibb.co/q0qt0h5/x-SCWAc-Jfp3.png" group-title="Puerto Rico",Triunfo 96.9 FM (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/triunfo-96-9-fm.m3u8
-#EXTINF:-1 tvg-id="TyCSportsUSA.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Puerto Rico",TyC Sports USA
-https://echo-tv.mehmetbahar196842.workers.dev/tyc-sports-usa.m3u8
-#EXTINF:-1 tvg-id="WAPATV41.pr@HD" tvg-logo="https://i.imgur.com/kqq7tD9.png" group-title="Puerto Rico",WAPA-TV 4.1 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/wapa-tv-4-1.m3u8
-#EXTINF:-1 tvg-id="WAPATV42.pr@HD" tvg-logo="https://i.imgur.com/5WNBFmp.png" group-title="Puerto Rico",WAPA-TV 4.2 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/wapa-tv-4-2.m3u8
-#EXTINF:-1 tvg-id="WCLO501.pr@SD" tvg-logo="https://publicfiles.fcc.gov/api/manager/download/entity/logo/3255/tv" group-title="Puerto Rico",WCLO 50.1 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/wclo-50-1.m3u8
-#EXTINF:-1 tvg-id="WELU81.pr@HD" tvg-logo="https://i.imgur.com/42UdwD0.png" group-title="Puerto Rico",WELU 8.1 (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/welu-8-1.m3u8
-#EXTINF:-1 tvg-id="WIMNTV.pr@SD" tvg-logo="https://i.imgur.com/5ntmgEg.png" group-title="Puerto Rico",WIMN-TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/wimn-tv.m3u8
 #EXTINF:-1 tvg-id="WIPRTV61.pr@HD" tvg-logo="https://i.imgur.com/MGJaxFO.png" group-title="Puerto Rico",WIPR-TV 6.1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/wipr-tv-6-1.m3u8
 #EXTINF:-1 tvg-id="WKAQTV22.pr@HD" tvg-logo="https://i.imgur.com/TL6xy4y.png" group-title="Puerto Rico",WKAQ-TV 2.2 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/wkaq-tv-2-2.m3u8
+#EXTINF:-1 tvg-id="DeFianceMedia.pr@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698943bac4421ebc533695/images/logo_20231219_193005_68.png" group-title="Puerto Rico",DeFiance Media (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/defiance-media.m3u8
+#EXTINF:-1 tvg-id="FarodeSantidadTV.pr@SD" tvg-logo="https://i.imgur.com/GoNBFzI.png" group-title="Puerto Rico",Faro de Santidad TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/faro-de-santidad-tv.m3u8
+#EXTINF:-1 tvg-id="LaX.pr@SD" tvg-logo="https://i.imgur.com/i2GnQTq.png" group-title="Puerto Rico",La-X (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-x.m3u8
+#EXTINF:-1 tvg-id="ParaisoTV.pr@SD" tvg-logo="https://i.imgur.com/wE31GIP.jpg" group-title="Puerto Rico",Paraiso TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/paraiso-tv.m3u8
+#EXTINF:-1 tvg-id="SalvacionTV.pr@SD" tvg-logo="https://i.imgur.com/6HOViG9.png" group-title="Puerto Rico",Salvacion TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/salvacion-tv.m3u8
+#EXTINF:-1 tvg-id="Telenorte.pr@SD" tvg-logo="https://i.imgur.com/LCiYFrh.jpg" group-title="Puerto Rico",Telenorte (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/telenorte.m3u8
+#EXTINF:-1 tvg-id="WCLO501.pr@SD" tvg-logo="https://publicfiles.fcc.gov/api/manager/download/entity/logo/3255/tv" group-title="Puerto Rico",WCLO 50.1 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/wclo-50-1.m3u8
 #EXTINF:-1 tvg-id="WXWZLD231.pr@HD" tvg-logo="https://i.imgur.com/rjmGc9p.png" group-title="Puerto Rico",WXWZ-LD 23.1 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/wxwz-ld-23-1.m3u8
+#EXTINF:-1 tvg-id="CandelitaTV.pr@SD" tvg-logo="https://i.imgur.com/34BvVDl.png" group-title="Puerto Rico",Candelita TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/candelita-tv.m3u8
+#EXTINF:-1 tvg-id="Triunfo969FM.pr@SD" tvg-logo="https://i.ibb.co/q0qt0h5/x-SCWAc-Jfp3.png" group-title="Puerto Rico",Triunfo 96.9 FM (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/triunfo-96-9-fm.m3u8
+#EXTINF:-1 tvg-id="TyCSportsUSA.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Puerto Rico",TyC Sports USA
+https://echo-tv.mehmetbahar196842.workers.dev/tyc-sports-usa.m3u8
+#EXTINF:-1 tvg-id="CAtv.pr@SD" tvg-logo="https://caribbeanadvantage.com/images/CAtv-logo-512.png" group-title="Puerto Rico",CAtv (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/catv.m3u8
+#EXTINF:-1 tvg-id="TheRetroChannel.pr@HD" tvg-logo="https://i.imgur.com/t3i1HtE.jpg" group-title="Puerto Rico",The Retro Channel (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/the-retro-channel.m3u8
+#EXTINF:-1 tvg-id="WAPATV41.pr@HD" tvg-logo="https://i.imgur.com/kqq7tD9.png" group-title="Puerto Rico",WAPA-TV 4.1 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/wapa-tv-4-1.m3u8
+#EXTINF:-1 tvg-id="WIMNTV.pr@SD" tvg-logo="https://i.imgur.com/5ntmgEg.png" group-title="Puerto Rico",WIMN-TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/wimn-tv.m3u8
+#EXTINF:-1 tvg-id="WAPATV42.pr@HD" tvg-logo="https://i.imgur.com/5WNBFmp.png" group-title="Puerto Rico",WAPA-TV 4.2 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/wapa-tv-4-2.m3u8
+#EXTINF:-1 tvg-id="PuraPalabra.pr@SD" tvg-logo="https://i.imgur.com/nl5vyIw.png" group-title="Puerto Rico",Pura Palabra (718p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/pura-palabra.m3u8
+#EXTINF:-1 tvg-id="CDMInternacional.pr@SD" tvg-logo="https://i.imgur.com/N7IneVk.png" group-title="Puerto Rico",CDM Internacional (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/cdm-internacional.m3u8
+#EXTINF:-1 tvg-id="WELU81.pr@HD" tvg-logo="https://i.imgur.com/42UdwD0.png" group-title="Puerto Rico",WELU 8.1 (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/welu-8-1.m3u8

@@ -1,16 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CanalMacau.mo@SD" tvg-logo="https://i.imgur.com/oFPUZ97.png" group-title="Macao",Canal Macau (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/canal-macau.m3u8
 #EXTINF:-1 tvg-id="LotusTV.mo@SD" tvg-logo="https://i.imgur.com/7j8Lnog.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Macao",Lotus TV (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/lotus-tv.m3u8
+#EXTINF:-1 tvg-id="TDMMacauSatellite.mo@SD" tvg-logo="https://i.imgur.com/iIfZsD6.png" group-title="Macao",TDM-Macau Satellite (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tdm-macau-satellite.m3u8
 #EXTINF:-1 tvg-id="TDMEntertainment.mo@SD" tvg-logo="https://i.imgur.com/7ml2bfx.png" group-title="Macao",TDM Entertainment (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tdm-entertainment.m3u8
-#EXTINF:-1 tvg-id="TDMInformation.mo@SD" tvg-logo="https://i.imgur.com/h7HfsLx.png" group-title="Macao",TDM Information (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tdm-information.m3u8
 #EXTINF:-1 tvg-id="TDMOuMun.mo@SD" tvg-logo="https://i.imgur.com/qDI3aMp.png" group-title="Macao",TDM Ou Mun (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tdm-ou-mun.m3u8
 #EXTINF:-1 tvg-id="TDMSports.mo@SD" tvg-logo="https://i.imgur.com/AsWLf8S.png" group-title="Macao",TDM Sports (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tdm-sports.m3u8
-#EXTINF:-1 tvg-id="TDMMacauSatellite.mo@SD" tvg-logo="https://i.imgur.com/iIfZsD6.png" group-title="Macao",TDM-Macau Satellite (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tdm-macau-satellite.m3u8
+#EXTINF:-1 tvg-id="CanalMacau.mo@SD" tvg-logo="https://i.imgur.com/oFPUZ97.png" group-title="Macao",Canal Macau (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canal-macau.m3u8
+#EXTINF:-1 tvg-id="TDMInformation.mo@SD" tvg-logo="https://i.imgur.com/h7HfsLx.png" group-title="Macao",TDM Information (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tdm-information.m3u8

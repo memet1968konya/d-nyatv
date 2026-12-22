@@ -1,63 +1,63 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AXNAsia.sg@Taiwan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Taiwan",AXN Asia Taiwan (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/axn-asia-taiwan.m3u8
-#EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="Taiwan",Beautiful Life TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/beautiful-life-tv.m3u8
-#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="Taiwan",CGNTV Chinese (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cgntv-chinese.m3u8
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@Taiwan" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="Taiwan",Cinemax Asia Taiwan (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cinemax-asia-taiwan.m3u8
+#EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="Taiwan",HBO Asia Taiwan (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hbo-asia-taiwan.m3u8
+#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="Taiwan",CGNTV Chinese (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cgntv-chinese.m3u8
+#EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw@SD" tvg-logo="https://i.imgur.com/foLICwL.png" group-title="Taiwan",Discovery Asia Taiwan (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-asia-taiwan.m3u8
+#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="Taiwan",TVBS-Asia (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvbs-asia.m3u8
+#EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="Taiwan",Beautiful Life TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/beautiful-life-tv.m3u8
 #EXTINF:-1 tvg-id="CTiVariety.tw@SD" tvg-logo="https://i.imgur.com/tqsKObw.png" group-title="Taiwan",CTi Variety (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cti-variety.m3u8
-#EXTINF:-1 tvg-id="CTSNews.tw@SD" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="Taiwan",CTS News [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/cts-news.m3u8
 #EXTINF:-1 tvg-id="DaAi1.tw@SD" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="Taiwan",DaAi 1 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/daai-1.m3u8
 #EXTINF:-1 tvg-id="DaAi2.tw@SD" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="Taiwan",DaAi 2 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/daai-2.m3u8
 #EXTINF:-1 tvg-id="DaliTV.tw@SD" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="Taiwan",Dali TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/dali-tv.m3u8
-#EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw@SD" tvg-logo="https://i.imgur.com/foLICwL.png" group-title="Taiwan",Discovery Asia Taiwan (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/discovery-asia-taiwan.m3u8
-#EXTINF:-1 tvg-id="EBCFinancialNews.tw@SD" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="Taiwan",EBC Financial News (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/ebc-financial-news.m3u8
+#EXTINF:-1 tvg-id="Good2.tw@SD" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="Taiwan",Good 2 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/good-2.m3u8
+#EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="Taiwan",Indigenous TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/indigenous-tv.m3u8
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="Taiwan",Taiwan Indigenous TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/taiwan-indigenous-tv.m3u8
+#EXTINF:-1 tvg-id="TTV.tw@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png" group-title="Taiwan",TTV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ttv-taiwan.m3u8
+#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="Taiwan",Supreme Master TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/supreme-master-tv.m3u8
+#EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="Taiwan",WXTV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/wxtv.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" tvg-logo="https://i.imgur.com/oUhYdea.png" group-title="Taiwan",EBC Foreign Movie
 https://echo-tv.mehmetbahar196842.workers.dev/ebc-foreign-movie.m3u8
+#EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="Taiwan",PTS 3
+https://echo-tv.mehmetbahar196842.workers.dev/pts-3.m3u8
+#EXTINF:-1 tvg-id="SJTV.tw@SD" tvg-logo="https://i.imgur.com/PTsFn9B.png" group-title="Taiwan",SJTV
+https://echo-tv.mehmetbahar196842.workers.dev/sjtv.m3u8
+#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="Taiwan",NTD TV Asia-Pacific
+https://echo-tv.mehmetbahar196842.workers.dev/ntd-tv-asia-pacific.m3u8
+#EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="Taiwan",Hakka TV
+https://echo-tv.mehmetbahar196842.workers.dev/hakka-tv.m3u8
+#EXTINF:-1 tvg-id="TTVNews.tw@SD" tvg-logo="https://i.imgur.com/AfkK0gv.png" group-title="Taiwan",TTV News
+https://echo-tv.mehmetbahar196842.workers.dev/ttv-news.m3u8
+#EXTINF:-1 tvg-id="EBCFinancialNews.tw@SD" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="Taiwan",EBC Financial News (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ebc-financial-news.m3u8
 #EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="Taiwan",EBC News (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ebc-news.m3u8
-#EXTINF:-1 tvg-id="FTV.tw@SD" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="Taiwan",FTV (Taiwan) (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="FTV.tw@SD" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="Taiwan",FTV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ftv-taiwan.m3u8
 #EXTINF:-1 tvg-id="FTVOne.tw@SD" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="Taiwan",FTV One (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ftv-one.m3u8
-#EXTINF:-1 tvg-id="Good2.tw@SD" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="Taiwan",Good 2 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/good-2.m3u8
-#EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="Taiwan",Good TV (Taiwan) (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="Taiwan",Good TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/good-tv-taiwan.m3u8
-#EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="Taiwan",Hakka TV
-https://echo-tv.mehmetbahar196842.workers.dev/hakka-tv.m3u8
-#EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="Taiwan",HBO Asia Taiwan (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/hbo-asia-taiwan.m3u8
-#EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="Taiwan",Indigenous TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/indigenous-tv.m3u8
-#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="Taiwan",NTD TV Asia-Pacific
-https://echo-tv.mehmetbahar196842.workers.dev/ntd-tv-asia-pacific.m3u8
-#EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="Taiwan",PTS 3
-https://echo-tv.mehmetbahar196842.workers.dev/pts-3.m3u8
 #EXTINF:-1 tvg-id="SETNews.tw@SD" tvg-logo="https://i.imgur.com/EGVbAvJ.png" group-title="Taiwan",SET News (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/set-news.m3u8
-#EXTINF:-1 tvg-id="SJTV.tw@SD" tvg-logo="https://i.imgur.com/PTsFn9B.png" group-title="Taiwan",SJTV
-https://echo-tv.mehmetbahar196842.workers.dev/sjtv.m3u8
-#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="Taiwan",Supreme Master TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/supreme-master-tv.m3u8
-#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="Taiwan",Taiwan Indigenous TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/taiwan-indigenous-tv.m3u8
-#EXTINF:-1 tvg-id="TTV.tw@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png" group-title="Taiwan",TTV (Taiwan) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ttv-taiwan.m3u8
-#EXTINF:-1 tvg-id="TTVNews.tw@SD" tvg-logo="https://i.imgur.com/AfkK0gv.png" group-title="Taiwan",TTV News
-https://echo-tv.mehmetbahar196842.workers.dev/ttv-news.m3u8
+#EXTINF:-1 tvg-id="CTSNews.tw@SD" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="Taiwan",CTS News [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/cts-news.m3u8
 #EXTINF:-1 tvg-id="TVBSNews.tw@SD" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="Taiwan",TVBS News [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tvbs-news.m3u8
-#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="Taiwan",TVBS-Asia (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tvbs-asia.m3u8
-#EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="Taiwan",WXTV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/wxtv.m3u8

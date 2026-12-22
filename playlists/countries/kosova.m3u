@@ -1,14 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Kohavision.xk@SD" tvg-logo="https://i.imgur.com/LOi9yma.png" group-title="Kosovo",Kohavision
-https://echo-tv.mehmetbahar196842.workers.dev/kohavision.m3u8
+#EXTINF:-1 tvg-id="RTK3.xk@SD" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="Kosovo",RTK 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtk-3.m3u8
 #EXTINF:-1 tvg-id="RTK1.xk@SD" tvg-logo="https://i.imgur.com/KTcWcO6.png" group-title="Kosovo",RTK 1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rtk-1.m3u8
 #EXTINF:-1 tvg-id="RTK2.xk@SD" tvg-logo="https://i.imgur.com/g6k6xyO.png" group-title="Kosovo",RTK 2 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rtk-2.m3u8
-#EXTINF:-1 tvg-id="RTK3.xk@SD" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="Kosovo",RTK 3 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/rtk-3.m3u8
-#EXTINF:-1 tvg-id="RTV21.xk@SD" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Kosovo",RTV21
-https://echo-tv.mehmetbahar196842.workers.dev/rtv21.m3u8
 #EXTINF:-1 tvg-id="T7.xk@SD" tvg-logo="https://i.imgur.com/b7FvSJj.png" group-title="Kosovo",T7 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/t7.m3u8
 #EXTINF:-1 tvg-id="TVArberia3Femije.xk@SD" tvg-logo="https://i.imgur.com/zLRzyVS.png" group-title="Kosovo",TV Arberia 3 Femije (720p)
@@ -19,9 +15,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/tv-arberia-4-muzike.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tv-arberia-retro-hits.m3u8
 #EXTINF:-1 tvg-id="TVArta.xk@SD" tvg-logo="https://i.imgur.com/MAhJkK9.png" group-title="Kosovo",TV Arta (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-arta.m3u8
+#EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-logo="https://i.imgur.com/ZQuFosn.png" group-title="Kosovo",TV Syri (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-syri.m3u8
+#EXTINF:-1 tvg-id="Kohavision.xk@SD" tvg-logo="https://i.imgur.com/LOi9yma.png" group-title="Kosovo",Kohavision
+https://echo-tv.mehmetbahar196842.workers.dev/kohavision.m3u8
+#EXTINF:-1 tvg-id="RTV21.xk@SD" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Kosovo",RTV21
+https://echo-tv.mehmetbahar196842.workers.dev/rtv21.m3u8
 #EXTINF:-1 tvg-id="TVDielli.xk@SD" tvg-logo="https://i.imgur.com/kLl3ar5.png" group-title="Kosovo",TV Dielli (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tv-dielli.m3u8
 #EXTINF:-1 tvg-id="TVOpoja.xk@SD" tvg-logo="https://i.imgur.com/hxi4Qiq.png" group-title="Kosovo",TV Opoja (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tv-opoja.m3u8
-#EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-logo="https://i.imgur.com/ZQuFosn.png" group-title="Kosovo",TV Syri (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-syri.m3u8

@@ -3,8 +3,6 @@
 https://echo-tv.mehmetbahar196842.workers.dev/ajman-tv.m3u8
 #EXTINF:-1 tvg-id="AlMashhad.ae@SD" tvg-logo="https://i.imgur.com/6G6fxs5.png" group-title="United Arab Emirates",Al Mashhad (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-mashhad.m3u8
-#EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="United Arab Emirates",Al Safwa (540p)
-https://echo-tv.mehmetbahar196842.workers.dev/al-safwa.m3u8
 #EXTINF:-1 tvg-id="AlShallalTV.ae@SD" tvg-logo="https://i.imgur.com/otAHLRo.png" group-title="United Arab Emirates",Al Shallal TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-shallal-tv.m3u8
 #EXTINF:-1 tvg-id="AlSharqiyaMinKabla.ae@SD" tvg-logo="https://i.imgur.com/m4qheI4.png" group-title="United Arab Emirates",Al Sharqiya Min Kabla (1080p)
@@ -13,54 +11,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/al-sharqiya-min-kabla.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/al-wousta-tv.m3u8
 #EXTINF:-1 tvg-id="AlYaumTV.ae@SD" tvg-logo="https://i.imgur.com/rBixF3P.png" group-title="United Arab Emirates",Al Yaum TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-yaum-tv.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-logo="https://i.imgur.com/0HYTK6w.png" group-title="United Arab Emirates",Al Yawm (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/al-yawm.m3u8
-#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="United Arab Emirates",BTL TV (Netherlands) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
-#EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="United Arab Emirates",Cinema 1 (540p)
-https://echo-tv.mehmetbahar196842.workers.dev/cinema-1.m3u8
-#EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="United Arab Emirates",Cinema 2 (540p)
-https://echo-tv.mehmetbahar196842.workers.dev/cinema-2.m3u8
 #EXTINF:-1 tvg-id="CNBCArabiya.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png" group-title="United Arab Emirates",CNBC Arabiya (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cnbc-arabiya.m3u8
-#EXTINF:-1 tvg-id="CNNNews18.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540" group-title="United Arab Emirates",CNN News 18 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cnn-news-18.m3u8
 #EXTINF:-1 tvg-id="DubaiTVInternational.ae@SD" tvg-logo="https://i.imgur.com/UMmbyHv.png" group-title="United Arab Emirates",Dubai TV International (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dubai-tv-international.m3u8
-#EXTINF:-1 tvg-id="Fann.ae@SD" tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="United Arab Emirates",Fann (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/fann.m3u8
-#EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="United Arab Emirates",Fatafeat (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/fatafeat.m3u8
-#EXTINF:-1 tvg-id="FujairahTV.ae@SD" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="United Arab Emirates",Fujairah TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/fujairah-tv.m3u8
-#EXTINF:-1 tvg-id="M6International.fr@SD" tvg-logo="https://i.imgur.com/67KIo8a.png" group-title="United Arab Emirates",M6 International
-https://echo-tv.mehmetbahar196842.workers.dev/m6-international.m3u8
 #EXTINF:-1 tvg-id="MBCPersia.ae@SD" tvg-logo="https://i.imgur.com/4FXiyjn.png" group-title="United Arab Emirates",MBC Persia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mbc-persia.m3u8
-#EXTINF:-1 tvg-id="MBCPlusPower.ae@SD" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="United Arab Emirates",MBC+ Power (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mbc-power.m3u8
-#EXTINF:-1 tvg-id="NourTV.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg" group-title="United Arab Emirates",Nour TV
-https://echo-tv.mehmetbahar196842.workers.dev/nour-tv.m3u8
-#EXTINF:-1 tvg-id="NTVUAEHD.ae@SD" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE" group-title="United Arab Emirates",NTV UAE HD (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ntv-uae-hd.m3u8
-#EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="United Arab Emirates",OSN Family (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-family.m3u8
-#EXTINF:-1 tvg-id="OSNMezze.ae@SD" tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="United Arab Emirates",OSN Mezze (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-mezze.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="United Arab Emirates",OSN Movies Action (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-movies-action.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="United Arab Emirates",OSN Movies Hollywood (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-movies-hollywood.m3u8
-#EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="United Arab Emirates",OSN Series Prime (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-series-prime.m3u8
-#EXTINF:-1 tvg-id="OSNShowcase.ae@SD" tvg-logo="https://i.imgur.com/o43yDem.png" group-title="United Arab Emirates",OSN Showcase (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-showcase.m3u8
-#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="United Arab Emirates",OSN Showcase Classics (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-showcase-classics.m3u8
-#EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="United Arab Emirates",OSN Yahala (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-yahala.m3u8
-#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae@SD" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="United Arab Emirates",OSN Yahala Bil Arabi (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osn-yahala-bil-arabi.m3u8
 #EXTINF:-1 tvg-id="PeaceTVChinese.ae@SD" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg" group-title="United Arab Emirates",Peace TV Chinese (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/peace-tv-chinese.m3u8
 #EXTINF:-1 tvg-id="Pulse95Radio.ae@SD" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png" group-title="United Arab Emirates",Pulse95 Radio (1080p)
@@ -71,9 +27,53 @@ https://echo-tv.mehmetbahar196842.workers.dev/sharjah-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sharjah-radio.m3u8
 #EXTINF:-1 tvg-id="SharjahRadioQuran.ae@SD" tvg-logo="https://i.imgur.com/MxZlOvc.png" group-title="United Arab Emirates",Sharjah Radio Quran (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sharjah-radio-quran.m3u8
-#EXTINF:-1 tvg-id="SharjahSports.ae@SD" tvg-logo="https://i.imgur.com/CsEElsJ.png" group-title="United Arab Emirates",Sharjah Sports (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/sharjah-sports.m3u8
 #EXTINF:-1 tvg-id="SharjahTV.ae@SD" tvg-logo="https://i.imgur.com/Oz2bPOt.png" group-title="United Arab Emirates",Sharjah TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sharjah-tv.m3u8
 #EXTINF:-1 tvg-id="WatarRadio.ae@SD" tvg-logo="https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png" group-title="United Arab Emirates",Watar Radio (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/watar-radio.m3u8
+#EXTINF:-1 tvg-id="MBCPlusPower.ae@SD" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="United Arab Emirates",MBC+ Power (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mbc-power.m3u8
+#EXTINF:-1 tvg-id="Fann.ae@SD" tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="United Arab Emirates",Fann (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fann.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="United Arab Emirates",OSN Movies Action (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-movies-action.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="United Arab Emirates",OSN Movies Hollywood (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-movies-hollywood.m3u8
+#EXTINF:-1 tvg-id="OSNMezze.ae@SD" tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="United Arab Emirates",OSN Mezze (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-mezze.m3u8
+#EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="United Arab Emirates",OSN Family (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-family.m3u8
+#EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="United Arab Emirates",OSN Yahala (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-yahala.m3u8
+#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae@SD" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="United Arab Emirates",OSN Yahala Bil Arabi (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-yahala-bil-arabi.m3u8
+#EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="United Arab Emirates",OSN Series Prime (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-series-prime.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="United Arab Emirates",OSN Showcase Classics (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-showcase-classics.m3u8
+#EXTINF:-1 tvg-id="CNNNews18.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540" group-title="United Arab Emirates",CNN News 18 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cnn-news-18.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="United Arab Emirates",BTL TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="FujairahTV.ae@SD" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="United Arab Emirates",Fujairah TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fujairah-tv.m3u8
+#EXTINF:-1 tvg-id="NTVUAEHD.ae@SD" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE" group-title="United Arab Emirates",NTV UAE HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ntv-uae-hd.m3u8
+#EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="United Arab Emirates",Fatafeat (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/fatafeat.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-logo="https://i.imgur.com/0HYTK6w.png" group-title="United Arab Emirates",Al Yawm (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/al-yawm.m3u8
+#EXTINF:-1 tvg-id="OSNShowcase.ae@SD" tvg-logo="https://i.imgur.com/o43yDem.png" group-title="United Arab Emirates",OSN Showcase (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/osn-showcase.m3u8
+#EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="United Arab Emirates",Cinema 1 (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/cinema-1.m3u8
+#EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="United Arab Emirates",Cinema 2 (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/cinema-2.m3u8
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="United Arab Emirates",Al Safwa (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/al-safwa.m3u8
+#EXTINF:-1 tvg-id="NourTV.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg" group-title="United Arab Emirates",Nour TV
+https://echo-tv.mehmetbahar196842.workers.dev/nour-tv.m3u8
+#EXTINF:-1 tvg-id="M6International.fr@SD" tvg-logo="https://i.imgur.com/67KIo8a.png" group-title="United Arab Emirates",M6 International
+https://echo-tv.mehmetbahar196842.workers.dev/m6-international.m3u8
+#EXTINF:-1 tvg-id="SharjahSports.ae@SD" tvg-logo="https://i.imgur.com/CsEElsJ.png" group-title="United Arab Emirates",Sharjah Sports (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/sharjah-sports.m3u8

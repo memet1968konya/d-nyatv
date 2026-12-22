@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Badakhshon.tj@SD" tvg-logo="https://i.imgur.com/iK6AmkZ.png" group-title="Tajikistan",Badakhshon (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/badakhshon.m3u8
 #EXTINF:-1 tvg-id="DushanbeHD.tj@SD" tvg-logo="https://i.imgur.com/WWPIziG.png" group-title="Tajikistan",Dushanbe HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dushanbe-hd.m3u8
 #EXTINF:-1 tvg-id="Futbol.tj@SD" tvg-logo="https://i.imgur.com/RngmCDn.png" group-title="Tajikistan",Futbol (1080p)
@@ -9,16 +7,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/futbol.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ilm-va-tabiat.m3u8
 #EXTINF:-1 tvg-id="Jahonnamo.tj@SD" tvg-logo="https://i.imgur.com/ffqdD8W.png" group-title="Tajikistan",Jahonnamo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/jahonnamo.m3u8
-#EXTINF:-1 tvg-id="Khatlon.tj@SD" tvg-logo="https://i.imgur.com/X4xVpBj.png" group-title="Tajikistan",Khatlon (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/khatlon.m3u8
-#EXTINF:-1 tvg-id="TMT.tj@SD" tvg-logo="https://i.imgur.com/Dg0UkNR.png" group-title="Tajikistan",TMT (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tmt.m3u8
 #EXTINF:-1 tvg-id="Tojikiston.tj@SD" tvg-logo="https://i.imgur.com/sEXCFNk.png" group-title="Tajikistan",Tojikiston (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tojikiston.m3u8
+#EXTINF:-1 tvg-id="TMT.tj@SD" tvg-logo="https://i.imgur.com/Dg0UkNR.png" group-title="Tajikistan",TMT (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tmt.m3u8
 #EXTINF:-1 tvg-id="TVBahoriston.tj@SD" tvg-logo="https://i.imgur.com/Dacai5z.png" group-title="Tajikistan",TV Bahoriston (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-bahoriston.m3u8
-#EXTINF:-1 tvg-id="TVKulob.tj@SD" tvg-logo="https://i.imgur.com/AFgEYFp.png" group-title="Tajikistan",TV Kulob (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-kulob.m3u8
 #EXTINF:-1 tvg-id="TVSafina.tj@SD" tvg-logo="https://i.imgur.com/Ho2vKZJ.png" group-title="Tajikistan",TV Safina (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-safina.m3u8
 #EXTINF:-1 tvg-id="TVSayohi.tj@SD" tvg-logo="https://i.imgur.com/lAkMrtr.png" group-title="Tajikistan",TV Sayohi (1080p)
@@ -27,3 +21,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/tv-sayohi.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tv-sinamo.m3u8
 #EXTINF:-1 tvg-id="TVSugd.tj@SD" tvg-logo="https://i.imgur.com/YzkwTHb.png" group-title="Tajikistan",TV Sugd (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-sugd.m3u8
+#EXTINF:-1 tvg-id="Badakhshon.tj@SD" tvg-logo="https://i.imgur.com/iK6AmkZ.png" group-title="Tajikistan",Badakhshon (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/badakhshon.m3u8
+#EXTINF:-1 tvg-id="Khatlon.tj@SD" tvg-logo="https://i.imgur.com/X4xVpBj.png" group-title="Tajikistan",Khatlon (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/khatlon.m3u8
+#EXTINF:-1 tvg-id="TVKulob.tj@SD" tvg-logo="https://i.imgur.com/AFgEYFp.png" group-title="Tajikistan",TV Kulob (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-kulob.m3u8

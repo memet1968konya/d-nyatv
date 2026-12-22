@@ -1,11 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ETV.gp@SD" tvg-logo="https://i.imgur.com/m5E2VP0.png" group-title="Guadeloupe",ETV (Guadeloupe) (1080p)
+#EXTINF:-1 tvg-id="ETV.gp@SD" tvg-logo="https://i.imgur.com/m5E2VP0.png" group-title="Guadeloupe",ETV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/etv-guadeloupe.m3u8
 #EXTINF:-1 tvg-id="MadrasFMTV.gp@SD" tvg-logo="https://i.imgur.com/spGg1CZ.png" group-title="Guadeloupe",Madras FM TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/madras-fm-tv.m3u8
+#EXTINF:-1 tvg-id="TMA.gp@SD" tvg-logo="https://i.imgur.com/1iOAl2j.png" group-title="Guadeloupe",TMA (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tma.m3u8
 #EXTINF:-1 tvg-id="RadioTVBasseTerre.gp@SD" tvg-logo="https://i.imgur.com/OvnRplq.png" group-title="Guadeloupe",Radio TV Basse-Terre (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-tv-basse-terre.m3u8
 #EXTINF:-1 tvg-id="RHTGuadeloupe.gp@SD" tvg-logo="https://i.imgur.com/hQ0Q6nE.png" group-title="Guadeloupe",RHT Guadeloupe (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rht-guadeloupe.m3u8
-#EXTINF:-1 tvg-id="TMA.gp@SD" tvg-logo="https://i.imgur.com/1iOAl2j.png" group-title="Guadeloupe",TMA (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tma.m3u8

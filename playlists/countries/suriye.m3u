@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="QudsunaTV.ps@HD" tvg-logo="https://i.imgur.com/rzRs0ed.png" group-title="Syria",Qudsuna TV (1080i)
+https://echo-tv.mehmetbahar196842.workers.dev/qudsuna-tv.m3u8
 #EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD" tvg-logo="https://i.imgur.com/8FILgXT.jpeg" group-title="Syria",Al-Souriya TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-souriya-tv.m3u8
 #EXTINF:-1 tvg-id="AlalamNewsChannelSyria.sy@SD" tvg-logo="https://i.imgur.com/WQKYPKD.png" group-title="Syria",Alalam News Channel Syria (1080p)
@@ -9,17 +11,15 @@ https://echo-tv.mehmetbahar196842.workers.dev/alikhbaria-syria.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/althania.m3u8
 #EXTINF:-1 tvg-id="HalabTodayTV.sy@SD" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="Syria",Halab Today TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/halab-today-tv.m3u8
-#EXTINF:-1 tvg-id="Prime.sy@HD" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="Syria",Prime (Syria) (1080p)
+#EXTINF:-1 tvg-id="Prime.sy@HD" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="Syria",Prime (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/prime-syria.m3u8
-#EXTINF:-1 tvg-id="QudsunaTV.ps@HD" tvg-logo="https://i.imgur.com/rzRs0ed.png" group-title="Syria",Qudsuna TV (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/qudsuna-tv.m3u8
 #EXTINF:-1 tvg-id="RojavaTV.sy@SD" tvg-logo="https://i.imgur.com/42noysO.png" group-title="Syria",Rojava TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rojava-tv.m3u8
 #EXTINF:-1 tvg-id="RonahiTV.sy@SD" tvg-logo="https://i.imgur.com/JSvJpD8.png" group-title="Syria",Ronahi TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ronahi-tv.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="Syria",Syria TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/syria-tv.m3u8
-#EXTINF:-1 tvg-id="SyrianNewsChannel.sy@SD" tvg-logo="https://i.imgur.com/G17eCq6.png" group-title="Syria",Syrian News Channel (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/syrian-news-channel.m3u8
 #EXTINF:-1 tvg-id="WelatTV.sy@HD" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="Syria",Welat TV (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/welat-tv.m3u8
+#EXTINF:-1 tvg-id="SyrianNewsChannel.sy@SD" tvg-logo="https://i.imgur.com/G17eCq6.png" group-title="Syria",Syrian News Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/syrian-news-channel.m3u8

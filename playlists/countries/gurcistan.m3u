@@ -1,35 +1,35 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1TV.ge@SD" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="Georgia",1TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/1tv.m3u8
-#EXTINF:-1 tvg-id="2TV.ge@SD" tvg-logo="https://i.imgur.com/FJBL6zI.png" group-title="Georgia",2 TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/2-tv.m3u8
-#EXTINF:-1 tvg-id="AbazaTV.ru@SD" tvg-logo="https://i.imgur.com/7Jo7UAf.png" group-title="Georgia",Abaza TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/abaza-tv.m3u8
 #EXTINF:-1 tvg-id="ApsuaTV.ge@SD" tvg-logo="https://i.imgur.com/TJowroY.png" group-title="Georgia",Apsua TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/apsua-tv.m3u8
 #EXTINF:-1 tvg-id="BMGTV.ge@SD" tvg-logo="https://i.imgur.com/vGLkTPA.png" group-title="Georgia",BMG TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bmg-tv.m3u8
-#EXTINF:-1 tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="Georgia",CBC (Azerbaijan) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/cbc-azerbaijan.m3u8
-#EXTINF:-1 tvg-id="Ertsulovneba.ge@SD" tvg-logo="https://i.imgur.com/KuuODMM.png" group-title="Georgia",Ertsulovneba (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ertsulovneba.m3u8
-#EXTINF:-1 tvg-id="EuronewsGeorgia.ge@SD" tvg-logo="https://i.imgur.com/VNJ4soR.png" group-title="Georgia",Euronews Georgia
-https://echo-tv.mehmetbahar196842.workers.dev/euronews-georgia.m3u8
 #EXTINF:-1 tvg-id="Formula.ge@SD" tvg-logo="https://i.imgur.com/fsqBn8G.png" group-title="Georgia",Formula (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/formula.m3u8
 #EXTINF:-1 tvg-id="ImediTV.ge@SD" tvg-logo="https://i.imgur.com/94hNyxZ.png" group-title="Georgia",Imedi TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/imedi-tv.m3u8
-#EXTINF:-1 tvg-id="PalitraNews.ge@SD" tvg-logo="https://i.imgur.com/BW95PMF.png" group-title="Georgia",Palitra News (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/palitra-news.m3u8
-#EXTINF:-1 tvg-id="RioniTV2.ge@SD" tvg-logo="https://i.imgur.com/ogMqmth.png" group-title="Georgia",Rioni TV 2 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/rioni-tv-2.m3u8
-#EXTINF:-1 tvg-id="RioniTV.ge@SD" tvg-logo="https://i.imgur.com/ogMqmth.png" group-title="Georgia",Rioni TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/rioni-tv.m3u8
-#EXTINF:-1 tvg-id="Rustavi2.ge@SD" tvg-logo="https://i.imgur.com/rPqd1Cx.png" group-title="Georgia",Rustavi 2
-https://echo-tv.mehmetbahar196842.workers.dev/rustavi-2.m3u8
 #EXTINF:-1 tvg-id="SetantaSports3.ge@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="Georgia",Setanta Sports 3 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/setanta-sports-3.m3u8
 #EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge@SD" tvg-logo="https://i.imgur.com/ZtoZQUV.png" group-title="Georgia",Setanta Sports+ Georgia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/setanta-sports-georgia.m3u8
+#EXTINF:-1 tvg-id="AbazaTV.ru@SD" tvg-logo="https://i.imgur.com/7Jo7UAf.png" group-title="Georgia",Abaza TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/abaza-tv.m3u8
+#EXTINF:-1 tvg-id="RioniTV2.ge@SD" tvg-logo="https://i.imgur.com/ogMqmth.png" group-title="Georgia",Rioni TV 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rioni-tv-2.m3u8
+#EXTINF:-1 tvg-id="1TV.ge@SD" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="Georgia",1TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/1tv.m3u8
+#EXTINF:-1 tvg-id="2TV.ge@SD" tvg-logo="https://i.imgur.com/FJBL6zI.png" group-title="Georgia",2 TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/2-tv.m3u8
+#EXTINF:-1 tvg-id="Ertsulovneba.ge@SD" tvg-logo="https://i.imgur.com/KuuODMM.png" group-title="Georgia",Ertsulovneba (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ertsulovneba.m3u8
+#EXTINF:-1 tvg-id="EuronewsGeorgia.ge@SD" tvg-logo="https://i.imgur.com/VNJ4soR.png" group-title="Georgia",Euronews Georgia
+https://echo-tv.mehmetbahar196842.workers.dev/euronews-georgia.m3u8
+#EXTINF:-1 tvg-id="Rustavi2.ge@SD" tvg-logo="https://i.imgur.com/rPqd1Cx.png" group-title="Georgia",Rustavi 2
+https://echo-tv.mehmetbahar196842.workers.dev/rustavi-2.m3u8
 #EXTINF:-1 tvg-id="TVPirveli.ge@SD" tvg-logo="https://i.imgur.com/cGHsM1x.png" group-title="Georgia",TV Pirveli
 https://echo-tv.mehmetbahar196842.workers.dev/tv-pirveli.m3u8
+#EXTINF:-1 tvg-id="RioniTV.ge@SD" tvg-logo="https://i.imgur.com/ogMqmth.png" group-title="Georgia",Rioni TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rioni-tv.m3u8
+#EXTINF:-1 tvg-id="PalitraNews.ge@SD" tvg-logo="https://i.imgur.com/BW95PMF.png" group-title="Georgia",Palitra News (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/palitra-news.m3u8
+#EXTINF:-1 tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="Georgia",CBC [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/cbc-azerbaijan.m3u8

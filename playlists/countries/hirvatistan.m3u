@@ -1,63 +1,63 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="Croatia",AXN Spin (576i)
-https://echo-tv.mehmetbahar196842.workers.dev/axn-spin.m3u8
-#EXTINF:-1 tvg-id="BravoKidsTV.hr@SD" tvg-logo="https://i.imgur.com/JcJ6fQ9.png" group-title="Croatia",Bravo! Kids TV
-https://echo-tv.mehmetbahar196842.workers.dev/bravo-kids-tv.m3u8
 #EXTINF:-1 tvg-id="CMCTV.hr@SD" tvg-logo="https://i.imgur.com/FCb7Ag2.png" group-title="Croatia",CMC TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cmc-tv.m3u8
+#EXTINF:-1 tvg-id="KlapeiTambureTV.hr@SD" tvg-logo="https://i.imgur.com/sKj3dgc.png" group-title="Croatia",Klape i Tambure TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/klape-i-tambure-tv.m3u8
+#EXTINF:-1 tvg-id="LibertasTV.hr@SD" tvg-logo="https://i.imgur.com/4R4fhbd.png" group-title="Croatia",Libertas TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/libertas-tv.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Croatia",National Geographic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-croatia.m3u8
+#EXTINF:-1 tvg-id="NovaTV.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nova_TV_Croatia_logo.png/960px-Nova_TV_Croatia_logo.png" group-title="Croatia",Nova TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nova-tv.m3u8
+#EXTINF:-1 tvg-id="ShiftTV.hr@SD" tvg-logo="https://i.imgur.com/mudXVT8.png" group-title="Croatia",Shift TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/shift-tv.m3u8
 #EXTINF:-1 tvg-id="DiadoraTV.hr@SD" tvg-logo="https://i.imgur.com/qZzsASl.png" group-title="Croatia",Diadora TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/diadora-tv.m3u8
 #EXTINF:-1 tvg-id="HRT1.hr@SD" tvg-logo="https://i.imgur.com/lDSctzX.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="Croatia",HRT 1 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/hrt-1.m3u8
-#EXTINF:-1 tvg-id="HRT1.hr@HD" tvg-logo="https://i.imgur.com/lDSctzX.png" group-title="Croatia",HRT 1 HD (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/hrt-1-hd.m3u8
 #EXTINF:-1 tvg-id="HRT2.hr@SD" tvg-logo="https://i.imgur.com/yyePcl1.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="Croatia",HRT 2 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/hrt-2.m3u8
-#EXTINF:-1 tvg-id="HRT2.hr@HD" tvg-logo="https://i.imgur.com/yyePcl1.png" group-title="Croatia",HRT 2 HD (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/hrt-2-hd.m3u8
 #EXTINF:-1 tvg-id="HRT3.hr@SD" tvg-logo="https://i.imgur.com/4OrOJRx.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="Croatia",HRT 3 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/hrt-3.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Croatia",Nickelodeon (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-croatia.m3u8
+#EXTINF:-1 tvg-id="STV.hr@SD" tvg-logo="https://i.imgur.com/Z3yRl17.png" group-title="Croatia",STV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/stv-croatia.m3u8
+#EXTINF:-1 tvg-id="TVNova.hr@SD" tvg-logo="https://i.imgur.com/gFjJ7YB.png" group-title="Croatia",TV Nova (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-nova.m3u8
+#EXTINF:-1 tvg-id="NickJr.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Croatia",Nick Jr. (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-croatia.m3u8
+#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="Croatia",AXN Spin (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/axn-spin.m3u8
+#EXTINF:-1 tvg-id="NicktoonsAdria.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Croatia",Nicktoons Adria (528p)
+https://echo-tv.mehmetbahar196842.workers.dev/nicktoons-adria.m3u8
+#EXTINF:-1 tvg-id="TrendTV.hr@SD" tvg-logo="https://i.imgur.com/4SmNISY.jpg" group-title="Croatia",Trend TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/trend-tv.m3u8
+#EXTINF:-1 tvg-id="BravoKidsTV.hr@SD" tvg-logo="https://i.imgur.com/JcJ6fQ9.png" group-title="Croatia",Bravo! Kids TV
+https://echo-tv.mehmetbahar196842.workers.dev/bravo-kids-tv.m3u8
+#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Croatia",RTG int.
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://echo-tv.mehmetbahar196842.workers.dev/rtg-int.m3u8
+#EXTINF:-1 tvg-id="RadioTelevizijaBanovina.hr@SD" tvg-logo="https://i.imgur.com/gCFgC5D.png" group-title="Croatia",Radio Televizija Banovina (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-televizija-banovina.m3u8
+#EXTINF:-1 tvg-id="SBTV.hr@SD" tvg-logo="https://i.imgur.com/MIampxZ.png" group-title="Croatia",SBTV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/sbtv.m3u8
+#EXTINF:-1 tvg-id="TVZapad.hr@SD" tvg-logo="https://i.imgur.com/cgCeX12.png" group-title="Croatia",TV Zapad (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-zapad.m3u8
+#EXTINF:-1 tvg-id="OTV.hr@SD" tvg-logo="https://i.imgur.com/67zVdu2.png" group-title="Croatia",OTV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/otv-croatia.m3u8
+#EXTINF:-1 tvg-id="TVJadran.hr@SD" tvg-logo="https://i.imgur.com/UWMHnOG.png" group-title="Croatia",TV Jadran (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-jadran.m3u8
+#EXTINF:-1 tvg-id="Klasik.hr@SD" tvg-logo="https://i.imgur.com/C90BYlb.png" group-title="Croatia",Klasik (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/klasik.m3u8
+#EXTINF:-1 tvg-id="HRT1.hr@HD" tvg-logo="https://i.imgur.com/lDSctzX.png" group-title="Croatia",HRT 1 HD (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/hrt-1-hd.m3u8
+#EXTINF:-1 tvg-id="HRT2.hr@HD" tvg-logo="https://i.imgur.com/yyePcl1.png" group-title="Croatia",HRT 2 HD (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/hrt-2-hd.m3u8
 #EXTINF:-1 tvg-id="HRT3.hr@HD" tvg-logo="https://i.imgur.com/4OrOJRx.png" group-title="Croatia",HRT 3 HD (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/hrt-3-hd.m3u8
 #EXTINF:-1 tvg-id="HRT4.hr@HD" tvg-logo="https://i.imgur.com/VcNrY0m.png" group-title="Croatia",HRT 4 HD (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/hrt-4-hd.m3u8
-#EXTINF:-1 tvg-id="KlapeiTambureTV.hr@SD" tvg-logo="https://i.imgur.com/sKj3dgc.png" group-title="Croatia",Klape i Tambure TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/klape-i-tambure-tv.m3u8
-#EXTINF:-1 tvg-id="Klasik.hr@SD" tvg-logo="https://i.imgur.com/C90BYlb.png" group-title="Croatia",Klasik (576p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/klasik.m3u8
-#EXTINF:-1 tvg-id="LibertasTV.hr@SD" tvg-logo="https://i.imgur.com/4R4fhbd.png" group-title="Croatia",Libertas TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/libertas-tv.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Croatia",National Geographic (Croatia) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-croatia.m3u8
-#EXTINF:-1 tvg-id="NickJr.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Croatia",Nick Jr. (Croatia) (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-croatia.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Croatia",Nickelodeon (Croatia) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-croatia.m3u8
-#EXTINF:-1 tvg-id="NicktoonsAdria.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Croatia",Nicktoons Adria (528p)
-https://echo-tv.mehmetbahar196842.workers.dev/nicktoons-adria.m3u8
-#EXTINF:-1 tvg-id="NovaTV.hr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nova_TV_Croatia_logo.png/960px-Nova_TV_Croatia_logo.png" group-title="Croatia",Nova TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/nova-tv.m3u8
-#EXTINF:-1 tvg-id="OTV.hr@SD" tvg-logo="https://i.imgur.com/67zVdu2.png" group-title="Croatia",OTV (Croatia) (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/otv-croatia.m3u8
-#EXTINF:-1 tvg-id="RadioTelevizijaBanovina.hr@SD" tvg-logo="https://i.imgur.com/gCFgC5D.png" group-title="Croatia",Radio Televizija Banovina (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/radio-televizija-banovina.m3u8
-#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Croatia",RTG int.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-https://echo-tv.mehmetbahar196842.workers.dev/rtg-int.m3u8
-#EXTINF:-1 tvg-id="SBTV.hr@SD" tvg-logo="https://i.imgur.com/MIampxZ.png" group-title="Croatia",SBTV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/sbtv.m3u8
-#EXTINF:-1 tvg-id="ShiftTV.hr@SD" tvg-logo="https://i.imgur.com/mudXVT8.png" group-title="Croatia",Shift TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/shift-tv.m3u8
-#EXTINF:-1 tvg-id="STV.hr@SD" tvg-logo="https://i.imgur.com/Z3yRl17.png" group-title="Croatia",STV (Croatia) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/stv-croatia.m3u8
-#EXTINF:-1 tvg-id="TrendTV.hr@SD" tvg-logo="https://i.imgur.com/4SmNISY.jpg" group-title="Croatia",Trend TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/trend-tv.m3u8
-#EXTINF:-1 tvg-id="TVJadran.hr@SD" tvg-logo="https://i.imgur.com/UWMHnOG.png" group-title="Croatia",TV Jadran (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-jadran.m3u8
-#EXTINF:-1 tvg-id="TVNova.hr@SD" tvg-logo="https://i.imgur.com/gFjJ7YB.png" group-title="Croatia",TV Nova (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-nova.m3u8
-#EXTINF:-1 tvg-id="TVZapad.hr@SD" tvg-logo="https://i.imgur.com/cgCeX12.png" group-title="Croatia",TV Zapad (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-zapad.m3u8

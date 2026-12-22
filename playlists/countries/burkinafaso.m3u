@@ -1,13 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Canal3.bf@SD" tvg-logo="https://i.imgur.com/WIrVAa2.png" group-title="Burkina Faso",Canal 3 (Burkina Faso)
-https://echo-tv.mehmetbahar196842.workers.dev/canal-3-burkina-faso.m3u8
 #EXTINF:-1 tvg-id="FilinfoTV.bf@SD" tvg-logo="https://i.imgur.com/KG93Tvn.png" group-title="Burkina Faso",Filinfo TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/filinfo-tv.m3u8
-#EXTINF:-1 tvg-id="ImpactTV.bf@SD" tvg-logo="https://i.imgur.com/nynh5LY.png" group-title="Burkina Faso",Impact TV (Burkina Faso)
+#EXTINF:-1 tvg-id="Canal3.bf@SD" tvg-logo="https://i.imgur.com/WIrVAa2.png" group-title="Burkina Faso",Canal 3
+https://echo-tv.mehmetbahar196842.workers.dev/canal-3-burkina-faso.m3u8
+#EXTINF:-1 tvg-id="ImpactTV.bf@SD" tvg-logo="https://i.imgur.com/nynh5LY.png" group-title="Burkina Faso",Impact TV
 https://echo-tv.mehmetbahar196842.workers.dev/impact-tv-burkina-faso.m3u8
 #EXTINF:-1 tvg-id="RTB3.bf@SD" tvg-logo="https://i.imgur.com/OFZm8ic.png" group-title="Burkina Faso",RTB 3
 https://echo-tv.mehmetbahar196842.workers.dev/rtb-3.m3u8
-#EXTINF:-1 tvg-id="RTB.bf@SD" tvg-logo="https://i.imgur.com/BFfLV0y.png" group-title="Burkina Faso",RTB (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/rtb.m3u8
 #EXTINF:-1 tvg-id="SavaneTV.bf@SD" tvg-logo="https://i.imgur.com/mv3S1Zc.png" group-title="Burkina Faso",Savane TV
 https://echo-tv.mehmetbahar196842.workers.dev/savane-tv.m3u8
+#EXTINF:-1 tvg-id="RTB.bf@SD" tvg-logo="https://i.imgur.com/BFfLV0y.png" group-title="Burkina Faso",RTB (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/rtb.m3u8

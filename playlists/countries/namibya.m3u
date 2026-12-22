@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="NBC1.na@SD" tvg-logo="https://i.imgur.com/ykQerMH.png" group-title="Namibia",NBC 1 [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/nbc-1.m3u8
 #EXTINF:-1 tvg-id="TjilTV.na@SD" tvg-logo="https://i.imgur.com/iBbawJ0.png" group-title="Namibia",Tjil TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tjil-tv.m3u8
+#EXTINF:-1 tvg-id="NBC1.na@SD" tvg-logo="https://i.imgur.com/ykQerMH.png" group-title="Namibia",NBC 1 [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/nbc-1.m3u8
