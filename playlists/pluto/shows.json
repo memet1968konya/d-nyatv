@@ -800,11 +800,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6139dda0913987001374ccad/poster_1767673539432.jpg?format=webp"
  },
  {
-  "name": "Die wilden Flüsse Afrikas",
-  "url": "https://pluto.tv/gsa/shows/wild-africa-rivers-of-life/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a720decd8618839a6615acb/poster_1785859565015.jpg?format=webp"
- },
- {
   "name": "Disaster Date",
   "url": "https://pluto.tv/gsa/shows/disaster-date-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5cc87b79988c6d0391ac44ac/poster.jpg?format=webp"
@@ -1105,6 +1100,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b217852ae73cc0560c330d7/poster.jpg?format=webp"
  },
  {
+  "name": "Ihr Auftrag, Pater Castell",
+  "url": "https://pluto.tv/gsa/shows/ihr-auftrag-pater-castell/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/683da1bca21058b98f92cd09/poster_1767656527864.jpg?format=webp"
+ },
+ {
   "name": "In kleiner Runde",
   "url": "https://pluto.tv/gsa/shows/in-kleiner-runde/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6af71efd5f66dc5a854436d0/poster_1794580258784.jpg?format=webp"
@@ -1143,6 +1143,11 @@
   "name": "Julia – Wege zum Glück",
   "url": "https://pluto.tv/gsa/shows/julia-wege-zum-gluck/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a211190a87694f9962c6b90/poster_1780553161764.jpg?format=webp"
+ },
+ {
+  "name": "Just Tattoo Of Us",
+  "url": "https://pluto.tv/gsa/shows/just-tattoo-of-us-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60c0e800413741001af9c1cb/standard2_3_1790722088911.jpg?format=webp"
  },
  {
   "name": "Karagül – Black Rose",
@@ -1350,6 +1355,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa8c37516100013eb0f17/poster_1767386882976.jpg?format=webp"
  },
  {
+  "name": "Mutant X",
+  "url": "https://pluto.tv/gsa/shows/mutant-x-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60eeecb56525fb00134118fc/poster_1767404286847.jpg?format=webp"
+ },
+ {
   "name": "My Hero Academia",
   "url": "https://pluto.tv/gsa/shows/my-hero-academia/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6ae35a4a4452050dd556e9ce/standard2_3_1793884321743.jpg?format=webp"
@@ -1400,9 +1410,19 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/689c8137cfeec4dc2cd631e5/standard2_3_1773855001383.jpg?format=webp"
  },
  {
+  "name": "Percy Stuart",
+  "url": "https://pluto.tv/gsa/shows/percy-stuart-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60cafd15d67d6200131c439a/poster_1767401467439.jpg?format=webp"
+ },
+ {
   "name": "Perry Mason",
   "url": "https://pluto.tv/gsa/shows/perry-mason-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64f981a4f439aa001301b5dc/standard2_3_1789458841370.jpg?format=webp"
+ },
+ {
+  "name": "Pimp my Ride",
+  "url": "https://pluto.tv/gsa/shows/pimp-my-ride-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5ce649f5268a0b08eedf94fa/standard2_3_1790722442626.jpg?format=webp"
  },
  {
   "name": "Polizeiruf 110",
@@ -1448,6 +1468,11 @@
   "name": "Rick Azas",
   "url": "https://pluto.tv/gsa/shows/rick-azas/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
+ },
+ {
+  "name": "Roast Battle",
+  "url": "https://pluto.tv/gsa/shows/roast-battle-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f4803ea17dc86001a79e17e/standard2_3_1790722089402.jpg?format=webp"
  },
  {
   "name": "Room Raiders",
@@ -1813,11 +1838,6 @@
   "name": "Veggies United",
   "url": "https://pluto.tv/gsa/shows/veggies-united-die-food-korrespondenten/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66bcbc9f61ac50001444ba1e/poster.jpg?format=webp"
- },
- {
-  "name": "Venus Club",
-  "url": "https://pluto.tv/gsa/shows/venus-club/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6afeee9de94c65a6a1c8eba5/poster_1795092126524.jpg?format=webp"
  },
  {
   "name": "Verbrechen unterm Mikroskop",
