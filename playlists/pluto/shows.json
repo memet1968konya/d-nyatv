@@ -190,6 +190,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa9957516100013eb1c55/poster_1767391861306.jpg?format=webp"
  },
  {
+  "name": "Arsène Lupin - Der Meisterdieb",
+  "url": "https://pluto.tv/gsa/shows/arsene-lupin/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2930e556752e77395400aa/poster_1797861670455.jpg?format=webp"
+ },
+ {
   "name": "Ascension",
   "url": "https://pluto.tv/gsa/shows/ascension-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60e308cf02e1030013604a23/standard2_3_1790722092617.jpg?format=webp"
@@ -575,11 +580,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa96c7516100013eb19fd/poster.jpg?format=webp"
  },
  {
-  "name": "Daria",
-  "url": "https://pluto.tv/gsa/shows/daria-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6095162b0c3a580013e22f6c/poster_1767394441084.jpg?format=webp"
- },
- {
   "name": "Das Haus am Eaton Place",
   "url": "https://pluto.tv/gsa/shows/upstairs-downstairs-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/63fdd4d8f9b2f60014fd18a1/standard2_3_1794004561693.jpg?format=webp"
@@ -686,13 +686,13 @@
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
  },
  {
   "name": "Die Australien-Saga",
@@ -1355,11 +1355,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa8c37516100013eb0f17/poster_1767386882976.jpg?format=webp"
  },
  {
-  "name": "Mutant X",
-  "url": "https://pluto.tv/gsa/shows/mutant-x-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60eeecb56525fb00134118fc/poster_1767404286847.jpg?format=webp"
- },
- {
   "name": "My Hero Academia",
   "url": "https://pluto.tv/gsa/shows/my-hero-academia/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6ae35a4a4452050dd556e9ce/standard2_3_1793884321743.jpg?format=webp"
@@ -1408,11 +1403,6 @@
   "name": "Pastewka",
   "url": "https://pluto.tv/gsa/shows/pastewka/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/689c8137cfeec4dc2cd631e5/standard2_3_1773855001383.jpg?format=webp"
- },
- {
-  "name": "Percy Stuart",
-  "url": "https://pluto.tv/gsa/shows/percy-stuart-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60cafd15d67d6200131c439a/poster_1767401467439.jpg?format=webp"
  },
  {
   "name": "Perry Mason",
@@ -1523,6 +1513,11 @@
   "name": "Schwarze Löcher",
   "url": "https://pluto.tv/gsa/shows/schwarze-locher/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b4f7d0bceaa02ba6fa0ee82/poster.jpg?format=webp"
+ },
+ {
+  "name": "Science Force – Das Magazin für Wissen, Technik und Zukunft",
+  "url": "https://pluto.tv/gsa/shows/science-force/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6705040b1a51490013b77b0f/poster.jpg?format=webp"
  },
  {
   "name": "Scorpion",
@@ -1825,11 +1820,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5eac0e6ef286fe001b9a3c53/poster_1767393002157.jpg?format=webp"
  },
  {
-  "name": "Unentdeckt – Mörder unter uns",
-  "url": "https://pluto.tv/gsa/shows/killer-in-plain-sight-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65095230c564500013aa4798/poster.jpg?format=webp"
- },
- {
   "name": "Unheimliche Begegnungen",
   "url": "https://pluto.tv/gsa/shows/close-encounters-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf6c58bbd3ac7fc59340ec/poster_1793027161467.jpg?format=webp"
@@ -1880,6 +1870,16 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b16d0f8fe67523d97c968ee/standard2_3_1796657401708.jpg?format=webp"
  },
  {
+  "name": "Wipeout Australia",
+  "url": "https://pluto.tv/gsa/shows/wipeout-australia-ptv2/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f593f77ef4cad2da95e/poster_1784613013936.jpg?format=webp"
+ },
+ {
+  "name": "Wipeout Canada",
+  "url": "https://pluto.tv/gsa/shows/wipeout-canada-ptv2/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf66/poster_1784613016851.jpg?format=webp"
+ },
+ {
   "name": "Women Behind Bars",
   "url": "https://pluto.tv/gsa/shows/women-behind-bars-1-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b574df31b5b82067e262599/poster.jpg?format=webp"
@@ -1923,11 +1923,6 @@
   "name": "Yu-Gi-Oh! GX",
   "url": "https://pluto.tv/gsa/shows/yu-gi-oh-gx-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/651abed02a6001001a3438e7/standard2_3_1773854641098.jpg?format=webp"
- },
- {
-  "name": "Yu-Gi-Oh! ZEXAL",
-  "url": "https://pluto.tv/gsa/shows/yu-gi-oh-zexal-ptv7/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/67e2bf5367a072c8ad3cffe3/standard2_3_1775654280867.jpg?format=webp"
  },
  {
   "name": "Zenith - Fortschritte In Der Erforschung des Weltraums",
