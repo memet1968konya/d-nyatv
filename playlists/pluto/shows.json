@@ -526,13 +526,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -578,11 +578,6 @@
   "name": "Dangers of Dark Fest",
   "url": "https://pluto.tv/gsa/shows/dangers-of-dark-fest-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa96c7516100013eb19fd/poster.jpg?format=webp"
- },
- {
-  "name": "Das Gestüt",
-  "url": "https://pluto.tv/gsa/shows/das-gestut/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5e39208b277df7f8aafce6d8/poster.jpg?format=webp"
  },
  {
   "name": "Das Haus am Eaton Place",
@@ -883,6 +878,11 @@
   "name": "Ex On The Beach US",
   "url": "https://pluto.tv/gsa/shows/ex-on-the-beach-us-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60e6a58dc567be0013a8aed4/standard2_3_1790721730766.jpg?format=webp"
+ },
+ {
+  "name": "Ex On The Beach: Body SOS",
+  "url": "https://pluto.tv/gsa/shows/ex-on-the-beach-body-sos-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60b9dafa55ae3c001373c88b/poster_1767404257842.jpg?format=webp"
  },
  {
   "name": "F2: Tackling Europe",
@@ -1410,11 +1410,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/689c8137cfeec4dc2cd631e5/standard2_3_1773855001383.jpg?format=webp"
  },
  {
-  "name": "Percy Stuart",
-  "url": "https://pluto.tv/gsa/shows/percy-stuart-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60cafd15d67d6200131c439a/poster_1767401467439.jpg?format=webp"
- },
- {
   "name": "Perry Mason",
   "url": "https://pluto.tv/gsa/shows/perry-mason-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64f981a4f439aa001301b5dc/standard2_3_1789458841370.jpg?format=webp"
@@ -1778,6 +1773,16 @@
   "name": "The Yellow Couch Mit Patrick Owomoyela",
   "url": "https://pluto.tv/gsa/shows/the-yellow-couch-mit-patrick-owomoyela/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a0430e828834670fb37d5ec/poster_1786008962143.jpg?format=webp"
+ },
+ {
+  "name": "Thunderstone - Die Rückkehr der Tiere",
+  "url": "https://pluto.tv/gsa/shows/thunderstone/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2a5b0024194aa6a570d640/poster_1797937969711.jpg?format=webp"
+ },
+ {
+  "name": "Tiere vor der Kamera",
+  "url": "https://pluto.tv/gsa/shows/tiere-vor-der-kamera-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6245a640a1dc45001336499b/poster_1767642466835.jpg?format=webp"
  },
  {
   "name": "Tiere, die Geschichte schrieben",
