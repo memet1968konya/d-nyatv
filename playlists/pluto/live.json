@@ -438,7 +438,7 @@
   "play": "/pluto-6a6a02dc05520fcba93df783.m3u8"
  },
  {
-  "name": "Nick Jr. Club (720p)",
+  "name": "Nick Jr. Club (Germany) (720p)",
   "logo": "https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png",
   "url": "https://pluto.tv/gsa/live-tv/67f3eb1c443f0671bc03ece8",
   "play": "/nick-jr-club-germany.m3u8"
@@ -492,7 +492,7 @@
   "play": "/pluto-tv-britische-serien.m3u8"
  },
  {
-  "name": "Pluto TV Bud & Terence",
+  "name": "Pluto TV Bud & Terence (Germany)",
   "logo": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png",
   "url": "https://pluto.tv/gsa/live-tv/64be7398e4391c0008cdedfe",
   "play": "/pluto-tv-bud-terence-germany.m3u8"
@@ -618,13 +618,13 @@
   "play": "/pluto-68ac5543a1ac0c90f2c8943e.m3u8"
  },
  {
-  "name": "Pluto TV Space",
+  "name": "Pluto TV Space (Germany)",
   "logo": "https://images.pluto.tv/channels/61409f8d6feb30000766b675/colorLogoPNG.png",
   "url": "https://pluto.tv/gsa/live-tv/61409f8d6feb30000766b675",
   "play": "/pluto-tv-space-germany.m3u8"
  },
  {
-  "name": "Pluto TV Star Trek",
+  "name": "Pluto TV Star Trek (Germany)",
   "logo": "https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png",
   "url": "https://pluto.tv/gsa/live-tv/6152ee71bf99590007893a11",
   "play": "/pluto-tv-star-trek-germany.m3u8"
@@ -762,7 +762,7 @@
   "play": "/pluto-69776ce979545c21a1220bff.m3u8"
  },
  {
-  "name": "Star Trek: The Original Series",
+  "name": "Star Trek: The Original Series (Germany)",
   "logo": "https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png",
   "url": "https://pluto.tv/gsa/live-tv/69776b58036e883f39e5ab8a",
   "play": "/star-trek-the-original-series-germany.m3u8"
