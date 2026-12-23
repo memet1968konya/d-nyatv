@@ -37,8 +37,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/canal-peniel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/canal-tv-radio-maya-tgba.m3u8
 #EXTINF:-1 tvg-id="CanalVisof.gt@SD" tvg-logo="https://i.imgur.com/XiszuLl.png" group-title="Guatemala",Canal Visof (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-visof.m3u8
-#EXTINF:-1 tvg-id="CandelariaTV.gt@SD" tvg-logo="https://i.imgur.com/Mq1yoUQ.png" group-title="Guatemala",Candelaria TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/candelaria-tv.m3u8
 #EXTINF:-1 tvg-id="CarinosaTV.gt@SD" tvg-logo="https://i.imgur.com/13Kb6Lp.png" group-title="Guatemala",Carinosa TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/carinosa-tv.m3u8
 #EXTINF:-1 tvg-id="ConectadosconDios.gt@SD" tvg-logo="https://i.imgur.com/Drn8nql.png" group-title="Guatemala",Conectados con Dios
@@ -115,8 +113,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/telecosta.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/telemax-guatemala.m3u8
 #EXTINF:-1 tvg-id="Totovision.gt@SD" tvg-logo="https://totovision.net/wp-content/uploads/2022/05/cropped-LOGO-PAGINA-22.png" group-title="Guatemala",Totovision
 https://echo-tv.mehmetbahar196842.workers.dev/totovision.m3u8
-#EXTINF:-1 tvg-id="Tunevision.gt@SD" tvg-logo="https://i.imgur.com/XNiXqgj.png" group-title="Guatemala",Tunevision (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tunevision.m3u8
 #EXTINF:-1 tvg-id="TVFlorencia.gt@SD" tvg-logo="https://i.imgur.com/jsbwnRb.png" group-title="Guatemala",TV Florencia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-florencia.m3u8
 #EXTINF:-1 tvg-id="TVMaria.gt@SD" tvg-logo="https://i.ibb.co/qY7T9s9/cropped-TV-MARIA-LOGO-C.jpg" group-title="Guatemala",TV Maria (720p) [Not 24/7]

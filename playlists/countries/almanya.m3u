@@ -167,8 +167,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/juwelo-germany.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/kabel-eins.m3u8
 #EXTINF:-1 tvg-id="kabeleinsDoku.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png" group-title="Germany",kabel eins Doku (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/kabel-eins-doku.m3u8
-#EXTINF:-1 tvg-id="Kanal12SprembergTV.de@SD" tvg-logo="https://i.ibb.co/1LzJz7Y/Channels4-profile-7.jpg" group-title="Germany",Kanal12 Spremberg TV (404p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal12-spremberg-tv.m3u8
 #EXTINF:-1 tvg-id="KaufBeiTV.de@SD" tvg-logo="https://i.imgur.com/CVJWiM0.png" group-title="Germany",KaufBei TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/kaufbei-tv.m3u8
 #EXTINF:-1 tvg-id="KiKA.de@SD" tvg-logo="https://i.imgur.com/vZdNp5S.png" group-title="Germany",KiKA (1080p) [Not 24/7]
@@ -303,8 +301,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/parlamentsfernsehen-1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/parlamentsfernsehen-2.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen3.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Germany",Parlamentsfernsehen 3 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/parlamentsfernsehen-3.m3u8
-#EXTINF:-1 tvg-id="Parlamentsfernsehen4.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Germany",Parlamentsfernsehen 4 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/parlamentsfernsehen-4.m3u8
 #EXTINF:-1 tvg-id="phoenix.de@HD" tvg-logo="https://i.imgur.com/T1532t9.png" group-title="Germany",phoenix (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/phoenix.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAdultAnimation.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png" group-title="Germany",Pluto TV Adult Animation

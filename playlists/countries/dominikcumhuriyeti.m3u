@@ -165,8 +165,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/espn-6-latin-america.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/extra-86-tv.m3u8
 #EXTINF:-1 tvg-id="Farovision.do@SD" tvg-logo="https://i.imgur.com/YtdOXWb.png" group-title="Dominican Republic",Farovision (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/farovision.m3u8
-#EXTINF:-1 tvg-id="FemeninaTV.do@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3802-294x165-FFFFFF.jpg" group-title="Dominican Republic",Femenina TV
-https://echo-tv.mehmetbahar196842.workers.dev/femenina-tv.m3u8
 #EXTINF:-1 tvg-id="FRATATV.do@SD" tvg-logo="https://i.imgur.com/VxeTREd.png" group-title="Dominican Republic",FRATA TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/frata-tv.m3u8
 #EXTINF:-1 tvg-id="FuegoTV.do@SD" tvg-logo="https://i.imgur.com/T9vWjeB.png" group-title="Dominican Republic",Fuego TV [Not 24/7]

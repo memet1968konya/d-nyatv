@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="BrianTV.la@SD" tvg-logo="https://i.imgur.com/zG1WNgU.jpg" group-title="Laos",Brian TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/brian-tv.m3u8
-#EXTINF:-1 tvg-id="DaoLaneXangTV.la@SD" tvg-logo="https://i.imgur.com/yE7nZ6w.png" group-title="Laos",Dao Lane Xang TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/dao-lane-xang-tv.m3u8
 #EXTINF:-1 tvg-id="HmongStarTV.us@SD" tvg-logo="https://i.imgur.com/dRsacao.png" group-title="Laos",Hmong Star TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/hmong-star-tv.m3u8
 #EXTINF:-1 tvg-id="ISTV.la@SD" tvg-logo="https://i.imgur.com/TGAKFcV.jpg" group-title="Laos",ISTV (Laos) (480p)

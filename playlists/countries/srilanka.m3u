@@ -5,8 +5,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/ahasa-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/asia-tv.m3u8
 #EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Sri Lanka",BTL TV (Netherlands) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
-#EXTINF:-1 tvg-id="CharanaTV.lk@SD" tvg-logo="" group-title="Sri Lanka",Charana TV (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/charana-tv.m3u8
 #EXTINF:-1 tvg-id="HiruTV.lk@SD" tvg-logo="https://i.imgur.com/M66UqPB.png" group-title="Sri Lanka",Hiru TV (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/hiru-tv.m3u8
 #EXTINF:-1 tvg-id="ImaiTV.lk@SD" tvg-logo="https://i.imgur.com/9tODclu.png" group-title="Sri Lanka",Imai TV (576i)
@@ -35,8 +33,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/star-tamil-television.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/swarnavahini.m3u8
 #EXTINF:-1 tvg-id="TalentTV.lk@HD" tvg-logo="https://talenttv.lk/logo-footer.png" group-title="Sri Lanka",Talent TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/talent-tv.m3u8
-#EXTINF:-1 tvg-id="TheBuddhist.lk@SD" tvg-logo="https://i.imgur.com/DUzOKWM.png" group-title="Sri Lanka",The Buddhist (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/the-buddhist.m3u8
 #EXTINF:-1 tvg-id="TNLTV.lk@SD" tvg-logo="https://i.imgur.com/UWsxPJK.png" group-title="Sri Lanka",TNL TV (576p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tnl-tv.m3u8
 #EXTINF:-1 tvg-id="TVDerana.lk@SD" tvg-logo="https://i.imgur.com/vToOI2s.png" group-title="Sri Lanka",TV Derana (576p) [Geo-blocked]

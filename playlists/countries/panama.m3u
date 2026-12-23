@@ -33,7 +33,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/nex-tv-canal-21.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pindin-tv.m3u8
 #EXTINF:-1 tvg-id="Planet1009FM.pa@SD" tvg-logo="https://i.imgur.com/8ZIBs8l.png" group-title="Panama",Planet 100.9 FM (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/planet-100-9-fm.m3u8
-#EXTINF:-1 tvg-id="PlusTV.pa@SD" tvg-logo="https://i.imgur.com/MmpwhAG.png" group-title="Panama",Plus TV (Panama) (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="PlusTV.pa@SD" tvg-logo="https://i.imgur.com/MmpwhAG.png" group-title="Panama",Plus TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/plus-tv-panama.m3u8
 #EXTINF:-1 tvg-id="RadioAncon.pa@SD" tvg-logo="https://i.imgur.com/xum8PNe.jpg" group-title="Panama",Radio Ancon (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-ancon.m3u8

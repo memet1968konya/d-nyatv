@@ -112,8 +112,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/mas-talk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/maxima-tv.m3u8
 #EXTINF:-1 tvg-id="MeridianoTV.ve@SD" tvg-logo="https://i.imgur.com/I6gsUqD.png" group-title="Venezuela",Meridiano TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/meridiano-tv.m3u8
-#EXTINF:-1 tvg-id="MonagasVision.ve@SD" tvg-logo="https://i.imgur.com/yfgTa2d.png" group-title="Venezuela",Monagas Vision (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/monagas-vision.m3u8
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Venezuela",MTV Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-latin-america.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Venezuela",National Geographic Latin America (1080p)
@@ -132,8 +130,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/optiradio-fm-sd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/oxigeno-tv.m3u8
 #EXTINF:-1 tvg-id="PortuguesaTelevision.ve@SD" tvg-logo="https://i.imgur.com/jHUSfGz.png" group-title="Venezuela",Portuguesa Television (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/portuguesa-television.m3u8
-#EXTINF:-1 tvg-id="ProclamacionTV.ve@SD" tvg-logo="https://i.imgur.com/8dt7awY.jpeg" group-title="Venezuela",Proclamacion TV [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/proclamacion-tv.m3u8
 #EXTINF:-1 tvg-id="PromarTV.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png" group-title="Venezuela",PromarTV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/promartv.m3u8
 #EXTINF:-1 tvg-id="ReformaTV.ve@SD" tvg-logo="https://i.imgur.com/iZMDddR.png" group-title="Venezuela",Reforma TV (1080p)

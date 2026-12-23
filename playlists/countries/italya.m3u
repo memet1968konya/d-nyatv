@@ -709,8 +709,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/teletricolore.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/teletusciasabina-2000.m3u8
 #EXTINF:-1 tvg-id="Televallo.it@SD" tvg-logo="https://i.imgur.com/SfGVu6a.png" group-title="Italy",Televallo (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/televallo.m3u8
-#EXTINF:-1 tvg-id="TeleVenezia.it@SD" tvg-logo="https://i.imgur.com/RG4o4Ni.png" group-title="Italy",TeleVenezia (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/televenezia.m3u8
 #EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-logo="https://i.imgur.com/fPmvbGH.png" group-title="Italy",TGCom24 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tgcom24.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@Italy" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="Italy",The Pet Collective Italy (720p)

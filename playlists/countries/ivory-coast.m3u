@@ -11,8 +11,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/afroculture-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/benie-tv.m3u8
 #EXTINF:-1 tvg-id="ChampionTV.ci@SD" tvg-logo="https://i.imgur.com/WjHSrHN.png" group-title="Ivory Coast",Champion TV
 https://echo-tv.mehmetbahar196842.workers.dev/champion-tv.m3u8
-#EXTINF:-1 tvg-id="EcclesiaTV.ci@SD" tvg-logo="https://i.imgur.com/mgabVFd.png" group-title="Ivory Coast",Ecclesia TV (Ivory Coast)
-https://echo-tv.mehmetbahar196842.workers.dev/ecclesia-tv-ivory-coast.m3u8
 #EXTINF:-1 tvg-id="ExploitsTV.ci@SD" tvg-logo="https://i.imgur.com/3wC7tSG.jpeg" group-title="Ivory Coast",Exploits TV
 https://echo-tv.mehmetbahar196842.workers.dev/exploits-tv.m3u8
 #EXTINF:-1 tvg-id="GuideLoveTV.ci@SD" tvg-logo="https://i.ibb.co/9gS2Y4G/guidelove-logo.png" group-title="Ivory Coast",Guide Love TV (720p)

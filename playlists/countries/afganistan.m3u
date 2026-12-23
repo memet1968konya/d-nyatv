@@ -13,8 +13,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/afghanistan-international.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/amc.m3u8
 #EXTINF:-1 tvg-id="AmuTV.us@SD" tvg-logo="https://i.imgur.com/KXdvPum.png" group-title="Afghanistan",Amu TV
 https://echo-tv.mehmetbahar196842.workers.dev/amu-tv.m3u8
-#EXTINF:-1 tvg-id="BaharTV.af@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nErN-N8qBYQy7YZnf-eAS2A97TFf1Ljs7yv2nxsc6T3A=s160-c-k-c0x00ffffff-no-rj" group-title="Afghanistan",Bahar TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/bahar-tv.m3u8
 #EXTINF:-1 tvg-id="DunyaNawTV.af@SD" tvg-logo="https://i.ibb.co/nQkLgyn/dunya-naw-tv.png" group-title="Afghanistan",Dunya Naw TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/dunya-naw-tv.m3u8
 #EXTINF:-1 tvg-id="EslahTV.af@SD" tvg-logo="https://i.imgur.com/To7VnsA.png" group-title="Afghanistan",Eslah TV (720p)

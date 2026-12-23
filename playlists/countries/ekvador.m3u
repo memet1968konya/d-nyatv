@@ -74,8 +74,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/fx-latin-america.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/gamavision.m3u8
 #EXTINF:-1 tvg-id="GaviotaTV.ec@SD" tvg-logo="https://i.imgur.com/1vlZA6O.png" group-title="Ecuador",Gaviota TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/gaviota-tv.m3u8
-#EXTINF:-1 tvg-id="GM7Digital.ec@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3708-294x165-FFFFFF.jpg" group-title="Ecuador",GM7 Digital [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/gm7-digital.m3u8
 #EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-logo="https://i.imgur.com/koMQZNX.png" group-title="Ecuador",Hechos Ecuador (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/hechos-ecuador.m3u8
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Ecuador",HGTV Latin America (1080p)
@@ -142,8 +140,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/oromar-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/oromar-tv-2.m3u8
 #EXTINF:-1 tvg-id="PlanetaChannel.ec@SD" tvg-logo="https://i.imgur.com/XyBKaXI.png" group-title="Ecuador",Planeta Channel [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/planeta-channel.m3u8
-#EXTINF:-1 tvg-id="PlusTV.ec@SD" tvg-logo="https://i.imgur.com/TZqOINg.png" group-title="Ecuador",Plus TV (Ecuador) (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/plus-tv-ecuador.m3u8
 #EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-logo="https://i.imgur.com/CYldC2R.png" group-title="Ecuador",Puruwa TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/puruwa-tv.m3u8
 #EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD" tvg-logo="https://i.imgur.com/N00aS3x.png" group-title="Ecuador",Radio Alegria 98.5 FM

@@ -25,7 +25,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/andes-television.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/andina-rtv.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Peru",Animal Planet Latin America HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/animal-planet-latin-america-hd.m3u8
-#EXTINF:-1 tvg-id="AntaresTelevision.pe@SD" tvg-logo="https://i.imgur.com/05gwtk2.png" group-title="Peru",Antares Television
+#EXTINF:-1 tvg-id="AntaresTelevision.pe@SD" tvg-logo="https://i.imgur.com/05gwtk2.png" group-title="Peru",Antares Television (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/antares-television.m3u8
 #EXTINF:-1 tvg-id="Antena1.pe@SD" tvg-logo="https://i.imgur.com/Bt0yGtw.jpeg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Peru",Antena 1 (Peru) (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
@@ -400,8 +400,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tvenlinea.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tvuno.m3u8
 #EXTINF:-1 tvg-id="UcayalinadeTelevision.pe@SD" tvg-logo="https://i.imgur.com/jBhfcqy.png" group-title="Peru",Ucayalina de Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ucayalina-de-television.m3u8
-#EXTINF:-1 tvg-id="UchuTV.pe@SD" tvg-logo="https://i.imgur.com/xYGkUR9.png" group-title="Peru",Uchu TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/uchu-tv.m3u8
 #EXTINF:-1 tvg-id="UnicentroTV.pe@SD" tvg-logo="https://i.imgur.com/lhewC3K.png" group-title="Peru",Unicentro TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/unicentro-tv.m3u8
 #EXTINF:-1 tvg-id="Unitel.pe@SD" tvg-logo="https://i.imgur.com/F0PWpyc.png" group-title="Peru",Unitel (Peru) (1080p)

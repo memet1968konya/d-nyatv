@@ -47,7 +47,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/corfu-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/delta-tv-2.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Greece",Disney Channel EMEA (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-emea.m3u8
-#EXTINF:-1 tvg-id="EcclesiaTV.gr@SD" tvg-logo="https://i.imgur.com/QQSSMZx.png" group-title="Greece",Ecclesia TV (Greece) (1080p)
+#EXTINF:-1 tvg-id="EcclesiaTV.gr@SD" tvg-logo="https://i.imgur.com/QQSSMZx.png" group-title="Greece",Ecclesia TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ecclesia-tv-greece.m3u8
 #EXTINF:-1 tvg-id="EgnatiaTV.gr@SD" tvg-logo="https://i.imgur.com/zuyYIca.png" group-title="Greece",Egnatia TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/egnatia-tv.m3u8
