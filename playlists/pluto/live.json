@@ -390,6 +390,12 @@
   "play": "/pluto-64c11d0f060e830008ed3eee.m3u8"
  },
  {
+  "name": "MTV Germany",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/66179238aec9680008126263/solidLogoPNG_1798043326650.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32919/",
+  "play": "/pluto-66179238aec9680008126263.m3u8"
+ },
+ {
   "name": "MTV Ink Master",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5caf330ea5068259a32320fd/solidLogoPNG_1783598886471.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/31691/",
@@ -838,6 +844,12 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/642abea1283aa4000805bb5b/solidLogoPNG.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/30396/",
   "play": "/pluto-642abea1283aa4000805bb5b.m3u8"
+ },
+ {
+  "name": "Ultimate Hype",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6a8eaea2fad3326545c281f1/solidLogoPNG_1789638704317.png?format=webp&trim=true",
+  "url": "https://pluto.tv/gsa/watch/live-tv/32529/",
+  "play": "/pluto-6a8eaea2fad3326545c281f1.m3u8"
  },
  {
   "name": "Unentdeckt – Mörder unter uns",

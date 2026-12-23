@@ -526,13 +526,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -578,6 +578,11 @@
   "name": "Dangers of Dark Fest",
   "url": "https://pluto.tv/gsa/shows/dangers-of-dark-fest-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa96c7516100013eb19fd/poster.jpg?format=webp"
+ },
+ {
+  "name": "Das Gestüt",
+  "url": "https://pluto.tv/gsa/shows/das-gestut/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5e39208b277df7f8aafce6d8/poster.jpg?format=webp"
  },
  {
   "name": "Das Haus am Eaton Place",
@@ -686,13 +691,13 @@
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
  },
  {
   "name": "Die Australien-Saga",
@@ -1220,11 +1225,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/67c6dd301e81deb9605b93bd/poster_1767657138735.jpg?format=webp"
  },
  {
-  "name": "Königliche Mythen entlarvt",
-  "url": "https://pluto.tv/gsa/shows/royal-historys-myths-and-secrets/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66e2b8d2e087310013f5d646/poster_1767639605641.jpg?format=webp"
- },
- {
   "name": "Küstenwache",
   "url": "https://pluto.tv/gsa/shows/kustenwache/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/680114a0a48bbcbd684e1e8e/standard2_3_1773854281438.jpg?format=webp"
@@ -1355,11 +1355,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa8c37516100013eb0f17/poster_1767386882976.jpg?format=webp"
  },
  {
-  "name": "Mutant X",
-  "url": "https://pluto.tv/gsa/shows/mutant-x-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60eeecb56525fb00134118fc/poster_1767404286847.jpg?format=webp"
- },
- {
   "name": "My Hero Academia",
   "url": "https://pluto.tv/gsa/shows/my-hero-academia/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6ae35a4a4452050dd556e9ce/standard2_3_1793884321743.jpg?format=webp"
@@ -1433,11 +1428,6 @@
   "name": "Popeye: Die fortlaufenden Abenteuer",
   "url": "https://pluto.tv/gsa/shows/popeye-the-continuing-adventures-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6667f5f0fe060c00134efc3d/poster.jpg?format=webp"
- },
- {
-  "name": "Rachs 5€-Küche",
-  "url": "https://pluto.tv/gsa/shows/rachs-5euro-kuche/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66d02d5446be43001396cb7d/poster.jpg?format=webp"
  },
  {
   "name": "Raising Sextuplets!",
@@ -1673,6 +1663,11 @@
   "name": "Tausend Meilen Staub",
   "url": "https://pluto.tv/gsa/shows/rawhide-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64804891f2a541001bffa769/standard2_3_1790722442408.jpg?format=webp"
+ },
+ {
+  "name": "Taxi",
+  "url": "https://pluto.tv/gsa/shows/taxi-ptv9/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2bc8a5622a48cc3ff47a2a/standard2_3_1798031526104.jpg?format=webp"
  },
  {
   "name": "Teen Mom: Young & Pregnant",
