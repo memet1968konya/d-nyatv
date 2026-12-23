@@ -1,15 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="MedTV.mt@SD" tvg-logo="https://i.imgur.com/ejGeXPD.png" group-title="Malta",Med.TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/med-tv.m3u8
-#EXTINF:-1 tvg-id="One.mt@SD" tvg-logo="https://i.imgur.com/UPlfzFx.png" group-title="Malta",One (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/one-malta.m3u8
-#EXTINF:-1 tvg-id="SmashTV.mt@SD" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="Malta",Smash TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/smash-tv.m3u8
 #EXTINF:-1 tvg-id="NET.mt@SD" tvg-logo="https://i.imgur.com/K4Uve1n.png" group-title="Malta",NET [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/net.m3u8
+#EXTINF:-1 tvg-id="One.mt@SD" tvg-logo="https://i.imgur.com/UPlfzFx.png" group-title="Malta",One (Malta) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/one-malta.m3u8
 #EXTINF:-1 tvg-id="ParliamentofMalta.mt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/53/Logo_of_the_Parliament_of_Malta.png" group-title="Malta",Parliament of Malta [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/parliament-of-malta.m3u8
-#EXTINF:-1 tvg-id="TVM.mt@SD" tvg-logo="https://i.imgur.com/V0iMsED.png" group-title="Malta",TVM [Geo-blocked]
+#EXTINF:-1 tvg-id="SmashTV.mt@SD" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="Malta",Smash TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/smash-tv.m3u8
+#EXTINF:-1 tvg-id="TVM.mt@SD" tvg-logo="https://i.imgur.com/V0iMsED.png" group-title="Malta",TVM (Malta) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tvm-malta.m3u8
 #EXTINF:-1 tvg-id="TVMnewsPlus.mt@SD" tvg-logo="https://i.imgur.com/CFcst4g.png" group-title="Malta",TVMnews+ [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tvmnews.m3u8

@@ -1,17 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="BlessTV.jm@SD" tvg-logo="https://i.imgur.com/USshSMj.png" group-title="Jamaica",Bless TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bless-tv.m3u8
+#EXTINF:-1 tvg-id="CaribbeanGospelTV.jm@SD" tvg-logo="https://i.imgur.com/lhgrqmA.png" group-title="Jamaica",Caribbean Gospel TV
+https://echo-tv.mehmetbahar196842.workers.dev/caribbean-gospel-tv.m3u8
+#EXTINF:-1 tvg-id="Fame95FM.jm@SD" tvg-logo="https://i.imgur.com/n3PUxes.png" group-title="Jamaica",Fame95 FM (614p)
+https://echo-tv.mehmetbahar196842.workers.dev/fame95-fm.m3u8
 #EXTINF:-1 tvg-id="GNNTV.jm@SD" tvg-logo="https://i.imgur.com/itetPKw.png" group-title="Jamaica",GNN TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/gnn-tv.m3u8
+#EXTINF:-1 tvg-id="JamaicaOnlineTV.jm@SD" tvg-logo="https://i.imgur.com/Aw9u4Ax.png" group-title="Jamaica",Jamaica Online TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/jamaica-online-tv.m3u8
 #EXTINF:-1 tvg-id="JamaicaTravelChannel.jm@SD" tvg-logo="https://i.imgur.com/ewdPTh8.png" group-title="Jamaica",Jamaica Travel Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/jamaica-travel-channel.m3u8
 #EXTINF:-1 tvg-id="MercyandTruthMinistriesTelevision.jm@SD" tvg-logo="https://i.imgur.com/krcVhrx.png" group-title="Jamaica",Mercy and Truth Ministries Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mercy-and-truth-ministries-television.m3u8
-#EXTINF:-1 tvg-id="Fame95FM.jm@SD" tvg-logo="https://i.imgur.com/n3PUxes.png" group-title="Jamaica",Fame95 FM (614p)
-https://echo-tv.mehmetbahar196842.workers.dev/fame95-fm.m3u8
-#EXTINF:-1 tvg-id="CaribbeanGospelTV.jm@SD" tvg-logo="https://i.imgur.com/lhgrqmA.png" group-title="Jamaica",Caribbean Gospel TV
-https://echo-tv.mehmetbahar196842.workers.dev/caribbean-gospel-tv.m3u8
-#EXTINF:-1 tvg-id="JamaicaOnlineTV.jm@SD" tvg-logo="https://i.imgur.com/Aw9u4Ax.png" group-title="Jamaica",Jamaica Online TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/jamaica-online-tv.m3u8
 #EXTINF:-1 tvg-id="TVJ.jm@SD" tvg-logo="https://i.imgur.com/R4PoC3L.png" group-title="Jamaica",TVJ (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tvj.m3u8

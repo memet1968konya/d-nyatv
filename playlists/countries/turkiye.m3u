@@ -1,128 +1,47 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TRT1.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Turkiye",TRT 1 (1440p)
-https://echo-tv.mehmetbahar196842.workers.dev/trt-1.m3u8
-#EXTINF:-1 tvg-id="TRTCocuk.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="Turkiye",TRT Cocuk (1440p)
-https://echo-tv.mehmetbahar196842.workers.dev/trt-cocuk.m3u8
-#EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Turkiye",KN Music TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/kn-music-tv.m3u8
-#EXTINF:-1 tvg-id="Eurosport1.fr@Turkiye" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Turkiye",Eurosport 1 Turkiye (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/eurosport-1-turkiye.m3u8
+#EXTINF:-1 tvg-id="4UTV.tr@SD" tvg-logo="https://i.imgur.com/PexhKwp.png" group-title="Turkiye",4U TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/4u-tv.m3u8
+#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Turkiye",24 TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/24-tv.m3u8
+#EXTINF:-1 tvg-id="360.tr@SD" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Turkiye",360 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/360-2.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr@SD" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png" group-title="Turkiye",A2TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/a2tv.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png" group-title="Turkiye",A Haber (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/a-haber.m3u8
+#EXTINF:-1 tvg-id="ANews.tr@SD" tvg-logo="https://i.imgur.com/6tWCzTp.png" group-title="Turkiye",A News (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/a-news.m3u8
+#EXTINF:-1 tvg-id="APara.tr@SD" tvg-logo="https://i.imgur.com/GjHnq0c.png" group-title="Turkiye",A Para (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/a-para.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Turkiye",A Spor SD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/a-spor-sd.m3u8
+#EXTINF:-1 tvg-id="AgroTV.tr@SD" tvg-logo="https://i.imgur.com/ls9NLa4.png" group-title="Turkiye",Agro TV (Turkiye) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/agro-tv-turkiye.m3u8
+#EXTINF:-1 tvg-id="AksuTV.tr@SD" tvg-logo="https://i.imgur.com/mgDCKiy.png" group-title="Turkiye",Aksu TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/aksu-tv.m3u8
+#EXTINF:-1 tvg-id="AlRafidainTV.tr@SD" tvg-logo="https://i.imgur.com/rjXDCN5.png" group-title="Turkiye",Al-Rafidain TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/al-rafidain-tv.m3u8
+#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr@SD" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="Turkiye",Al-Zahra TV Turkic (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/al-zahra-tv-turkic.m3u8
+#EXTINF:-1 tvg-id="AlmahriahTV.tr@SD" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="Turkiye",Almahriah TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/almahriah-tv.m3u8
+#EXTINF:-1 tvg-id="AltasTV.tr@SD" tvg-logo="https://i.imgur.com/XaJ7fp6.png" group-title="Turkiye",Altas TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/altas-tv.m3u8
 #EXTINF:-1 tvg-id="AnadoluNetTV.tr@SD" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="Turkiye",Anadolu Net TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/anadolu-net-tv.m3u8
-#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Turkiye",ATV (1080p)
+#EXTINF:-1 tvg-id="ArasTV.tr@SD" tvg-logo="https://i.imgur.com/JsDCyWG.png" group-title="Turkiye",Aras TV (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/aras-tv.m3u8
+#EXTINF:-1 tvg-id="ASTV.tr@SD" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="Turkiye",AS TV (Turkiye) (900p)
+https://echo-tv.mehmetbahar196842.workers.dev/as-tv-turkiye.m3u8
+#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Turkiye",ATV (Turkiye) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/atv-turkiye.m3u8
 #EXTINF:-1 tvg-id="ATVAlanya.tr@SD" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="Turkiye",ATV Alanya (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/atv-alanya.m3u8
-#EXTINF:-1 tvg-id="BiKanal.tr@SD" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Turkiye",Bi Kanal (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/bi-kanal.m3u8
-#EXTINF:-1 tvg-id="Cine1.tr@SD" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Turkiye",Cine 1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cine-1.m3u8
-#EXTINF:-1 tvg-id="CNBCe.tr@SD" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" group-title="Turkiye",CNBC-e (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cnbc-e.m3u8
-#EXTINF:-1 tvg-id="CNNTurk.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="Turkiye",CNN Turk (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cnn-turk.m3u8
-#EXTINF:-1 tvg-id="DiyanetTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="Turkiye",Diyanet TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/diyanet-tv.m3u8
-#EXTINF:-1 tvg-id="EdessaTV.tr@SD" tvg-logo="https://i.imgur.com/rhU6j9I.png" group-title="Turkiye",Edessa TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/edessa-tv.m3u8
-#EXTINF:-1 tvg-id="FlashHaberTV.tr@SD" tvg-logo="" group-title="Turkiye",Flash Haber TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/flash-haber-tv.m3u8
-#EXTINF:-1 tvg-id="FortunaTV.tr@SD" tvg-logo="https://i.imgur.com/ZbUSlOC.png" group-title="Turkiye",Fortuna TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/fortuna-tv.m3u8
-#EXTINF:-1 tvg-id="HalkTV.tr@SD" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Turkiye",Halk TV SD (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/halk-tv-sd.m3u8
-#EXTINF:-1 tvg-id="HTSporTV.tr@SD" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Turkiye",HTSpor TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/htspor-tv.m3u8
-#EXTINF:-1 tvg-id="IlkeTV.tr@HD" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" group-title="Turkiye",Ilke TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/ilke-tv.m3u8
-#EXTINF:-1 tvg-id="Kanal23.tr@SD" tvg-logo="https://i.imgur.com/3br8RCq.png" group-title="Turkiye",Kanal 23 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-23.m3u8
-#EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Turkiye",Kanal D (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-d-turkiye.m3u8
-#EXTINF:-1 tvg-id="KocaeliTV.tr@SD" tvg-logo="https://i.imgur.com/LeTP4zq.png" group-title="Turkiye",Kocaeli TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/kocaeli-tv.m3u8
-#EXTINF:-1 tvg-id="KRT.tr@SD" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Turkiye",KRT (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/krt.m3u8
-#EXTINF:-1 tvg-id="LalegulTV.tr@SD" tvg-logo="https://i.imgur.com/wwCysFs.png" group-title="Turkiye",Lalegul TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/lalegul-tv.m3u8
-#EXTINF:-1 tvg-id="LuysTV.tr@SD" tvg-logo="https://i.imgur.com/9EruWIQ.png" group-title="Turkiye",Luys TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/luys-tv.m3u8
-#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Turkiye",Med Muzik (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/med-muzik.m3u8
-#EXTINF:-1 tvg-id="MekameleenTV.tr@SD" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="Turkiye",Mekameleen TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mekameleen-tv.m3u8
-#EXTINF:-1 tvg-id="MeltemTV.tr@SD" tvg-logo="https://i.imgur.com/C3m6w5S.png" group-title="Turkiye",Meltem TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/meltem-tv.m3u8
-#EXTINF:-1 tvg-id="NTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Turkiye",NTV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/ntv-turkiye.m3u8
-#EXTINF:-1 tvg-id="PatiTV.tr@SD" tvg-logo="https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png" group-title="Turkiye",Pati TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/pati-tv.m3u8
-#EXTINF:-1 tvg-id="PowerDance.tr@SD" tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="Turkiye",Power Dance (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/power-dance.m3u8
-#EXTINF:-1 tvg-id="PowerLove.tr@SD" tvg-logo="https://i.imgur.com/0RzUswR.png" group-title="Turkiye",Power Love (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/power-love.m3u8
-#EXTINF:-1 tvg-id="PowerTurkAkustik.tr@SD" tvg-logo="https://i.imgur.com/driabBO.png" group-title="Turkiye",PowerTurk Akustik (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/powerturk-akustik.m3u8
-#EXTINF:-1 tvg-id="PowerTurkSlow.tr@SD" tvg-logo="https://i.imgur.com/tQSoQXW.png" group-title="Turkiye",PowerTurk Slow (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/powerturk-slow.m3u8
-#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr@SD" tvg-logo="https://i.imgur.com/a5nW3HU.png" group-title="Turkiye",PowerTurk Taptaze (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/powerturk-taptaze.m3u8
-#EXTINF:-1 tvg-id="PowerTV.tr@SD" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="Turkiye",Power TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/power-tv-turkiye.m3u8
-#EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-logo="https://i.imgur.com/cKQIK4i.png" group-title="Turkiye",Sat 7 Turk (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sat-7-turk.m3u8
-#EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="Turkiye",Sercem TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sercem-tv.m3u8
-#EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="Turkiye",Sozcu TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sozcu-tv.m3u8
-#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Turkiye",Tele 1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tele-1.m3u8
-#EXTINF:-1 tvg-id="TJKTV.tr@SD" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Turkiye",TJK TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tjk-tv.m3u8
-#EXTINF:-1 tvg-id="TurkHaberTV.tr@SD" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="Turkiye",TurkHaber TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/turkhaber-tv.m3u8
-#EXTINF:-1 tvg-id="TV8.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Turkiye",TV8 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv8-turkiye.m3u8
-#EXTINF:-1 tvg-id="TV264.tr@SD" tvg-logo="https://i.imgur.com/tudXdOZ.png" group-title="Turkiye",TV 264 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-264.m3u8
-#EXTINF:-1 tvg-id="VavTV.tr@SD" tvg-logo="https://i.imgur.com/jw0gB8L.png" group-title="Turkiye",Vav TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/vav-tv.m3u8
-#EXTINF:-1 tvg-id="TV42.tr@SD" tvg-logo="https://www.tv42.com.tr/logo.png" group-title="Turkiye",TV 42 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-42.m3u8
-#EXTINF:-1 tvg-id="MojTV.tr@SD" tvg-logo="https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png" group-title="Turkiye",Moj TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/moj-tv.m3u8
-#EXTINF:-1 tvg-id="KayiTV.tr@SD" tvg-logo="https://www.kayitv.tv/assets/kayi-tv-logo.png" group-title="Turkiye",Kayi TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/kayi-tv.m3u8
-#EXTINF:-1 tvg-id="ShowTurk.tr@SD" tvg-logo="https://i.imgur.com/fdZpGDj.png" group-title="Turkiye",Show Turk (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/show-turk.m3u8
-#EXTINF:-1 tvg-id="APara.tr@SD" tvg-logo="https://i.imgur.com/GjHnq0c.png" group-title="Turkiye",A Para (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/a-para.m3u8
-#EXTINF:-1 tvg-id="TivibuSpor.tr@SD" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="Turkiye",Tivibu Spor (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tivibu-spor.m3u8
-#EXTINF:-1 tvg-id="DMAX.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Turkiye",DMAX (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/dmax-turkiye.m3u8
-#EXTINF:-1 tvg-id="ANews.tr@SD" tvg-logo="https://i.imgur.com/6tWCzTp.png" group-title="Turkiye",A News (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/a-news.m3u8
-#EXTINF:-1 tvg-id="AgroTV.tr@SD" tvg-logo="https://i.imgur.com/ls9NLa4.png" group-title="Turkiye",Agro TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/agro-tv-turkiye.m3u8
-#EXTINF:-1 tvg-id="BeyazTV.tr@SD" tvg-logo="https://i.imgur.com/uykIdML.png" group-title="Turkiye",Beyaz TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/beyaz-tv.m3u8
-#EXTINF:-1 tvg-id="On4TV.tr@SD" tvg-logo="https://i.imgur.com/qGRa1KI.png" group-title="Turkiye",On4 TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/on4-tv.m3u8
-#EXTINF:-1 tvg-id="EuroStar.tr@SD" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="Turkiye",EuroStar (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/eurostar.m3u8
-#EXTINF:-1 tvg-id="360.tr@SD" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Turkiye",360 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/360-2.m3u8
-#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Turkiye",24 TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/24-tv.m3u8
-#EXTINF:-1 tvg-id="TV4.tr@SD" tvg-logo="https://i.imgur.com/UpsQsbd.png" group-title="Turkiye",TV 4 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-4.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@Turkiye" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Turkiye",BabyTV Turkiye [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/babytv-turkiye.m3u8
+#EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Turkiye",BBC First Turkiye
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/bbc-first.m3u8
 #EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="Turkiye",beIN Sports 1 Turk (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bein-sports-1-turk.m3u8
 #EXTINF:-1 tvg-id="beINSports2Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720" group-title="Turkiye",beIN Sports 2 Turk (1080p)
@@ -131,52 +50,168 @@ https://echo-tv.mehmetbahar196842.workers.dev/bein-sports-2-turk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bein-sports-3-turk.m3u8
 #EXTINF:-1 tvg-id="beINSports4Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="Turkiye",beIN Sports 4 Turk (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bein-sports-4-turk.m3u8
-#EXTINF:-1 tvg-id="ASTV.tr@SD" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="Turkiye",AS TV (900p)
-https://echo-tv.mehmetbahar196842.workers.dev/as-tv-turkiye.m3u8
-#EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-logo="https://i.imgur.com/rTBX6lS.png" group-title="Turkiye",YOL TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/yol-tv.m3u8
-#EXTINF:-1 tvg-id="4UTV.tr@SD" tvg-logo="https://i.imgur.com/PexhKwp.png" group-title="Turkiye",4U TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/4u-tv.m3u8
-#EXTINF:-1 tvg-id="AksuTV.tr@SD" tvg-logo="https://i.imgur.com/mgDCKiy.png" group-title="Turkiye",Aksu TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/aksu-tv.m3u8
-#EXTINF:-1 tvg-id="AltasTV.tr@SD" tvg-logo="https://i.imgur.com/XaJ7fp6.png" group-title="Turkiye",Altas TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/altas-tv.m3u8
+#EXTINF:-1 tvg-id="BenguturkTV.tr@SD" tvg-logo="https://i.imgur.com/p3ON1oX.png" group-title="Turkiye",Benguturk TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/benguturk-tv.m3u8
+#EXTINF:-1 tvg-id="BeyazTV.tr@SD" tvg-logo="https://i.imgur.com/uykIdML.png" group-title="Turkiye",Beyaz TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/beyaz-tv.m3u8
+#EXTINF:-1 tvg-id="BiKanal.tr@SD" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Turkiye",Bi Kanal (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bi-kanal.m3u8
 #EXTINF:-1 tvg-id="BirTV.tr@SD" tvg-logo="https://birtv.tv/assets/upload/637f83951df60.png" group-title="Turkiye",Bir TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bir-tv.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-logo="https://i.imgur.com/bmkXfIE.png" group-title="Turkiye",Bloomberg HT (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bloomberg-ht.m3u8
+#EXTINF:-1 tvg-id="BricveSatrancTV.tr@SD" tvg-logo="https://i.imgur.com/TXDV1ty.png" group-title="Turkiye",Bric ve Satranc TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/bric-ve-satranc-tv.m3u8
+#EXTINF:-1 tvg-id="BRTV.tr@SD" tvg-logo="https://i.imgur.com/U3qlEAp.png" group-title="Turkiye",BRTV (Turkiye) (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/brtv-turkiye.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Turkiye",Cartoon Network (Turkiye)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-turkiye.m3u8
+#EXTINF:-1 tvg-id="CayTV.tr@SD" tvg-logo="https://i.imgur.com/ndupxwu.png" group-title="Turkiye",Cay TV (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/cay-tv.m3u8
+#EXTINF:-1 tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="Turkiye",CBC (Azerbaijan) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/cbc-azerbaijan.m3u8
+#EXTINF:-1 tvg-id="CiftciTV.tr@SD" tvg-logo="https://i.imgur.com/CLzP4vL.png" group-title="Turkiye",Ciftci TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ciftci-tv.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr@SD" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Turkiye",Cine 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cine-1.m3u8
+#EXTINF:-1 tvg-id="CNBCe.tr@SD" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" group-title="Turkiye",CNBC-e (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="CNNTurk.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="Turkiye",CNN Turk (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cnn-turk.m3u8
+#EXTINF:-1 tvg-id="DenizPostasiTV.tr@SD" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="Turkiye",Deniz Postasi TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/deniz-postasi-tv.m3u8
+#EXTINF:-1 tvg-id="DHA.tr@SD" tvg-logo="https://i.imgur.com/VZhag2x.png" group-title="Turkiye",DHA (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/dha.m3u8
+#EXTINF:-1 tvg-id="DisneyJr.tr@SD" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" group-title="Turkiye",Disney Jr. (Turkiye) (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-turkiye.m3u8
+#EXTINF:-1 tvg-id="DiyanetTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="Turkiye",Diyanet TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/diyanet-tv.m3u8
 #EXTINF:-1 tvg-id="DiyarTV.tr@SD" tvg-logo="https://i.imgur.com/qWkHjRA.png" group-title="Turkiye",Diyar TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/diyar-tv.m3u8
+#EXTINF:-1 tvg-id="DMAX.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Turkiye",DMAX (Turkiye) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dmax-turkiye.m3u8
+#EXTINF:-1 tvg-id="DostTV.tr@SD" tvg-logo="https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png" group-title="Turkiye",Dost TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/dost-tv.m3u8
 #EXTINF:-1 tvg-id="DreamTurk.tr@SD" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="Turkiye",Dream Turk (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/dream-turk.m3u8
+#EXTINF:-1 tvg-id="EdessaTV.tr@SD" tvg-logo="https://i.imgur.com/rhU6j9I.png" group-title="Turkiye",Edessa TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/edessa-tv.m3u8
 #EXTINF:-1 tvg-id="Ekoturk.tr@SD" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65" group-title="Turkiye",Ekoturk (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ekoturk.m3u8
+#EXTINF:-1 tvg-id="ElsharqTV.tr@SD" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="Turkiye",Elsharq TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/elsharq-tv.m3u8
+#EXTINF:-1 tvg-id="ERTV.tr@SD" tvg-logo="https://i.imgur.com/VDGEPrD.png" group-title="Turkiye",ERTV (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ertv.m3u8
 #EXTINF:-1 tvg-id="ESTV.tr@SD" tvg-logo="https://i.imgur.com/epAEBrp.png" group-title="Turkiye",ES TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/es-tv.m3u8
 #EXTINF:-1 tvg-id="ETVKayseri.tr@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" group-title="Turkiye",ETV Kayseri (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/etv-kayseri.m3u8
+#EXTINF:-1 tvg-id="ETVManisa.tr@SD" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="Turkiye",ETV Manisa (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/etv-manisa.m3u8
 #EXTINF:-1 tvg-id="EuroD.tr@SD" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="Turkiye",Euro D (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/euro-d.m3u8
+#EXTINF:-1 tvg-id="Eurosport1.fr@Turkiye" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Turkiye",Eurosport 1 Turkiye (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/eurosport-1-turkiye.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.fr@Turkiye" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Turkiye",Eurosport 2 Turkiye
+https://echo-tv.mehmetbahar196842.workers.dev/eurosport-2-turkiye.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr@SD" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="Turkiye",EuroStar (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/eurostar.m3u8
 #EXTINF:-1 tvg-id="FBTV.tr@SD" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="Turkiye",FB TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/fb-tv.m3u8
 #EXTINF:-1 tvg-id="FinansTurkTV.tr@SD" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png" group-title="Turkiye",Finans Turk TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/finans-turk-tv.m3u8
+#EXTINF:-1 tvg-id="FlashHaberTV.tr@SD" tvg-logo="" group-title="Turkiye",Flash Haber TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/flash-haber-tv.m3u8
+#EXTINF:-1 tvg-id="FortunaTV.tr@SD" tvg-logo="https://i.imgur.com/ZbUSlOC.png" group-title="Turkiye",Fortuna TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fortuna-tv.m3u8
+#EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Turkiye",FX (Turkiye) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/fx-turkiye.m3u8
 #EXTINF:-1 tvg-id="GuneydoguTV.tr@SD" tvg-logo="https://i.imgur.com/JT5pp3Y.png" group-title="Turkiye",Guneydogu TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/guneydogu-tv.m3u8
+#EXTINF:-1 tvg-id="Haber61TV.tr@SD" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="Turkiye",Haber61 TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/haber61-tv.m3u8
+#EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="Turkiye",Haber Global (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/haber-global.m3u8
+#EXTINF:-1 tvg-id="HaberturkTV.tr@SD" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Turkiye",Haberturk TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/haberturk-tv.m3u8
+#EXTINF:-1 tvg-id="HalkTV.tr@SD" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Turkiye",Halk TV SD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/halk-tv-sd.m3u8
+#EXTINF:-1 tvg-id="HTSporTV.tr@SD" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Turkiye",HTSpor TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/htspor-tv.m3u8
+#EXTINF:-1 tvg-id="HunatTV.tr@SD" tvg-logo="https://i.imgur.com/NrxHGnb.png" group-title="Turkiye",Hunat TV (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/hunat-tv.m3u8
+#EXTINF:-1 tvg-id="IcelTV.tr@SD" tvg-logo="https://i.imgur.com/CGwImKv.png" group-title="Turkiye",Icel TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/icel-tv.m3u8
+#EXTINF:-1 tvg-id="IlkeTV.tr@HD" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" group-title="Turkiye",Ilke TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ilke-tv.m3u8
+#EXTINF:-1 tvg-id="Kanal7.tr@SD" tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="Turkiye",Kanal 7 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-7.m3u8
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr@SD" tvg-logo="https://i.imgur.com/wlfyj5l.png" group-title="Turkiye",Kanal 7 Avrupa (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-7-avrupa.m3u8
 #EXTINF:-1 tvg-id="Kanal12.tr@SD" tvg-logo="https://i.imgur.com/51xCkXG.png" group-title="Turkiye",Kanal 12 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/kanal-12.m3u8
+#EXTINF:-1 tvg-id="Kanal15.tr@SD" tvg-logo="https://i.imgur.com/wb1Cdc9.png" group-title="Turkiye",Kanal 15 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-15.m3u8
+#EXTINF:-1 tvg-id="Kanal23.tr@SD" tvg-logo="https://i.imgur.com/3br8RCq.png" group-title="Turkiye",Kanal 23 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-23.m3u8
+#EXTINF:-1 tvg-id="Kanal26.tr@SD" tvg-logo="https://i.imgur.com/Mr7XPii.png" group-title="Turkiye",Kanal 26 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-26.m3u8
+#EXTINF:-1 tvg-id="Kanal32.tr@SD" tvg-logo="" group-title="Turkiye",Kanal 32 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-32.m3u8
+#EXTINF:-1 tvg-id="Kanal58.tr@SD" tvg-logo="https://i.imgur.com/Rgc66sv.png" group-title="Turkiye",Kanal 58 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-58.m3u8
+#EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Turkiye",Kanal D (Turkiye) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-d-turkiye.m3u8
+#EXTINF:-1 tvg-id="KanalFirat.tr@SD" tvg-logo="https://i.imgur.com/3o8Rokp.png" group-title="Turkiye",Kanal Firat (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-firat.m3u8
+#EXTINF:-1 tvg-id="KanalV.tr@SD" tvg-logo="https://i.imgur.com/7RNjTno.png" group-title="Turkiye",Kanal V (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kanal-v.m3u8
+#EXTINF:-1 tvg-id="KayTV.tr@SD" tvg-logo="https://i.imgur.com/MymuDJ1.png" group-title="Turkiye",Kay TV (576p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/kay-tv.m3u8
+#EXTINF:-1 tvg-id="KayiTV.tr@SD" tvg-logo="https://www.kayitv.tv/assets/kayi-tv-logo.png" group-title="Turkiye",Kayi TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kayi-tv.m3u8
+#EXTINF:-1 tvg-id="KentTurk.tr@SD" tvg-logo="https://i.imgur.com/FQKPjsm.png" group-title="Turkiye",Kent Turk (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/kent-turk.m3u8
+#EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Turkiye",KN Music TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kn-music-tv.m3u8
+#EXTINF:-1 tvg-id="KocaeliTV.tr@SD" tvg-logo="https://i.imgur.com/LeTP4zq.png" group-title="Turkiye",Kocaeli TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/kocaeli-tv.m3u8
 #EXTINF:-1 tvg-id="KonyaOlayTV.tr@SD" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="Turkiye",Konya Olay TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/konya-olay-tv.m3u8
 #EXTINF:-1 tvg-id="KralPopTV.tr@SD" tvg-logo="https://i.imgur.com/ch365lh.png" group-title="Turkiye",Kral Pop TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/kral-pop-tv.m3u8
+#EXTINF:-1 tvg-id="KRT.tr@SD" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Turkiye",KRT (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/krt.m3u8
+#EXTINF:-1 tvg-id="LalegulTV.tr@SD" tvg-logo="https://i.imgur.com/wwCysFs.png" group-title="Turkiye",Lalegul TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lalegul-tv.m3u8
+#EXTINF:-1 tvg-id="LifeTV.tr@SD" tvg-logo="https://i.imgur.com/lWeJxm0.png" group-title="Turkiye",Life TV (Turkiye) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/life-tv-turkiye.m3u8
+#EXTINF:-1 tvg-id="LineTV.tr@SD" tvg-logo="https://i.imgur.com/6GNp7f8.png" group-title="Turkiye",Line TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/line-tv.m3u8
+#EXTINF:-1 tvg-id="LuysTV.tr@SD" tvg-logo="https://i.imgur.com/9EruWIQ.png" group-title="Turkiye",Luys TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/luys-tv.m3u8
+#EXTINF:-1 tvg-id="MaviKaradenizTV.tr@SD" tvg-logo="https://i.imgur.com/wyWappU.png" group-title="Turkiye",MaviKaradeniz TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/mavikaradeniz-tv.m3u8
+#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Turkiye",Med Muzik (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/med-muzik.m3u8
+#EXTINF:-1 tvg-id="MekameleenTV.tr@SD" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="Turkiye",Mekameleen TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mekameleen-tv.m3u8
+#EXTINF:-1 tvg-id="MeltemTV.tr@SD" tvg-logo="https://i.imgur.com/C3m6w5S.png" group-title="Turkiye",Meltem TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/meltem-tv.m3u8
+#EXTINF:-1 tvg-id="MercanTV.tr@SD" tvg-logo="https://i.imgur.com/3CWV8bS.png" group-title="Turkiye",Mercan TV (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/mercan-tv.m3u8
 #EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="Turkiye",Minika Cocuk (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/minika-cocuk.m3u8
 #EXTINF:-1 tvg-id="MinikaGo.tr@SD" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="Turkiye",Minika Go (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/minika-go.m3u8
+#EXTINF:-1 tvg-id="MojTV.tr@SD" tvg-logo="https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png" group-title="Turkiye",Moj TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/moj-tv.m3u8
 #EXTINF:-1 tvg-id="MTurkTV.tr@SD" tvg-logo="https://i.imgur.com/xj1gvrq.png" group-title="Turkiye",MTurk TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mturk-tv.m3u8
 #EXTINF:-1 tvg-id="NOW.tr@SD" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Turkiye",NOW (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/now.m3u8
+#EXTINF:-1 tvg-id="NTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Turkiye",NTV (Turkiye) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ntv-turkiye.m3u8
 #EXTINF:-1 tvg-id="Number1Ask.tr@SD" tvg-logo="https://i.imgur.com/slwbux7.png" group-title="Turkiye",Number 1 Ask (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/number-1-ask.m3u8
 #EXTINF:-1 tvg-id="Number1Damar.tr@SD" tvg-logo="https://i.imgur.com/rYtbAGZ.png" group-title="Turkiye",Number 1 Damar (720p)
@@ -185,165 +220,130 @@ https://echo-tv.mehmetbahar196842.workers.dev/number-1-damar.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/number-1-dance.m3u8
 #EXTINF:-1 tvg-id="Number1TV.tr@SD" tvg-logo="https://i.imgur.com/02cDIBi.png" group-title="Turkiye",Number 1 TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/number-1-tv.m3u8
+#EXTINF:-1 tvg-id="OBBTV.tr@SD" tvg-logo="https://obbtv.com/obbtv-yeni/assets/logo.png" group-title="Turkiye",OBB TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/obb-tv.m3u8
+#EXTINF:-1 tvg-id="OlayTurkTV.tr@SD" tvg-logo="https://i.imgur.com/e9ca6gc.png" group-title="Turkiye",OlayTurk TV (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/olayturk-tv.m3u8
+#EXTINF:-1 tvg-id="On4TV.tr@SD" tvg-logo="https://i.imgur.com/qGRa1KI.png" group-title="Turkiye",On4 TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/on4-tv.m3u8
+#EXTINF:-1 tvg-id="PatiTV.tr@SD" tvg-logo="https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png" group-title="Turkiye",Pati TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/pati-tv.m3u8
+#EXTINF:-1 tvg-id="PersianaTurkiye.fr@SD" tvg-logo="" group-title="Turkiye",Persiana Turkiye
+https://echo-tv.mehmetbahar196842.workers.dev/persiana-turkiye.m3u8
+#EXTINF:-1 tvg-id="PowerDance.tr@SD" tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="Turkiye",Power Dance (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/power-dance.m3u8
+#EXTINF:-1 tvg-id="PowerLove.tr@SD" tvg-logo="https://i.imgur.com/0RzUswR.png" group-title="Turkiye",Power Love (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/power-love.m3u8
+#EXTINF:-1 tvg-id="PowerTV.tr@SD" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="Turkiye",Power TV (Turkiye) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/power-tv-turkiye.m3u8
+#EXTINF:-1 tvg-id="PowerTurkAkustik.tr@SD" tvg-logo="https://i.imgur.com/driabBO.png" group-title="Turkiye",PowerTurk Akustik (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/powerturk-akustik.m3u8
+#EXTINF:-1 tvg-id="PowerTurkSlow.tr@SD" tvg-logo="https://i.imgur.com/tQSoQXW.png" group-title="Turkiye",PowerTurk Slow (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/powerturk-slow.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr@SD" tvg-logo="https://i.imgur.com/a5nW3HU.png" group-title="Turkiye",PowerTurk Taptaze (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/powerturk-taptaze.m3u8
 #EXTINF:-1 tvg-id="PowerTurkTV.tr@SD" tvg-logo="https://i.imgur.com/9OPoXQG.png" group-title="Turkiye",PowerTurk TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/powerturk-tv.m3u8
-#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Turkiye",Star TV (720p)
+#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Turkiye",RTG int.
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+https://echo-tv.mehmetbahar196842.workers.dev/rtg-int.m3u8
+#EXTINF:-1 tvg-id="SabanTV.tr@SD" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" http-referrer="https://www.sabantv.net/" group-title="Turkiye",Saban TV (720p)
+#EXTVLCOPT:http-referrer=https://www.sabantv.net/
+https://echo-tv.mehmetbahar196842.workers.dev/saban-tv.m3u8
+#EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-logo="https://i.imgur.com/cKQIK4i.png" group-title="Turkiye",Sat 7 Turk (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sat-7-turk.m3u8
+#EXTINF:-1 tvg-id="SemerkandTV.tr@SD" tvg-logo="https://i.imgur.com/UVGGrQd.png" group-title="Turkiye",Semerkand TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/semerkand-tv.m3u8
+#EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="Turkiye",Sercem TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sercem-tv.m3u8
+#EXTINF:-1 tvg-id="ShowTurk.tr@SD" tvg-logo="https://i.imgur.com/fdZpGDj.png" group-title="Turkiye",Show Turk (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/show-turk.m3u8
+#EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Turkiye",Show TV (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/show-tv.m3u8
+#EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="Turkiye",Sozcu TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sozcu-tv.m3u8
+#EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" http-referrer="https://spacetoon.com.tr/" group-title="Turkiye",Spacetoon Turkey (720p) [Not 24/7]
+#EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
+https://echo-tv.mehmetbahar196842.workers.dev/spacetoon-turkey.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Turkiye",Star TV (Turkiye) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/star-tv-turkiye.m3u8
+#EXTINF:-1 tvg-id="SunRTV.tr@SD" tvg-logo="https://i.imgur.com/64tph9N.png" group-title="Turkiye",Sun RTV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/sun-rtv.m3u8
 #EXTINF:-1 tvg-id="TBMMTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png" group-title="Turkiye",TBMM TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tbmm-tv.m3u8
+#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Turkiye",Tele 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tele-1.m3u8
 #EXTINF:-1 tvg-id="TempoTV.tr@SD" tvg-logo="https://i.imgur.com/tZpx32y.png" group-title="Turkiye",Tempo TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tempo-tv.m3u8
 #EXTINF:-1 tvg-id="TGRTHaber.tr@SD" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Turkiye",TGRT Haber (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tgrt-haber.m3u8
+#EXTINF:-1 tvg-id="ThaqalaynTV.tr@SD" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Turkiye",Thaqalayn TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/thaqalayn-tv.m3u8
 #EXTINF:-1 tvg-id="Tivi6.tr@SD" tvg-logo="https://i.imgur.com/Mbi0jbz.png" group-title="Turkiye",Tivi 6 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tivi-6.m3u8
+#EXTINF:-1 tvg-id="TivibuSpor.tr@SD" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="Turkiye",Tivibu Spor (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tivibu-spor.m3u8
+#EXTINF:-1 tvg-id="TJKTV2.tr@SD" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Turkiye",TJK TV 2 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tjk-tv-2.m3u8
+#EXTINF:-1 tvg-id="TJKTV.tr@SD" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Turkiye",TJK TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tjk-tv.m3u8
+#EXTINF:-1 tvg-id="TonTV.tr@SD" tvg-logo="https://i.imgur.com/f0Soeob.png" group-title="Turkiye",Ton TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ton-tv.m3u8
+#EXTINF:-1 tvg-id="TrabzonBuyuksehirBelediyesiTV.tr@FHD" tvg-logo="https://tbbweb.tv/img/logo.png" group-title="Turkiye",Trabzon Buyuksehir Belediyesi TV
+https://echo-tv.mehmetbahar196842.workers.dev/trabzon-buyuksehir-belediyesi-tv.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Turkiye",TRT 1 (1440p)
+https://echo-tv.mehmetbahar196842.workers.dev/trt-1.m3u8
+#EXTINF:-1 tvg-id="TRT2.tr@SD" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Turkiye",TRT 2 (1440p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/trt-2.m3u8
 #EXTINF:-1 tvg-id="TRTAvaz.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Turkiye",TRT Avaz (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/trt-avaz.m3u8
 #EXTINF:-1 tvg-id="TRTBelgesel.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Turkiye",TRT Belgesel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/trt-belgesel.m3u8
+#EXTINF:-1 tvg-id="TRTCocuk.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="Turkiye",TRT Cocuk (1440p)
+https://echo-tv.mehmetbahar196842.workers.dev/trt-cocuk.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr@SD" tvg-logo="https://i.imgur.com/8PmXz9t.png" group-title="Turkiye",TRT Diyanet Cocuk (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/trt-diyanet-cocuk.m3u8
 #EXTINF:-1 tvg-id="TRTEBA.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png" group-title="Turkiye",TRT EBA (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/trt-eba.m3u8
+#EXTINF:-1 tvg-id="TRTGenc.tr@SD" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="Turkiye",TRT Genc (1440p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/trt-genc.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Turkiye",TRT Haber (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/trt-haber.m3u8
 #EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Turkiye",TRT Kurdi (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/trt-kurdi.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr@SD" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="Turkiye",TRT Muzik (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/trt-muzik.m3u8
-#EXTINF:-1 tvg-id="TRTTurk.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png" group-title="Turkiye",TRT Turk (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/trt-turk.m3u8
-#EXTINF:-1 tvg-id="TV1.tr@SD" tvg-logo="https://i.imgur.com/8CtrYVb.png" group-title="Turkiye",TV 1 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-1-turkiye.m3u8
-#EXTINF:-1 tvg-id="UrfaNatikTV.tr@SD" tvg-logo="https://i.imgur.com/8KO0uxn.png" group-title="Turkiye",Urfa Natik TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/urfa-natik-tv.m3u8
-#EXTINF:-1 tvg-id="Van65TV.tr@SD" tvg-logo="https://van65tv.com/assets/images/logo/logo.png" group-title="Turkiye",Van 65 TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/van-65-tv.m3u8
-#EXTINF:-1 tvg-id="ZarokTV.tr@SD" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Turkiye",Zarok TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/zarok-tv.m3u8
-#EXTINF:-1 tvg-id="SabanTV.tr@SD" tvg-logo="https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png" http-referrer="https://www.sabantv.net/" group-title="Turkiye",Saban TV (720p)
-#EXTVLCOPT:http-referrer=https://www.sabantv.net/
-https://echo-tv.mehmetbahar196842.workers.dev/saban-tv.m3u8
-#EXTINF:-1 tvg-id="AlmahriahTV.tr@SD" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="Turkiye",Almahriah TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/almahriah-tv.m3u8
-#EXTINF:-1 tvg-id="DostTV.tr@SD" tvg-logo="https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png" group-title="Turkiye",Dost TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/dost-tv.m3u8
-#EXTINF:-1 tvg-id="ThaqalaynTV.tr@SD" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Turkiye",Thaqalayn TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/thaqalayn-tv.m3u8
-#EXTINF:-1 tvg-id="OBBTV.tr@SD" tvg-logo="https://obbtv.com/obbtv-yeni/assets/logo.png" group-title="Turkiye",OBB TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/obb-tv.m3u8
-#EXTINF:-1 tvg-id="Eurosport2.fr@Turkiye" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Turkiye",Eurosport 2 Turkiye
-https://echo-tv.mehmetbahar196842.workers.dev/eurosport-2-turkiye.m3u8
-#EXTINF:-1 tvg-id="PersianaTurkiye.fr@SD" tvg-logo="" group-title="Turkiye",Persiana Turkiye
-https://echo-tv.mehmetbahar196842.workers.dev/persiana-turkiye.m3u8
-#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Turkiye",RTG int.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-https://echo-tv.mehmetbahar196842.workers.dev/rtg-int.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Turkiye",Cartoon Network
-https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-turkiye.m3u8
-#EXTINF:-1 tvg-id="TrabzonBuyuksehirBelediyesiTV.tr@FHD" tvg-logo="https://tbbweb.tv/img/logo.png" group-title="Turkiye",Trabzon Buyuksehir Belediyesi TV
-https://echo-tv.mehmetbahar196842.workers.dev/trabzon-buyuksehir-belediyesi-tv.m3u8
-#EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Turkiye",BBC First Turkiye
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/bbc-first.m3u8
-#EXTINF:-1 tvg-id="ElsharqTV.tr@SD" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="Turkiye",Elsharq TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/elsharq-tv.m3u8
-#EXTINF:-1 tvg-id="ETVManisa.tr@SD" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="Turkiye",ETV Manisa (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/etv-manisa.m3u8
-#EXTINF:-1 tvg-id="IcelTV.tr@SD" tvg-logo="https://i.imgur.com/CGwImKv.png" group-title="Turkiye",Icel TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/icel-tv.m3u8
-#EXTINF:-1 tvg-id="Kanal7.tr@SD" tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="Turkiye",Kanal 7 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-7.m3u8
-#EXTINF:-1 tvg-id="KentTurk.tr@SD" tvg-logo="https://i.imgur.com/FQKPjsm.png" group-title="Turkiye",Kent Turk (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kent-turk.m3u8
-#EXTINF:-1 tvg-id="MaviKaradenizTV.tr@SD" tvg-logo="https://i.imgur.com/wyWappU.png" group-title="Turkiye",MaviKaradeniz TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/mavikaradeniz-tv.m3u8
-#EXTINF:-1 tvg-id="SemerkandTV.tr@SD" tvg-logo="https://i.imgur.com/UVGGrQd.png" group-title="Turkiye",Semerkand TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/semerkand-tv.m3u8
-#EXTINF:-1 tvg-id="TJKTV2.tr@SD" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Turkiye",TJK TV 2 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tjk-tv-2.m3u8
-#EXTINF:-1 tvg-id="AlRafidainTV.tr@SD" tvg-logo="https://i.imgur.com/rjXDCN5.png" group-title="Turkiye",Al-Rafidain TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/al-rafidain-tv.m3u8
-#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr@SD" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="Turkiye",Al-Zahra TV Turkic (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/al-zahra-tv-turkic.m3u8
-#EXTINF:-1 tvg-id="BenguturkTV.tr@SD" tvg-logo="https://i.imgur.com/p3ON1oX.png" group-title="Turkiye",Benguturk TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/benguturk-tv.m3u8
-#EXTINF:-1 tvg-id="CiftciTV.tr@SD" tvg-logo="https://i.imgur.com/CLzP4vL.png" group-title="Turkiye",Ciftci TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/ciftci-tv.m3u8
-#EXTINF:-1 tvg-id="DenizPostasiTV.tr@SD" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="Turkiye",Deniz Postasi TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/deniz-postasi-tv.m3u8
-#EXTINF:-1 tvg-id="DHA.tr@SD" tvg-logo="https://i.imgur.com/VZhag2x.png" group-title="Turkiye",DHA (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/dha.m3u8
-#EXTINF:-1 tvg-id="Haber61TV.tr@SD" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="Turkiye",Haber61 TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/haber61-tv.m3u8
-#EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="Turkiye",Haber Global (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/haber-global.m3u8
-#EXTINF:-1 tvg-id="HaberturkTV.tr@SD" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Turkiye",Haberturk TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/haberturk-tv.m3u8
-#EXTINF:-1 tvg-id="Kanal7Avrupa.tr@SD" tvg-logo="https://i.imgur.com/wlfyj5l.png" group-title="Turkiye",Kanal 7 Avrupa (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-7-avrupa.m3u8
-#EXTINF:-1 tvg-id="Kanal15.tr@SD" tvg-logo="https://i.imgur.com/wb1Cdc9.png" group-title="Turkiye",Kanal 15 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-15.m3u8
-#EXTINF:-1 tvg-id="Kanal26.tr@SD" tvg-logo="https://i.imgur.com/Mr7XPii.png" group-title="Turkiye",Kanal 26 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-26.m3u8
-#EXTINF:-1 tvg-id="Kanal32.tr@SD" tvg-logo="" group-title="Turkiye",Kanal 32 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-32.m3u8
-#EXTINF:-1 tvg-id="Kanal58.tr@SD" tvg-logo="https://i.imgur.com/Rgc66sv.png" group-title="Turkiye",Kanal 58 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-58.m3u8
-#EXTINF:-1 tvg-id="KanalFirat.tr@SD" tvg-logo="https://i.imgur.com/3o8Rokp.png" group-title="Turkiye",Kanal Firat (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-firat.m3u8
-#EXTINF:-1 tvg-id="KanalV.tr@SD" tvg-logo="https://i.imgur.com/7RNjTno.png" group-title="Turkiye",Kanal V (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kanal-v.m3u8
-#EXTINF:-1 tvg-id="LifeTV.tr@SD" tvg-logo="https://i.imgur.com/lWeJxm0.png" group-title="Turkiye",Life TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/life-tv-turkiye.m3u8
-#EXTINF:-1 tvg-id="LineTV.tr@SD" tvg-logo="https://i.imgur.com/6GNp7f8.png" group-title="Turkiye",Line TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/line-tv.m3u8
-#EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" http-referrer="https://spacetoon.com.tr/" group-title="Turkiye",Spacetoon Turkey (720p) [Not 24/7]
-#EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
-https://echo-tv.mehmetbahar196842.workers.dev/spacetoon-turkey.m3u8
-#EXTINF:-1 tvg-id="SunRTV.tr@SD" tvg-logo="https://i.imgur.com/64tph9N.png" group-title="Turkiye",Sun RTV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/sun-rtv.m3u8
-#EXTINF:-1 tvg-id="TonTV.tr@SD" tvg-logo="https://i.imgur.com/f0Soeob.png" group-title="Turkiye",Ton TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/ton-tv.m3u8
-#EXTINF:-1 tvg-id="TV41.tr@SD" tvg-logo="https://i.imgur.com/6T472LM.png" group-title="Turkiye",TV 41 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-41.m3u8
-#EXTINF:-1 tvg-id="TV52.tr@SD" tvg-logo="https://i.imgur.com/k4R5CzO.png" group-title="Turkiye",TV 52 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-52.m3u8
-#EXTINF:-1 tvg-id="ArasTV.tr@SD" tvg-logo="https://i.imgur.com/JsDCyWG.png" group-title="Turkiye",Aras TV (576p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/aras-tv.m3u8
-#EXTINF:-1 tvg-id="MercanTV.tr@SD" tvg-logo="https://i.imgur.com/3CWV8bS.png" group-title="Turkiye",Mercan TV (576p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/mercan-tv.m3u8
-#EXTINF:-1 tvg-id="TVDen.tr@SD" tvg-logo="https://i.imgur.com/Uhg95Ze.png" group-title="Turkiye",TV Den (576p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-den.m3u8
-#EXTINF:-1 tvg-id="BricveSatrancTV.tr@SD" tvg-logo="https://i.imgur.com/TXDV1ty.png" group-title="Turkiye",Bric ve Satranc TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/bric-ve-satranc-tv.m3u8
-#EXTINF:-1 tvg-id="TRT2.tr@SD" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Turkiye",TRT 2 (1440p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/trt-2.m3u8
-#EXTINF:-1 tvg-id="TRTGenc.tr@SD" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="Turkiye",TRT Genc (1440p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/trt-genc.m3u8
 #EXTINF:-1 tvg-id="TRTSpor.tr@SD" tvg-logo="https://i.imgur.com/6tv0zxh.png" group-title="Turkiye",TRT Spor (1440p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/trt-spor.m3u8
 #EXTINF:-1 tvg-id="TRTSporYildiz.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Turkiye",TRT Spor Yildiz (1440p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/trt-spor-yildiz.m3u8
-#EXTINF:-1 tvg-id="DisneyJr.tr@SD" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" group-title="Turkiye",Disney Jr. (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-turkiye.m3u8
-#EXTINF:-1 tvg-id="ERTV.tr@SD" tvg-logo="https://i.imgur.com/VDGEPrD.png" group-title="Turkiye",ERTV (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/ertv.m3u8
-#EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Turkiye",Show TV (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/show-tv.m3u8
-#EXTINF:-1 tvg-id="BRTV.tr@SD" tvg-logo="https://i.imgur.com/U3qlEAp.png" group-title="Turkiye",BRTV (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/brtv-turkiye.m3u8
-#EXTINF:-1 tvg-id="CayTV.tr@SD" tvg-logo="https://i.imgur.com/ndupxwu.png" group-title="Turkiye",Cay TV (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/cay-tv.m3u8
-#EXTINF:-1 tvg-id="HunatTV.tr@SD" tvg-logo="https://i.imgur.com/NrxHGnb.png" group-title="Turkiye",Hunat TV (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/hunat-tv.m3u8
-#EXTINF:-1 tvg-id="OlayTurkTV.tr@SD" tvg-logo="https://i.imgur.com/e9ca6gc.png" group-title="Turkiye",OlayTurk TV (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/olayturk-tv.m3u8
-#EXTINF:-1 tvg-id="KayTV.tr@SD" tvg-logo="https://i.imgur.com/MymuDJ1.png" group-title="Turkiye",Kay TV (576p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/kay-tv.m3u8
-#EXTINF:-1 tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="Turkiye",CBC [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/cbc-azerbaijan.m3u8
-#EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Turkiye",FX [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/fx-turkiye.m3u8
-#EXTINF:-1 tvg-id="BabyTV.uk@Turkiye" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Turkiye",BabyTV Turkiye [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/babytv-turkiye.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png" group-title="Turkiye",TRT Turk (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/trt-turk.m3u8
+#EXTINF:-1 tvg-id="TurkHaberTV.tr@SD" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="Turkiye",TurkHaber TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/turkhaber-tv.m3u8
+#EXTINF:-1 tvg-id="TV1.tr@SD" tvg-logo="https://i.imgur.com/8CtrYVb.png" group-title="Turkiye",TV 1 (Turkiye) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-1-turkiye.m3u8
+#EXTINF:-1 tvg-id="TV4.tr@SD" tvg-logo="https://i.imgur.com/UpsQsbd.png" group-title="Turkiye",TV 4 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-4.m3u8
+#EXTINF:-1 tvg-id="TV8.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Turkiye",TV8 (Turkiye) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv8-turkiye.m3u8
+#EXTINF:-1 tvg-id="TV41.tr@SD" tvg-logo="https://i.imgur.com/6T472LM.png" group-title="Turkiye",TV 41 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-41.m3u8
+#EXTINF:-1 tvg-id="TV42.tr@SD" tvg-logo="https://www.tv42.com.tr/logo.png" group-title="Turkiye",TV 42 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-42.m3u8
+#EXTINF:-1 tvg-id="TV52.tr@SD" tvg-logo="https://i.imgur.com/k4R5CzO.png" group-title="Turkiye",TV 52 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-52.m3u8
+#EXTINF:-1 tvg-id="TV264.tr@SD" tvg-logo="https://i.imgur.com/tudXdOZ.png" group-title="Turkiye",TV 264 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-264.m3u8
+#EXTINF:-1 tvg-id="TVDen.tr@SD" tvg-logo="https://i.imgur.com/Uhg95Ze.png" group-title="Turkiye",TV Den (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-den.m3u8
+#EXTINF:-1 tvg-id="UrfaNatikTV.tr@SD" tvg-logo="https://i.imgur.com/8KO0uxn.png" group-title="Turkiye",Urfa Natik TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/urfa-natik-tv.m3u8
+#EXTINF:-1 tvg-id="Van65TV.tr@SD" tvg-logo="https://van65tv.com/assets/images/logo/logo.png" group-title="Turkiye",Van 65 TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/van-65-tv.m3u8
+#EXTINF:-1 tvg-id="VavTV.tr@SD" tvg-logo="https://i.imgur.com/jw0gB8L.png" group-title="Turkiye",Vav TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/vav-tv.m3u8
+#EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-logo="https://i.imgur.com/rTBX6lS.png" group-title="Turkiye",YOL TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/yol-tv.m3u8
+#EXTINF:-1 tvg-id="ZarokTV.tr@SD" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Turkiye",Zarok TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zarok-tv.m3u8

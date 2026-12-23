@@ -5,13 +5,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/biz-cinema.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/biz-music.m3u8
 #EXTINF:-1 tvg-id="BIZTV.uz@SD" tvg-logo="https://biztv.uz/static/media/logo.5f993187.png" group-title="Uzbekistan",BIZ TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/biz-tv-2.m3u8
-#EXTINF:-1 tvg-id="MiMiTV.uz@SD" tvg-logo="https://i.imgur.com/NmQglPa.png" group-title="Uzbekistan",MiMi TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/mimi-tv.m3u8
-#EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="Uzbekistan",Kinoteatr (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/kinoteatr.m3u8
-#EXTINF:-1 tvg-id="Navo.uz@SD" tvg-logo="https://i.imgur.com/7dZ64y9.png" group-title="Uzbekistan",Navo (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/navo.m3u8
 #EXTINF:-1 tvg-id="CheksizTV.uz@SD" tvg-logo="https://i.imgur.com/f7hHmmR.jpeg" group-title="Uzbekistan",Cheksiz TV
 https://echo-tv.mehmetbahar196842.workers.dev/cheksiz-tv.m3u8
+#EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="Uzbekistan",Kinoteatr (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/kinoteatr.m3u8
 #EXTINF:-1 tvg-id="Milliy.uz@SD" tvg-logo="https://i.imgur.com/v4FBm26.png" group-title="Uzbekistan",Milliy (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/milliy.m3u8
+#EXTINF:-1 tvg-id="MiMiTV.uz@SD" tvg-logo="https://i.imgur.com/NmQglPa.png" group-title="Uzbekistan",MiMi TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/mimi-tv.m3u8
+#EXTINF:-1 tvg-id="Navo.uz@SD" tvg-logo="https://i.imgur.com/7dZ64y9.png" group-title="Uzbekistan",Navo (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/navo.m3u8

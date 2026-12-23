@@ -1,238 +1,232 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Teleguarico.ve@SD" tvg-logo="https://i.imgur.com/omZQfq0.jpeg" http-referrer="https://teleguarico.com/" group-title="Venezuela",Teleguarico (1280p)
-#EXTVLCOPT:http-referrer=https://teleguarico.com/
-https://echo-tv.mehmetbahar196842.workers.dev/teleguarico.m3u8
+#EXTINF:-1 tvg-id="123TV.ve@SD" tvg-logo="https://i.imgur.com/xXGeZms.png" group-title="Venezuela",123TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/123tv.m3u8
+#EXTINF:-1 tvg-id="AguacateTV.ve@SD" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg" group-title="Venezuela",Aguacate TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/aguacate-tv.m3u8
+#EXTINF:-1 tvg-id="AlcanceTV.ve@SD" tvg-logo="https://i.imgur.com/veeuqS1.png" group-title="Venezuela",Alcance TV (Venezuela) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/alcance-tv-venezuela.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Venezuela",Animal Planet Latin America HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/animal-planet-latin-america-hd.m3u8
+#EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-logo="https://i.imgur.com/Qm88HT0.png" group-title="Venezuela",ANTV (Venezuela) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/antv-venezuela.m3u8
+#EXTINF:-1 tvg-id="AnzoateguiTV.ve@SD" tvg-logo="https://i.imgur.com/SLqrEOz.png" group-title="Venezuela",Anzoategui TV (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/anzoategui-tv.m3u8
+#EXTINF:-1 tvg-id="AS3SportTV.ve@SD" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Venezuela",AS3 Sport TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/as3-sport-tv.m3u8
+#EXTINF:-1 tvg-id="AudazTV.ve@SD" tvg-logo="https://i.imgur.com/QtCgtZq.jpg" group-title="Venezuela",Audaz TV (432p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/audaz-tv.m3u8
+#EXTINF:-1 tvg-id="BarinasTV.ve@SD" tvg-logo="https://i.ibb.co/D7bLHGB/1575-Barinas-TV.png" group-title="Venezuela",Barinas TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/barinas-tv.m3u8
+#EXTINF:-1 tvg-id="BTATV.ve@SD" tvg-logo="https://i.imgur.com/vygOosC.png" group-title="Venezuela",BTA TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/bta-tv.m3u8
+#EXTINF:-1 tvg-id="Canal21Tachira.ve@SD" tvg-logo="https://i.imgur.com/7Tb7CF4.jpg" group-title="Venezuela",Canal 21 Tachira (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-21-tachira.m3u8
+#EXTINF:-1 tvg-id="CanalCdelZulia.ve@HD" tvg-logo="https://i.imgur.com/ew44KOZ.png" http-referrer="https://canalc.vercel.app" group-title="Venezuela",Canal C del Zulia (1080p)
+#EXTVLCOPT:http-referrer=https://canalc.vercel.app
+https://echo-tv.mehmetbahar196842.workers.dev/canal-c-del-zulia.m3u8
+#EXTINF:-1 tvg-id="CanalDiplomatico.ve@SD" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png" group-title="Venezuela",Canal Diplomatico
+https://echo-tv.mehmetbahar196842.workers.dev/canal-diplomatico.m3u8
+#EXTINF:-1 tvg-id="CanalI.ve@SD" tvg-logo="https://i.imgur.com/vKfOavW.png" group-title="Venezuela",Canal I (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-i.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@NorthAtlantic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Venezuela",Cartoon Network Latin America North Atlantic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-latin-america-north-atlantic.m3u8
+#EXTINF:-1 tvg-id="CatatumboTV.ve@SD" tvg-logo="https://i.imgur.com/LBI2la0.png" group-title="Venezuela",Catatumbo TV (406p)
+https://echo-tv.mehmetbahar196842.workers.dev/catatumbo-tv.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Venezuela",Cinecanal (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cinecanal.m3u8
+#EXTINF:-1 tvg-id="Colombeia.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png" group-title="Venezuela",Colombeia (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/colombeia.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Venezuela",Comedy Central Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-latin-america.m3u8
+#EXTINF:-1 tvg-id="ConexionTV.ve@HD" tvg-logo="https://intervenhosting.net/roku/conexiontv/conexiontv1.png" group-title="Venezuela",Conexion TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/conexion-tv.m3u8
+#EXTINF:-1 tvg-id="DiasporaTV.pe@SD" tvg-logo="https://i.imgur.com/lppmyxD.png" group-title="Venezuela",Diaspora TV
+https://echo-tv.mehmetbahar196842.workers.dev/diaspora-tv.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Venezuela",Disney Channel Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Venezuela",Disney Channel Latin America Center (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america-center.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@NorthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Venezuela",Disney Jr. Latin America North HD (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-north-hd.m3u8
-#EXTINF:-1 tvg-id="Space.ar@Alternate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Venezuela",Space Alternate (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/space-alternate.m3u8
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Venezuela",ESPN 5 Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/espn-5-latin-america.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@NorthAtlantic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Venezuela",Cartoon Network Latin America North Atlantic (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-latin-america-north-atlantic.m3u8
-#EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Venezuela",Cinecanal (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cinecanal.m3u8
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Venezuela",Comedy Central Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-latin-america.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Venezuela",Disney Jr. Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america.m3u8
-#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" group-title="Venezuela",ESPN 7 Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/espn-7-latin-america.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@NorthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Venezuela",Disney Jr. Latin America North HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-north-hd.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Venezuela",E! Latin America Andes (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/e-latin-america-andes.m3u8
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Venezuela",ESPN 3 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-3-latin-america.m3u8
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Venezuela",ESPN 4 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-4-latin-america.m3u8
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Venezuela",ESPN 5 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-5-latin-america.m3u8
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Venezuela",ESPN 6 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-6-latin-america.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Venezuela",ESPN Latin America Colombia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/espn-latin-america-colombia.m3u8
+#EXTINF:-1 tvg-id="EXCTV.ve@SD" tvg-logo="https://i.imgur.com/Znd1Ml9.png" group-title="Venezuela",EXC TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/exc-tv.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Venezuela",Food Network Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/food-network-latin-america.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Venezuela",FX Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fx-latin-america.m3u8
+#EXTINF:-1 tvg-id="GlobalTV.ve@SD" tvg-logo="https://imgur.com/hzM9D9L.jpg" group-title="Venezuela",GlobalTV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/globaltv.m3u8
+#EXTINF:-1 tvg-id="Globovision.ve@SD" tvg-logo="https://i.imgur.com/v6nRdxQ.png" group-title="Venezuela",Globovision (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/globovision.m3u8
+#EXTINF:-1 tvg-id="GrandeTV.ve@SD" tvg-logo="https://i.imgur.com/jxCirrP.png" group-title="Venezuela",Grande TV
+https://echo-tv.mehmetbahar196842.workers.dev/grande-tv.m3u8
+#EXTINF:-1 tvg-id="GuaroTV.ve@SD" tvg-logo="https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg" group-title="Venezuela",Guaro TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/guaro-tv.m3u8
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Venezuela",HGTV Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/hgtv-latin-america.m3u8
+#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/i0Qexxd.png" group-title="Venezuela",Hola! TV Latin America (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/hola-tv-latin-america.m3u8
+#EXTINF:-1 tvg-id="InterTV.ve@SD" tvg-logo="https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg" group-title="Venezuela",Inter TV (Venezuela) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/inter-tv-venezuela.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Venezuela",Investigation Discovery Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/investigation-discovery-latin-america.m3u8
+#EXTINF:-1 tvg-id="IslaTV.ve@SD" tvg-logo="https://i.imgur.com/l11Ixhi.jpeg" group-title="Venezuela",Isla TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/isla-tv.m3u8
+#EXTINF:-1 tvg-id="Italianissimo.ve@SD" tvg-logo="https://i.imgur.com/JCpbUZB.png" group-title="Venezuela",Italianissimo (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/italianissimo.m3u8
+#EXTINF:-1 tvg-id="IVC.ve@Venezuela" tvg-logo="https://i.imgur.com/HyXYR2o.png" group-title="Venezuela",IVC (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/ivc.m3u8
+#EXTINF:-1 tvg-id="KandelaTV.ve@SD" tvg-logo="https://i.imgur.com/cCFxyIp.jpg" group-title="Venezuela",KandelaTV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/kandelatv.m3u8
+#EXTINF:-1 tvg-id="LaTeleTuya.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/Tele_Tuya_Logo_%282026%29.png" group-title="Venezuela",La Tele Tuya (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-tele-tuya.m3u8
+#EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve@SD" tvg-logo="https://i.imgur.com/EJf1eRt.png" group-title="Venezuela",LaPuraCrema Television (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lapuracrema-television.m3u8
+#EXTINF:-1 tvg-id="LaraenRedes.ve@SD" tvg-logo="https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg" group-title="Venezuela",Lara en Redes
+https://echo-tv.mehmetbahar196842.workers.dev/lara-en-redes.m3u8
+#EXTINF:-1 tvg-id="LatinaTV.ve@SD" tvg-logo="https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1" group-title="Venezuela",Latina TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/latina-tv.m3u8
+#EXTINF:-1 tvg-id="LGDTelevision.ve@SD" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg" group-title="Venezuela",LGD Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/lgd-television.m3u8
 #EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Venezuela",Lifetime Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/lifetime-latin-america.m3u8
+#EXTINF:-1 tvg-id="MasNetworkTelevision.ve@SD" tvg-logo="https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg" group-title="Venezuela",Mas Network Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/mas-network-television.m3u8
+#EXTINF:-1 tvg-id="MasTalk.ve@SD" tvg-logo="https://i.imgur.com/unE2LGz.jpg" group-title="Venezuela",Mas Talk (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mas-talk.m3u8
+#EXTINF:-1 tvg-id="MaximaTV.ve@SD" tvg-logo="https://i.imgur.com/HMZRVL5.jpeg" group-title="Venezuela",Maxima TV
+https://echo-tv.mehmetbahar196842.workers.dev/maxima-tv.m3u8
+#EXTINF:-1 tvg-id="MeridianoTV.ve@SD" tvg-logo="https://i.imgur.com/I6gsUqD.png" group-title="Venezuela",Meridiano TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/meridiano-tv.m3u8
+#EXTINF:-1 tvg-id="MonagasVision.ve@SD" tvg-logo="https://i.imgur.com/yfgTa2d.png" group-title="Venezuela",Monagas Vision (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/monagas-vision.m3u8
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Venezuela",MTV Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-latin-america.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Venezuela",National Geographic Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-latin-america.m3u8
 #EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Venezuela",Nickelodeon Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-latin-america.m3u8
+#EXTINF:-1 tvg-id="NortenaTv.ve@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU" group-title="Venezuela",Nortena Tv (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nortena-tv.m3u8
+#EXTINF:-1 tvg-id="OasisTelevision.ve@SD" tvg-logo="https://i.imgur.com/TEr1U90.png" group-title="Venezuela",Oasis Television (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/oasis-television.m3u8
+#EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-logo="https://i.imgur.com/usrP6T2.png" group-title="Venezuela",Onza TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/onza-tv.m3u8
+#EXTINF:-1 tvg-id="OptiradioFM.ve@SD" tvg-logo="https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png" group-title="Venezuela",Optiradio FM SD (480i) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/optiradio-fm-sd.m3u8
+#EXTINF:-1 tvg-id="OxigenoTV.ve@SD" tvg-logo="https://i.imgur.com/n3PweBQ.png" group-title="Venezuela",Oxigeno TV (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/oxigeno-tv.m3u8
+#EXTINF:-1 tvg-id="PortuguesaTelevision.ve@SD" tvg-logo="https://i.imgur.com/jHUSfGz.png" group-title="Venezuela",Portuguesa Television (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/portuguesa-television.m3u8
+#EXTINF:-1 tvg-id="ProclamacionTV.ve@SD" tvg-logo="https://i.imgur.com/8dt7awY.jpeg" group-title="Venezuela",Proclamacion TV [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/proclamacion-tv.m3u8
+#EXTINF:-1 tvg-id="PromarTV.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png" group-title="Venezuela",PromarTV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/promartv.m3u8
+#EXTINF:-1 tvg-id="ReformaTV.ve@SD" tvg-logo="https://i.imgur.com/iZMDddR.png" group-title="Venezuela",Reforma TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/reforma-tv.m3u8
+#EXTINF:-1 tvg-id="ShowVenTV.ve@SD" tvg-logo="https://i.imgur.com/AJIN8Dc.png" group-title="Venezuela",ShowVen TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/showven-tv.m3u8
+#EXTINF:-1 tvg-id="SiembraTV.ve@SD" tvg-logo="https://i.imgur.com/zRX91Xr.png" group-title="Venezuela",Siembra TV (Venezuela) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/siembra-tv-venezuela.m3u8
+#EXTINF:-1 tvg-id="SomosTV.ve@SD" tvg-logo="https://i.imgur.com/jOroeJZ.png" group-title="Venezuela",Somos TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/somos-tv.m3u8
+#EXTINF:-1 tvg-id="SportsMaxNews.ve@SD" tvg-logo="https://i.imgur.com/IjN1Nhm.png" group-title="Venezuela",SportsMax News (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sportsmax-news.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Venezuela",Star Channel Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Venezuela",Studio Universal Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/studio-universal-latin-america.m3u8
-#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Venezuela",TLC Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tlc-latin-america.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Venezuela",TNT Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america.m3u8
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="Venezuela",TNT Series Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Venezuela",Tooncast (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tooncast.m3u8
-#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" group-title="Venezuela",Universal TV Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/universal-tv-latin-america.m3u8
-#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Venezuela",USA Network Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/usa-network-latin-america.m3u8
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Venezuela",ESPN 3 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/espn-3-latin-america.m3u8
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Venezuela",ESPN 4 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/espn-4-latin-america.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Venezuela",Animal Planet Latin America HD (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/animal-planet-latin-america-hd.m3u8
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Venezuela",ESPN 6 Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/espn-6-latin-america.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Venezuela",Investigation Discovery Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/investigation-discovery-latin-america.m3u8
-#EXTINF:-1 tvg-id="AguacateTV.ve@SD" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg" group-title="Venezuela",Aguacate TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/aguacate-tv.m3u8
-#EXTINF:-1 tvg-id="AS3SportTV.ve@SD" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Venezuela",AS3 Sport TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/as3-sport-tv.m3u8
-#EXTINF:-1 tvg-id="CanalCdelZulia.ve@HD" tvg-logo="https://i.imgur.com/ew44KOZ.png" http-referrer="https://canalc.vercel.app" group-title="Venezuela",Canal C del Zulia (1080p)
-#EXTVLCOPT:http-referrer=https://canalc.vercel.app
-https://echo-tv.mehmetbahar196842.workers.dev/canal-c-del-zulia.m3u8
-#EXTINF:-1 tvg-id="CanalI.ve@SD" tvg-logo="https://i.imgur.com/vKfOavW.png" group-title="Venezuela",Canal I (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/canal-i.m3u8
-#EXTINF:-1 tvg-id="ConexionTV.ve@HD" tvg-logo="https://intervenhosting.net/roku/conexiontv/conexiontv1.png" group-title="Venezuela",Conexion TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/conexion-tv.m3u8
-#EXTINF:-1 tvg-id="InterTV.ve@SD" tvg-logo="https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg" group-title="Venezuela",Inter TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/inter-tv-venezuela.m3u8
-#EXTINF:-1 tvg-id="LatinaTV.ve@SD" tvg-logo="https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1" group-title="Venezuela",Latina TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/latina-tv.m3u8
-#EXTINF:-1 tvg-id="MasTalk.ve@SD" tvg-logo="https://i.imgur.com/unE2LGz.jpg" group-title="Venezuela",Mas Talk (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mas-talk.m3u8
-#EXTINF:-1 tvg-id="ReformaTV.ve@SD" tvg-logo="https://i.imgur.com/iZMDddR.png" group-title="Venezuela",Reforma TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/reforma-tv.m3u8
-#EXTINF:-1 tvg-id="SportsMaxNews.ve@SD" tvg-logo="https://i.imgur.com/IjN1Nhm.png" group-title="Venezuela",SportsMax News (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sportsmax-news.m3u8
+#EXTINF:-1 tvg-id="SunChannel.ve@SD" tvg-logo="https://i.imgur.com/B26qL3e.png" group-title="Venezuela",Sun Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/sun-channel.m3u8
+#EXTINF:-1 tvg-id="TAMTV.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png" group-title="Venezuela",TAM TV
+https://echo-tv.mehmetbahar196842.workers.dev/tam-tv.m3u8
+#EXTINF:-1 tvg-id="TeleAragua.ve@SD" tvg-logo="https://i.imgur.com/jPzcb2S.png" group-title="Venezuela",TeleAragua (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/telearagua.m3u8
+#EXTINF:-1 tvg-id="Telebocono.ve@SD" tvg-logo="https://i.imgur.com/YDE4Jsi.jpg" group-title="Venezuela",Telebocono (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telebocono.m3u8
+#EXTINF:-1 tvg-id="Telecentro.ve@SD" tvg-logo="https://i.imgur.com/QtRNfaj.png" group-title="Venezuela",Telecentro (Venezuela) (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/telecentro-venezuela.m3u8
+#EXTINF:-1 tvg-id="Teleguarico.ve@SD" tvg-logo="https://i.imgur.com/omZQfq0.jpeg" http-referrer="https://teleguarico.com/" group-title="Venezuela",Teleguarico (1280p)
+#EXTVLCOPT:http-referrer=https://teleguarico.com/
+https://echo-tv.mehmetbahar196842.workers.dev/teleguarico.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@SD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="Venezuela",Telesur (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/telesur.m3u8
+#EXTINF:-1 tvg-id="Telesur.ve@English" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="Venezuela",Telesur English (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/telesur-english.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@EnglishHD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="Venezuela",Telesur English HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/telesur-english-hd.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@HD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="Venezuela",Telesur HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/telesur-hd.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png" group-title="Venezuela",Televen (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/televen.m3u8
+#EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-logo="https://i.imgur.com/wFC6Xxq.png" group-title="Venezuela",Televisora de Oriente (406p)
+https://echo-tv.mehmetbahar196842.workers.dev/televisora-de-oriente.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Venezuela",TLC Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tlc-latin-america.m3u8
+#EXTINF:-1 tvg-id="TNORadio.ve@SD" tvg-logo="https://i.ibb.co/0rYsbRk/Logo-TNO-2021-white.png" group-title="Venezuela",TNO Radio (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tno-radio.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Venezuela",TNT Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america.m3u8
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="Venezuela",TNT Series Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america.m3u8
+#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Venezuela",Tooncast (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tooncast.m3u8
+#EXTINF:-1 tvg-id="TorococoTV.ve@SD" tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png" group-title="Venezuela",Torococo TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/torococo-tv.m3u8
+#EXTINF:-1 tvg-id="TRT.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="Venezuela",TRT (Venezuela) (410p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/trt-venezuela.m3u8
+#EXTINF:-1 tvg-id="TuTV.ve@SD" tvg-logo="https://i.imgur.com/OBEmXQF.png" group-title="Venezuela",Tu TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tu-tv.m3u8
+#EXTINF:-1 tvg-id="TVAndes.ve@SD" tvg-logo="https://i.ibb.co/c1YHQ8K/tvandes.png" group-title="Venezuela",TV Andes (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tv-andes.m3u8
+#EXTINF:-1 tvg-id="TVFamilia.ve@SD" tvg-logo="https://i.imgur.com/A3bU5e7.png" group-title="Venezuela",TV Familia (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-familia.m3u8
+#EXTINF:-1 tvg-id="TVFANB.ve@SD" tvg-logo="https://i.imgur.com/yaEyv29.png" group-title="Venezuela",TV FANB (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-fanb.m3u8
 #EXTINF:-1 tvg-id="TVOasisMonay.ve@SD" tvg-logo="https://i.imgur.com/hwd7osJ.jpeg" group-title="Venezuela",TV Oasis Monay (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-oasis-monay.m3u8
 #EXTINF:-1 tvg-id="TVes.ve@SD" tvg-logo="https://i.imgur.com/QX5DVUB.png" group-title="Venezuela",TVes (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tves.m3u8
 #EXTINF:-1 tvg-id="TVMparati.ve@SD" tvg-logo="https://intervenhosting.net/imagenes/tvmparati.jpg" group-title="Venezuela",TVM para ti (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tvm-para-ti.m3u8
-#EXTINF:-1 tvg-id="WataVision.ve@SD" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg" group-title="Venezuela",Wata Vision (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/wata-vision.m3u8
-#EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-logo="https://i.imgur.com/usrP6T2.png" group-title="Venezuela",Onza TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/onza-tv.m3u8
-#EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve@SD" tvg-logo="https://i.imgur.com/EJf1eRt.png" group-title="Venezuela",LaPuraCrema Television (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/lapuracrema-television.m3u8
-#EXTINF:-1 tvg-id="NortenaTv.ve@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU" group-title="Venezuela",Nortena Tv (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/nortena-tv.m3u8
-#EXTINF:-1 tvg-id="VenezolanadeTelevision.ve@SD" tvg-logo="https://i.imgur.com/FeRTDqz.png" group-title="Venezuela",Venezolana de Television (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/venezolana-de-television.m3u8
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/i0Qexxd.png" group-title="Venezuela",Hola! TV Latin America (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/hola-tv-latin-america.m3u8
-#EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Venezuela",E! Latin America Andes (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/e-latin-america-andes.m3u8
-#EXTINF:-1 tvg-id="AlcanceTV.ve@SD" tvg-logo="https://i.imgur.com/veeuqS1.png" group-title="Venezuela",Alcance TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/alcance-tv-venezuela.m3u8
-#EXTINF:-1 tvg-id="ANTV.ve@SD" tvg-logo="https://i.imgur.com/Qm88HT0.png" group-title="Venezuela",ANTV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/antv-venezuela.m3u8
-#EXTINF:-1 tvg-id="BTATV.ve@SD" tvg-logo="https://i.imgur.com/vygOosC.png" group-title="Venezuela",BTA TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/bta-tv.m3u8
-#EXTINF:-1 tvg-id="Globovision.ve@SD" tvg-logo="https://i.imgur.com/v6nRdxQ.png" group-title="Venezuela",Globovision (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/globovision.m3u8
-#EXTINF:-1 tvg-id="GuaroTV.ve@SD" tvg-logo="https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg" group-title="Venezuela",Guaro TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/guaro-tv.m3u8
-#EXTINF:-1 tvg-id="LGDTelevision.ve@SD" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg" group-title="Venezuela",LGD Television (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/lgd-television.m3u8
-#EXTINF:-1 tvg-id="ShowVenTV.ve@SD" tvg-logo="https://i.imgur.com/AJIN8Dc.png" group-title="Venezuela",ShowVen TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/showven-tv.m3u8
-#EXTINF:-1 tvg-id="SunChannel.ve@SD" tvg-logo="https://i.imgur.com/B26qL3e.png" group-title="Venezuela",Sun Channel (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/sun-channel.m3u8
-#EXTINF:-1 tvg-id="TNORadio.ve@SD" tvg-logo="https://i.ibb.co/0rYsbRk/Logo-TNO-2021-white.png" group-title="Venezuela",TNO Radio (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tno-radio.m3u8
-#EXTINF:-1 tvg-id="TuTV.ve@SD" tvg-logo="https://i.imgur.com/OBEmXQF.png" group-title="Venezuela",Tu TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tu-tv.m3u8
-#EXTINF:-1 tvg-id="TVFamilia.ve@SD" tvg-logo="https://i.imgur.com/A3bU5e7.png" group-title="Venezuela",TV Familia (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-familia.m3u8
-#EXTINF:-1 tvg-id="TVS.ve@SD" tvg-logo="https://i.imgur.com/J8ztiAN.png" group-title="Venezuela",TVS (720p)
+#EXTINF:-1 tvg-id="TVS.ve@SD" tvg-logo="https://i.imgur.com/J8ztiAN.png" group-title="Venezuela",TVS (Venezuela) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tvs-venezuela.m3u8
 #EXTINF:-1 tvg-id="UN24.ve@SD" tvg-logo="https://i.imgur.com/nGJlulj.png" http-referrer="https://un24.tv/" group-title="Venezuela",UN24 (720p)
 #EXTVLCOPT:http-referrer=https://un24.tv/
 https://echo-tv.mehmetbahar196842.workers.dev/un24.m3u8
 #EXTINF:-1 tvg-id="UniTV.ve@SD" tvg-logo="https://i.imgur.com/KLGeznX.png" group-title="Venezuela",UniTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/unitv.m3u8
-#EXTINF:-1 tvg-id="VePlus.ve@Venezuela" tvg-logo="https://i.imgur.com/uc3zqcP.png" group-title="Venezuela",Ve Plus (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ve-plus.m3u8
-#EXTINF:-1 tvg-id="VenevisionInternacional.ve@SD" tvg-logo="https://i.imgur.com/vtGED07.jpg" group-title="Venezuela",Venevision Internacional (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/venevision-internacional.m3u8
-#EXTINF:-1 tvg-id="MasNetworkTelevision.ve@SD" tvg-logo="https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg" group-title="Venezuela",Mas Network Television (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/mas-network-television.m3u8
-#EXTINF:-1 tvg-id="Colombeia.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png" group-title="Venezuela",Colombeia (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/colombeia.m3u8
-#EXTINF:-1 tvg-id="LaTeleTuya.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/Tele_Tuya_Logo_%282026%29.png" group-title="Venezuela",La Tele Tuya (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/la-tele-tuya.m3u8
-#EXTINF:-1 tvg-id="MeridianoTV.ve@SD" tvg-logo="https://i.imgur.com/I6gsUqD.png" group-title="Venezuela",Meridiano TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/meridiano-tv.m3u8
-#EXTINF:-1 tvg-id="PromarTV.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png" group-title="Venezuela",PromarTV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/promartv.m3u8
-#EXTINF:-1 tvg-id="TVFANB.ve@SD" tvg-logo="https://i.imgur.com/yaEyv29.png" group-title="Venezuela",TV FANB (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-fanb.m3u8
-#EXTINF:-1 tvg-id="Venevision.ve@SD" tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="Venezuela",Venevision (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/venevision.m3u8
-#EXTINF:-1 tvg-id="Vive.ve@SD" tvg-logo="https://i.imgur.com/VEYhkDq.png" group-title="Venezuela",Vive (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/vive.m3u8
-#EXTINF:-1 tvg-id="123TV.ve@SD" tvg-logo="https://i.imgur.com/xXGeZms.png" group-title="Venezuela",123TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/123tv.m3u8
-#EXTINF:-1 tvg-id="IslaTV.ve@SD" tvg-logo="https://i.imgur.com/l11Ixhi.jpeg" group-title="Venezuela",Isla TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/isla-tv.m3u8
-#EXTINF:-1 tvg-id="IVC.ve@Venezuela" tvg-logo="https://i.imgur.com/HyXYR2o.png" group-title="Venezuela",IVC (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/ivc.m3u8
-#EXTINF:-1 tvg-id="KandelaTV.ve@SD" tvg-logo="https://i.imgur.com/cCFxyIp.jpg" group-title="Venezuela",KandelaTV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/kandelatv.m3u8
-#EXTINF:-1 tvg-id="TeleAragua.ve@SD" tvg-logo="https://i.imgur.com/jPzcb2S.png" group-title="Venezuela",TeleAragua (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/telearagua.m3u8
-#EXTINF:-1 tvg-id="Telesur.ve@English" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="Venezuela",Telesur English (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/telesur-english.m3u8
-#EXTINF:-1 tvg-id="VepacoTV.ve@SD" tvg-logo="https://i.imgur.com/0bqJksL.png" group-title="Venezuela",Vepaco TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/vepaco-tv.m3u8
-#EXTINF:-1 tvg-id="CatatumboTV.ve@SD" tvg-logo="https://i.imgur.com/LBI2la0.png" group-title="Venezuela",Catatumbo TV (406p)
-https://echo-tv.mehmetbahar196842.workers.dev/catatumbo-tv.m3u8
-#EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-logo="https://i.imgur.com/wFC6Xxq.png" group-title="Venezuela",Televisora de Oriente (406p)
-https://echo-tv.mehmetbahar196842.workers.dev/televisora-de-oriente.m3u8
-#EXTINF:-1 tvg-id="Canal21Tachira.ve@SD" tvg-logo="https://i.imgur.com/7Tb7CF4.jpg" group-title="Venezuela",Canal 21 Tachira (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/canal-21-tachira.m3u8
-#EXTINF:-1 tvg-id="DiasporaTV.pe@SD" tvg-logo="https://i.imgur.com/lppmyxD.png" group-title="Venezuela",Diaspora TV
-https://echo-tv.mehmetbahar196842.workers.dev/diaspora-tv.m3u8
-#EXTINF:-1 tvg-id="CanalDiplomatico.ve@SD" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png" group-title="Venezuela",Canal Diplomatico
-https://echo-tv.mehmetbahar196842.workers.dev/canal-diplomatico.m3u8
-#EXTINF:-1 tvg-id="GrandeTV.ve@SD" tvg-logo="https://i.imgur.com/jxCirrP.png" group-title="Venezuela",Grande TV
-https://echo-tv.mehmetbahar196842.workers.dev/grande-tv.m3u8
-#EXTINF:-1 tvg-id="LaraenRedes.ve@SD" tvg-logo="https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg" group-title="Venezuela",Lara en Redes
-https://echo-tv.mehmetbahar196842.workers.dev/lara-en-redes.m3u8
-#EXTINF:-1 tvg-id="MaximaTV.ve@SD" tvg-logo="https://i.imgur.com/HMZRVL5.jpeg" group-title="Venezuela",Maxima TV
-https://echo-tv.mehmetbahar196842.workers.dev/maxima-tv.m3u8
-#EXTINF:-1 tvg-id="TAMTV.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png" group-title="Venezuela",TAM TV
-https://echo-tv.mehmetbahar196842.workers.dev/tam-tv.m3u8
-#EXTINF:-1 tvg-id="BarinasTV.ve@SD" tvg-logo="https://i.ibb.co/D7bLHGB/1575-Barinas-TV.png" group-title="Venezuela",Barinas TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/barinas-tv.m3u8
-#EXTINF:-1 tvg-id="EXCTV.ve@SD" tvg-logo="https://i.imgur.com/Znd1Ml9.png" group-title="Venezuela",EXC TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/exc-tv.m3u8
-#EXTINF:-1 tvg-id="MonagasVision.ve@SD" tvg-logo="https://i.imgur.com/yfgTa2d.png" group-title="Venezuela",Monagas Vision (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/monagas-vision.m3u8
-#EXTINF:-1 tvg-id="OasisTelevision.ve@SD" tvg-logo="https://i.imgur.com/TEr1U90.png" group-title="Venezuela",Oasis Television (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/oasis-television.m3u8
-#EXTINF:-1 tvg-id="SiembraTV.ve@SD" tvg-logo="https://i.imgur.com/zRX91Xr.png" group-title="Venezuela",Siembra TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/siembra-tv-venezuela.m3u8
-#EXTINF:-1 tvg-id="SomosTV.ve@SD" tvg-logo="https://i.imgur.com/jOroeJZ.png" group-title="Venezuela",Somos TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/somos-tv.m3u8
-#EXTINF:-1 tvg-id="Telebocono.ve@SD" tvg-logo="https://i.imgur.com/YDE4Jsi.jpg" group-title="Venezuela",Telebocono (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/telebocono.m3u8
-#EXTINF:-1 tvg-id="TorococoTV.ve@SD" tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png" group-title="Venezuela",Torococo TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/torococo-tv.m3u8
-#EXTINF:-1 tvg-id="TVAndes.ve@SD" tvg-logo="https://i.ibb.co/c1YHQ8K/tvandes.png" group-title="Venezuela",TV Andes (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tv-andes.m3u8
-#EXTINF:-1 tvg-id="GlobalTV.ve@SD" tvg-logo="https://imgur.com/hzM9D9L.jpg" group-title="Venezuela",GlobalTV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/globaltv.m3u8
-#EXTINF:-1 tvg-id="PortuguesaTelevision.ve@SD" tvg-logo="https://i.imgur.com/jHUSfGz.png" group-title="Venezuela",Portuguesa Television (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/portuguesa-television.m3u8
-#EXTINF:-1 tvg-id="Telecentro.ve@SD" tvg-logo="https://i.imgur.com/QtRNfaj.png" group-title="Venezuela",Telecentro (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/telecentro-venezuela.m3u8
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" group-title="Venezuela",Universal TV Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/universal-tv-latin-america.m3u8
+#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Venezuela",USA Network Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/usa-network-latin-america.m3u8
 #EXTINF:-1 tvg-id="ValeTV.ve@SD" tvg-logo="https://i.imgur.com/NMI2Wed.png" group-title="Venezuela",Vale TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/vale-tv.m3u8
-#EXTINF:-1 tvg-id="OptiradioFM.ve@SD" tvg-logo="https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png" group-title="Venezuela",Optiradio FM SD (480i) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/optiradio-fm-sd.m3u8
-#EXTINF:-1 tvg-id="AudazTV.ve@SD" tvg-logo="https://i.imgur.com/QtCgtZq.jpg" group-title="Venezuela",Audaz TV (432p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/audaz-tv.m3u8
-#EXTINF:-1 tvg-id="TRT.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="Venezuela",TRT (410p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/trt-venezuela.m3u8
-#EXTINF:-1 tvg-id="AnzoateguiTV.ve@SD" tvg-logo="https://i.imgur.com/SLqrEOz.png" group-title="Venezuela",Anzoategui TV (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/anzoategui-tv.m3u8
-#EXTINF:-1 tvg-id="Italianissimo.ve@SD" tvg-logo="https://i.imgur.com/JCpbUZB.png" group-title="Venezuela",Italianissimo (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/italianissimo.m3u8
-#EXTINF:-1 tvg-id="OxigenoTV.ve@SD" tvg-logo="https://i.imgur.com/n3PweBQ.png" group-title="Venezuela",Oxigeno TV (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/oxigeno-tv.m3u8
-#EXTINF:-1 tvg-id="ProclamacionTV.ve@SD" tvg-logo="https://i.imgur.com/8dt7awY.jpeg" group-title="Venezuela",Proclamacion TV [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/proclamacion-tv.m3u8
+#EXTINF:-1 tvg-id="VePlus.ve@Venezuela" tvg-logo="https://i.imgur.com/uc3zqcP.png" group-title="Venezuela",Ve Plus (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ve-plus.m3u8
+#EXTINF:-1 tvg-id="Venevision.ve@SD" tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="Venezuela",Venevision (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/venevision.m3u8
+#EXTINF:-1 tvg-id="VenevisionInternacional.ve@SD" tvg-logo="https://i.imgur.com/vtGED07.jpg" group-title="Venezuela",Venevision Internacional (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/venevision-internacional.m3u8
+#EXTINF:-1 tvg-id="VenezolanadeTelevision.ve@SD" tvg-logo="https://i.imgur.com/FeRTDqz.png" group-title="Venezuela",Venezolana de Television (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/venezolana-de-television.m3u8
+#EXTINF:-1 tvg-id="VepacoTV.ve@SD" tvg-logo="https://i.imgur.com/0bqJksL.png" group-title="Venezuela",Vepaco TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/vepaco-tv.m3u8
+#EXTINF:-1 tvg-id="Vive.ve@SD" tvg-logo="https://i.imgur.com/VEYhkDq.png" group-title="Venezuela",Vive (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/vive.m3u8
+#EXTINF:-1 tvg-id="WataVision.ve@SD" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg" group-title="Venezuela",Wata Vision (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/wata-vision.m3u8

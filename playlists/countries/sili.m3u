@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Chile",Disney Channel Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Chile",Disney Jr. Latin America South (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-south.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@SouthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Chile",Disney Jr. Latin America South HD (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-south-hd.m3u8
-#EXTINF:-1 tvg-id="Space.ar@Alternate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Chile",Space Alternate (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/space-alternate.m3u8
 #EXTINF:-1 tvg-id="13C.cl@SD" tvg-logo="https://i.imgur.com/Zfe2f5j.png" group-title="Chile",13C (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/13c.m3u8
 #EXTINF:-1 tvg-id="13Festival.cl@SD" tvg-logo="https://i.imgur.com/Ymk6j5o.png" group-title="Chile",13 Festival (1080p)
@@ -17,205 +9,92 @@ https://echo-tv.mehmetbahar196842.workers.dev/13-humor.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/13-kids.m3u8
 #EXTINF:-1 tvg-id="13Realities.cl@SD" tvg-logo="https://i.imgur.com/m0SuwMU.png" group-title="Chile",13 Realities (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/13-realities.m3u8
-#EXTINF:-1 tvg-id="AgriculturaTV.cl@SD" tvg-logo="https://i.imgur.com/sxrYc3Q.png" group-title="Chile",Agricultura TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/agricultura-tv.m3u8
-#EXTINF:-1 tvg-id="AntofagastaTV.cl@SD" tvg-logo="https://i.imgur.com/XIQr0fs.png" group-title="Chile",Antofagasta TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/antofagasta-tv.m3u8
-#EXTINF:-1 tvg-id="BioBioTV.cl@SD" tvg-logo="https://i.imgur.com/lhglEUP.png" group-title="Chile",Bio Bio TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/bio-bio-tv.m3u8
-#EXTINF:-1 tvg-id="Canal1Nuble.cl@SD" tvg-logo="https://i.imgur.com/PGSixH5.png" group-title="Chile",Canal 1 Nuble (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/canal-1-nuble.m3u8
-#EXTINF:-1 tvg-id="Canal13.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" group-title="Chile",Canal 13 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/canal-13-chile.m3u8
-#EXTINF:-1 tvg-id="ChileVision.cl@SD" tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVision (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/chilevision.m3u8
-#EXTINF:-1 tvg-id="DCHTV.cl@SD" tvg-logo="https://i.imgur.com/65Xk6oI.png" group-title="Chile",DCH TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/dch-tv.m3u8
-#EXTINF:-1 tvg-id="El3deConce.cl@SD" tvg-logo="https://i.imgur.com/KvsrWyE.png" group-title="Chile",El 3 de Conce (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/el-3-de-conce.m3u8
-#EXTINF:-1 tvg-id="EnfoqueDigitalTV.cl@SD" tvg-logo="https://i.imgur.com/GaJzjt5.png" group-title="Chile",Enfoque Digital TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/enfoque-digital-tv.m3u8
-#EXTINF:-1 tvg-id="FortalezaTV.cl@SD" tvg-logo="https://i.imgur.com/BJpop5n.png" group-title="Chile",Fortaleza TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/fortaleza-tv.m3u8
-#EXTINF:-1 tvg-id="Girovisual.cl@SD" tvg-logo="https://i.imgur.com/BYBMuhf.png" group-title="Chile",Girovisual (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/girovisual.m3u8
-#EXTINF:-1 tvg-id="IquiqueTV.cl@SD" tvg-logo="https://i.imgur.com/ZpXXLox.png" group-title="Chile",Iquique TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/iquique-tv.m3u8
-#EXTINF:-1 tvg-id="ISATV.cl@SD" tvg-logo="https://i.imgur.com/24qGdyn.jpeg" group-title="Chile",ISA TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/isa-tv.m3u8
-#EXTINF:-1 tvg-id="IslitaTV.cl@SD" tvg-logo="https://i.imgur.com/YGLbCeC.png" group-title="Chile",Islita TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/islita-tv.m3u8
-#EXTINF:-1 tvg-id="LaGranjaTV.cl@SD" tvg-logo="https://i.imgur.com/90luGab.png" group-title="Chile",La Granja TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/la-granja-tv.m3u8
-#EXTINF:-1 tvg-id="LaMetroTV.cl@SD" tvg-logo="https://i.imgur.com/0aoI5Zd.jpeg" group-title="Chile",La Metro TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/la-metro-tv.m3u8
-#EXTINF:-1 tvg-id="LaNuestra.cl@SD" tvg-logo="https://i.imgur.com/WExojSG.png" group-title="Chile",La Nuestra (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/la-nuestra.m3u8
-#EXTINF:-1 tvg-id="MarayTV.cl@SD" tvg-logo="https://i.imgur.com/YinMA8c.png" group-title="Chile",Maray TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/maray-tv.m3u8
-#EXTINF:-1 tvg-id="MasRadioTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png" group-title="Chile",Mas Radio TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mas-radio-tv.m3u8
-#EXTINF:-1 tvg-id="Mega.cl@SD" tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile",Mega (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mega-chile.m3u8
-#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-logo="https://i.imgur.com/c1ME00r.png" group-title="Chile",Mega 2 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mega-2.m3u8
-#EXTINF:-1 tvg-id="MegaFiccion.cl@SD" tvg-logo="https://i.imgur.com/aQdhJie.png" group-title="Chile",Mega Ficcion (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mega-ficcion.m3u8
-#EXTINF:-1 tvg-id="MeganoticiasAhora.cl@SD" tvg-logo="https://i.imgur.com/JCVEqTc.png" group-title="Chile",Meganoticias Ahora (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/meganoticias-ahora.m3u8
-#EXTINF:-1 tvg-id="MiRadioTV.cl@SD" tvg-logo="https://i.imgur.com/XEpLWJw.png" group-title="Chile",Mi Radio TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mi-radio-tv.m3u8
-#EXTINF:-1 tvg-id="NCTV.cl@SD" tvg-logo="https://i.imgur.com/oo5vDBv.png" group-title="Chile",NCTV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/nctv.m3u8
-#EXTINF:-1 tvg-id="NuevoTiempoTV.cl@SD" tvg-logo="https://i.imgur.com/eCPzibM.png" group-title="Chile",Nuevo Tiempo TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/nuevo-tiempo-tv.m3u8
-#EXTINF:-1 tvg-id="OliTV.cl@SD" tvg-logo="https://i.imgur.com/2emMRvf.jpeg" group-title="Chile",Oli TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/oli-tv-chile.m3u8
-#EXTINF:-1 tvg-id="OsornoTV.cl@SD" tvg-logo="https://i.imgur.com/0ELjva6.png" group-title="Chile",Osorno TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/osorno-tv.m3u8
-#EXTINF:-1 tvg-id="PalMundoFM.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1803_PalMundo_FM.png" group-title="Chile",PalMundo FM (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/palmundo-fm.m3u8
-#EXTINF:-1 tvg-id="Pauta.cl@SD" tvg-logo="https://i.imgur.com/UAKLJAt.png" group-title="Chile",Pauta (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/pauta.m3u8
-#EXTINF:-1 tvg-id="PichilemuTV.cl@SD" tvg-logo="https://i.imgur.com/eaJVCwM.png" group-title="Chile",Pichilemu TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/pichilemu-tv.m3u8
-#EXTINF:-1 tvg-id="PolarTV.cl@SD" tvg-logo="https://i.imgur.com/4exfvPt.png" group-title="Chile",Polar TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/polar-tv-chile.m3u8
-#EXTINF:-1 tvg-id="PuconTV.cl@SD" tvg-logo="https://i.imgur.com/nO4cV3E.png" group-title="Chile",Pucon TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/pucon-tv.m3u8
-#EXTINF:-1 tvg-id="RadioBohemiaTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1776_Radio_Bohemia_TV.png" group-title="Chile",Radio Bohemia TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/radio-bohemia-tv.m3u8
-#EXTINF:-1 tvg-id="RewindTV.cl@SD" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="Chile",Rewind TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/rewind-tv.m3u8
-#EXTINF:-1 tvg-id="RTCTelevision.cl@SD" tvg-logo="https://i.imgur.com/w91IBj7.png" group-title="Chile",RTC Television (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/rtc-television.m3u8
-#EXTINF:-1 tvg-id="RTVNuble.cl@SD" tvg-logo="https://i.imgur.com/BDKgDZG.png" group-title="Chile",RTV Nuble (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/rtv-nuble.m3u8
-#EXTINF:-1 tvg-id="SensacionCosta.cl@SD" tvg-logo="https://i.imgur.com/oYQoWAB.png" group-title="Chile",Sensacion Costa (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sensacion-costa.m3u8
-#EXTINF:-1 tvg-id="Sextavision.cl@SD" tvg-logo="https://i.imgur.com/mwUZBU9.png" group-title="Chile",Sextavision (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sextavision.m3u8
-#EXTINF:-1 tvg-id="T13EnVivo.cl@SD" tvg-logo="https://i.imgur.com/2Vlkl2x.png" group-title="Chile",T13 En Vivo (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/t13-en-vivo.m3u8
-#EXTINF:-1 tvg-id="Televida.cl@SD" tvg-logo="https://i.imgur.com/bmNA8hq.png" group-title="Chile",Televida (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/televida-chile.m3u8
-#EXTINF:-1 tvg-id="Tevex.cl@SD" tvg-logo="https://i.imgur.com/FnInQRd.png" group-title="Chile",Tevex (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tevex.m3u8
-#EXTINF:-1 tvg-id="TVUCT.cl@SD" tvg-logo="https://i.imgur.com/tpI0WQH.png" group-title="Chile",TV UCT (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-uct.m3u8
-#EXTINF:-1 tvg-id="TVPlus.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TV%2B_%282018%29.png/960px-TV%2B_%282018%29.png" group-title="Chile",TV+ (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-2.m3u8
-#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile",TVN (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tvn-chile.m3u8
-#EXTINF:-1 tvg-id="TVU.cl@SD" tvg-logo="https://i.ibb.co/5vFMTxt/Logo-tvu.png" group-title="Chile",TVU (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tvu.m3u8
-#EXTINF:-1 tvg-id="UniregionTV.cl@SD" tvg-logo="https://i.imgur.com/VEO6aos.png" group-title="Chile",Uniregion TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/uniregion-tv.m3u8
-#EXTINF:-1 tvg-id="UTalcaTV.cl@SD" tvg-logo="https://i.imgur.com/2AK61FQ.png" group-title="Chile",UTalca TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/utalca-tv.m3u8
-#EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="Chile",V Classic TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/v-classic-tv.m3u8
-#EXTINF:-1 tvg-id="VisionPlusTV.cl@SD" tvg-logo="https://i.imgur.com/mpNcG5F.png" http-referrer="https://visionplustv.cl/" group-title="Chile",Vision Plus TV (1080i)
-#EXTVLCOPT:http-referrer=https://visionplustv.cl/
-https://echo-tv.mehmetbahar196842.workers.dev/vision-plus-tv.m3u8
-#EXTINF:-1 tvg-id="TVChile.cl@SD" tvg-logo="https://i.imgur.com/oYFto0V.png" group-title="Chile",TV Chile (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-chile.m3u8
-#EXTINF:-1 tvg-id="24Horas.cl@SD" tvg-logo="https://i.imgur.com/CEE9zPe.png" group-title="Chile",24 Horas (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/24-horas-chile.m3u8
-#EXTINF:-1 tvg-id="LaRed.cl@SD" tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Chile",La Red (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/la-red.m3u8
-#EXTINF:-1 tvg-id="CiudadanoRadio.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1655_Ciudadano_Radio.png" group-title="Chile",Ciudadano Radio (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/ciudadano-radio.m3u8
-#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Chile",Cinecanal Pacific (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cinecanal-pacific.m3u8
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Chile",Comedy Central Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-latin-america.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Chile",Discovery Kids Latin America Chile (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/discovery-kids-latin-america-chile.m3u8
-#EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Chile",DSports (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/dsports.m3u8
-#EXTINF:-1 tvg-id="ELatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Chile",E! Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/e-latin-america.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Chile",Food Network Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/food-network-latin-america.m3u8
-#EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Chile",HGTV Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/hgtv-latin-america.m3u8
-#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Chile",Lifetime Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/lifetime-latin-america.m3u8
-#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Chile",MTV Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mtv-latin-america.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Chile",National Geographic Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-latin-america.m3u8
-#EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Chile",Nick Jr. Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-latin-america.m3u8
-#EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Chile",Nickelodeon Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-latin-america.m3u8
-#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Chile",TCM Latin America Chile (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tcm-latin-america-chile.m3u8
-#EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="Chile",Telemundo Internacional (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/telemundo-internacional.m3u8
-#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Chile",TLC Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tlc-latin-america.m3u8
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="Chile",TNT Series Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Chile",Tooncast (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tooncast.m3u8
-#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Chile",USA Network Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/usa-network-latin-america.m3u8
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Chile",ESPN 3 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/espn-3-latin-america.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Chile",Animal Planet Latin America HD (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/animal-planet-latin-america-hd.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Chile",TNT Latin America Pacific (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america-pacific.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Chile",Cartoon Network Latin America South Pacific (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-latin-america-south-pacific.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Chile",Investigation Discovery Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/investigation-discovery-latin-america.m3u8
-#EXTINF:-1 tvg-id="TVShowFortaleza.br@SD" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" group-title="Chile",TV Show Fortaleza (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-show-fortaleza.m3u8
 #EXTINF:-1 tvg-id="13T.cl@SD" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="Chile",13T (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/13t.m3u8
 #EXTINF:-1 tvg-id="151BPB.cl@SD" tvg-logo="https://i.imgur.com/hyxkJYV.png" group-title="Chile",15.1 BPB (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/15-1-bpb.m3u8
+#EXTINF:-1 tvg-id="24Horas.cl@SD" tvg-logo="https://i.imgur.com/CEE9zPe.png" group-title="Chile",24 Horas (Chile) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/24-horas-chile.m3u8
 #EXTINF:-1 tvg-id="ADATV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1638_ADA_TV.png" group-title="Chile",ADA TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ada-tv.m3u8
 #EXTINF:-1 tvg-id="ADNTV.cl@SD" tvg-logo="https://i.imgur.com/AVfTwNw.png" group-title="Chile",ADN TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/adn-tv.m3u8
+#EXTINF:-1 tvg-id="AERadioTV.cl@SD" tvg-logo="https://i.imgur.com/425dj2i.jpeg" group-title="Chile",AE Radio TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ae-radio-tv.m3u8
+#EXTINF:-1 tvg-id="AgriculturaTV.cl@SD" tvg-logo="https://i.imgur.com/sxrYc3Q.png" group-title="Chile",Agricultura TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/agricultura-tv.m3u8
 #EXTINF:-1 tvg-id="AlternativaTV.cl@SD" tvg-logo="https://i.imgur.com/KCrSbgv.png" group-title="Chile",Alternativa TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/alternativa-tv.m3u8
+#EXTINF:-1 tvg-id="AMCanal.cl@SD" tvg-logo="https://i.imgur.com/wfi9NXL.png" group-title="Chile",AM Canal
+https://echo-tv.mehmetbahar196842.workers.dev/am-canal.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Chile",Animal Planet Latin America HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/animal-planet-latin-america-hd.m3u8
+#EXTINF:-1 tvg-id="AntofagastaTV.cl@SD" tvg-logo="https://i.imgur.com/XIQr0fs.png" group-title="Chile",Antofagasta TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/antofagasta-tv.m3u8
+#EXTINF:-1 tvg-id="AricaTV.cl@SD" tvg-logo="https://i.imgur.com/I67WOgT.png" group-title="Chile",Arica TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/arica-tv.m3u8
+#EXTINF:-1 tvg-id="AtacamaNoticias.cl@SD" tvg-logo="https://i.imgur.com/Avx4Ecf.png" group-title="Chile",Atacama Noticias (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/atacama-noticias.m3u8
+#EXTINF:-1 tvg-id="AtacamaTV.cl@SD" tvg-logo="https://i.postimg.cc/rwS082hL/atacama-tv.png" group-title="Chile",Atacama TV
+https://echo-tv.mehmetbahar196842.workers.dev/atacama-tv.m3u8
 #EXTINF:-1 tvg-id="AysenTV.cl@SD" tvg-logo="https://i.imgur.com/DmdBf9S.png" group-title="Chile",Aysen TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/aysen-tv.m3u8
+#EXTINF:-1 tvg-id="BioBioTV.cl@SD" tvg-logo="https://i.imgur.com/lhglEUP.png" group-title="Chile",Bio Bio TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bio-bio-tv.m3u8
+#EXTINF:-1 tvg-id="BuinSomosTodos.cl@SD" tvg-logo="https://i.imgur.com/zzeBtux.png" group-title="Chile",Buin Somos Todos (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/buin-somos-todos.m3u8
 #EXTINF:-1 tvg-id="CalderaVision.cl@SD" tvg-logo="https://i.imgur.com/A3Jiffe.png" group-title="Chile",Caldera Vision (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/caldera-vision.m3u8
 #EXTINF:-1 tvg-id="CampoAbiertoTV.cl@SD" tvg-logo="https://i.imgur.com/KL6pgaL.png" group-title="Chile",Campo Abierto TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/campo-abierto-tv.m3u8
+#EXTINF:-1 tvg-id="CampusTV.cl@SD" tvg-logo="https://i.imgur.com/LvzLg33.png" group-title="Chile",CampusTV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/campustv.m3u8
+#EXTINF:-1 tvg-id="Canal1Nuble.cl@SD" tvg-logo="https://i.imgur.com/PGSixH5.png" group-title="Chile",Canal 1 Nuble (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-1-nuble.m3u8
+#EXTINF:-1 tvg-id="Canal2Quellon.cl@SD" tvg-logo="https://i.imgur.com/MOwLCwT.png" group-title="Chile",Canal 2 Quellon (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canal-2-quellon.m3u8
 #EXTINF:-1 tvg-id="Canal5PuertoMontt.cl@SD" tvg-logo="https://i.imgur.com/pLobTRW.png" group-title="Chile",Canal 5 Puerto Montt (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-5-puerto-montt.m3u8
+#EXTINF:-1 tvg-id="Canal9BioBioTelevision.cl@SD" tvg-logo="https://i.imgur.com/J2G1WMs.png" group-title="Chile",Canal 9 Bio-Bio Television (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canal-9-bio-bio-television.m3u8
+#EXTINF:-1 tvg-id="Canal13.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" group-title="Chile",Canal 13 (Chile) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-13-chile.m3u8
 #EXTINF:-1 tvg-id="Canal30Loncomilla.cl@SD" tvg-logo="https://i.imgur.com/dgUHqrQ.png" group-title="Chile",Canal 30 Loncomilla (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-30-loncomilla.m3u8
 #EXTINF:-1 tvg-id="CanalChilote.cl@SD" tvg-logo="https://i.imgur.com/mdYIKyt.png" group-title="Chile",Canal Chilote (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-chilote.m3u8
 #EXTINF:-1 tvg-id="CanalISB.cl@SD" tvg-logo="https://i.imgur.com/cQ4ggTw.png" group-title="Chile",Canal ISB (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-isb.m3u8
+#EXTINF:-1 tvg-id="CanalLatino54.cl@SD" tvg-logo="https://i.imgur.com/mKUQoX7.png" group-title="Chile",Canal Latino 54 (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-latino-54.m3u8
 #EXTINF:-1 tvg-id="CanalLocal.cl@SD" tvg-logo="https://i.imgur.com/ReZXqWR.png" group-title="Chile",Canal Local (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-local.m3u8
 #EXTINF:-1 tvg-id="CanalSurvisionAlerce.cl@SD" tvg-logo="https://i.imgur.com/FknQYSp.png" group-title="Chile",Canal Survision Alerce (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-survision-alerce.m3u8
-#EXTINF:-1 tvg-id="CentralTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="Chile",Central TV (720p)
+#EXTINF:-1 tvg-id="CaracolaTV.cl@SD" tvg-logo="https://i.imgur.com/QGvfqug.png" group-title="Chile",Caracola TV
+https://echo-tv.mehmetbahar196842.workers.dev/caracola-tv.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Chile",Cartoon Network Latin America South Pacific (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-latin-america-south-pacific.m3u8
+#EXTINF:-1 tvg-id="CentralTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="Chile",Central TV (Chile) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/central-tv-chile.m3u8
 #EXTINF:-1 tvg-id="ChileChannel.cl@SD" tvg-logo="https://i.imgur.com/F1it6fh.png" group-title="Chile",Chile Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/chile-channel.m3u8
+#EXTINF:-1 tvg-id="ChileVision.cl@SD" tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVision (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/chilevision.m3u8
 #EXTINF:-1 tvg-id="ChiloeRed25.cl@SD" tvg-logo="https://i.imgur.com/3tqrImm.png" group-title="Chile",Chiloe Red 25 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/chiloe-red-25.m3u8
 #EXTINF:-1 tvg-id="ChinaChannel.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1769_China_Channel.png" group-title="Chile",China Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/china-channel.m3u8
 #EXTINF:-1 tvg-id="ChocolateFM.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/382_ChocolateFM.png" group-title="Chile",Chocolate FM (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/chocolate-fm.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Chile",Cinecanal Pacific (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cinecanal-pacific.m3u8
+#EXTINF:-1 tvg-id="CiudadanoRadio.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1655_Ciudadano_Radio.png" group-title="Chile",Ciudadano Radio (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/ciudadano-radio.m3u8
 #EXTINF:-1 tvg-id="ClubTV.cl@SD" tvg-logo="https://i.imgur.com/6fmQLF8.png" group-title="Chile",Club TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/club-tv.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Chile",Comedy Central Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-latin-america.m3u8
 #EXTINF:-1 tvg-id="ConcepcionTV.cl@SD" tvg-logo="https://i.imgur.com/9k0yAxj.jpeg" group-title="Chile",Concepcion TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/concepcion-tv.m3u8
 #EXTINF:-1 tvg-id="Contivision.cl@SD" tvg-logo="https://i.imgur.com/Lz2OlKf.png" group-title="Chile",Contivision (720p)
@@ -224,14 +103,33 @@ https://echo-tv.mehmetbahar196842.workers.dev/contivision.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cooperativa.m3u8
 #EXTINF:-1 tvg-id="CoyhaiqueTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1768_Coyhaique_TV.png" group-title="Chile",Coyhaique TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/coyhaique-tv.m3u8
-#EXTINF:-1 tvg-id="CRTV.cl@SD" tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="Chile",CRTV (720p)
+#EXTINF:-1 tvg-id="CRTV.cl@SD" tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="Chile",CRTV (Chile) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/crtv-chile.m3u8
 #EXTINF:-1 tvg-id="DanceFM.cl@SD" tvg-logo="https://i2.paste.pics/ff3e1e1045a1968dcdbcda3824a94eb3.png" group-title="Chile",Dance FM (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/dance-fm.m3u8
+#EXTINF:-1 tvg-id="DCHTV.cl@SD" tvg-logo="https://i.imgur.com/65Xk6oI.png" group-title="Chile",DCH TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dch-tv.m3u8
 #EXTINF:-1 tvg-id="DecimaTV.cl@SD" tvg-logo="https://i.imgur.com/eu8hDDc.png" group-title="Chile",Decima TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/decima-tv.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Chile",Discovery Kids Latin America Chile (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-kids-latin-america-chile.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Chile",Disney Channel Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Chile",Disney Channel Latin America South
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america-south.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Chile",Disney Jr. Latin America South (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-south.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@SouthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Chile",Disney Jr. Latin America South HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-latin-america-south-hd.m3u8
 #EXTINF:-1 tvg-id="Docevision.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1759_Docevision.png" group-title="Chile",Docevision (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/docevision.m3u8
+#EXTINF:-1 tvg-id="DSports.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Chile",DSports (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dsports.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Chile",E! Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/e-latin-america.m3u8
+#EXTINF:-1 tvg-id="El3deConce.cl@SD" tvg-logo="https://i.imgur.com/KvsrWyE.png" group-title="Chile",El 3 de Conce (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/el-3-de-conce.m3u8
 #EXTINF:-1 tvg-id="ElCanalFeliz.cl@SD" tvg-logo="https://i.imgur.com/UlmYraS.png" group-title="Chile",El Canal Feliz (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/el-canal-feliz.m3u8
 #EXTINF:-1 tvg-id="ElCentroTV.cl@SD" tvg-logo="https://i.imgur.com/2KqGHvA.png" group-title="Chile",El Centro TV (720p)
@@ -244,46 +142,130 @@ https://echo-tv.mehmetbahar196842.workers.dev/el-radar.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/emocion-tv.m3u8
 #EXTINF:-1 tvg-id="EnLineaMaule.cl@SD" tvg-logo="https://enlineamaule.cl/wp-content/uploads/2025/08/En-linea-Maule841351465.png" group-title="Chile",En Linea Maule (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/en-linea-maule.m3u8
+#EXTINF:-1 tvg-id="EnfoqueDigitalTV.cl@SD" tvg-logo="https://i.imgur.com/GaJzjt5.png" group-title="Chile",Enfoque Digital TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/enfoque-digital-tv.m3u8
 #EXTINF:-1 tvg-id="EPATV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1649_EPA__TV.png" group-title="Chile",EPA! TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/epa-tv.m3u8
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Chile",ESPN 3 Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/espn-3-latin-america.m3u8
 #EXTINF:-1 tvg-id="EstacionLimacheTV.cl@SD" tvg-logo="https://i.imgur.com/YAADx7P.png" group-title="Chile",Estacion Limache TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/estacion-limache-tv.m3u8
 #EXTINF:-1 tvg-id="EstacionTV.cl@SD" tvg-logo="https://i.imgur.com/eICyrPP.png" group-title="Chile",Estacion TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/estacion-tv.m3u8
 #EXTINF:-1 tvg-id="FMPlusTV.cl@SD" tvg-logo="https://i.imgur.com/1UokOyN.png" group-title="Chile",FM Plus TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/fm-plus-tv.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Chile",Food Network Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/food-network-latin-america.m3u8
+#EXTINF:-1 tvg-id="FortalezaTV.cl@SD" tvg-logo="https://i.imgur.com/BJpop5n.png" group-title="Chile",Fortaleza TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fortaleza-tv.m3u8
 #EXTINF:-1 tvg-id="Frecuencia7TV.cl@SD" tvg-logo="https://i.imgur.com/ZhwmWXD.png" group-title="Chile",Frecuencia 7 TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/frecuencia-7-tv.m3u8
 #EXTINF:-1 tvg-id="GenialTV.cl@SD" tvg-logo="https://i.imgur.com/uBC8e96.png" group-title="Chile",Genial TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/genial-tv.m3u8
+#EXTINF:-1 tvg-id="Girovisual.cl@SD" tvg-logo="https://i.imgur.com/BYBMuhf.png" group-title="Chile",Girovisual (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/girovisual.m3u8
+#EXTINF:-1 tvg-id="GVision.cl@SD" tvg-logo="https://i.imgur.com/jUPHG21.png" group-title="Chile",GVision (288p)
+https://echo-tv.mehmetbahar196842.workers.dev/gvision.m3u8
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Chile",HGTV Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/hgtv-latin-america.m3u8
+#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/i0Qexxd.png" group-title="Chile",Hola! TV Latin America (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/hola-tv-latin-america.m3u8
+#EXTINF:-1 tvg-id="HolvoetTV.cl@SD" tvg-logo="https://i.imgur.com/9JKRO3R.png" group-title="Chile",Holvoet TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/holvoet-tv.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Chile",Investigation Discovery Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/investigation-discovery-latin-america.m3u8
+#EXTINF:-1 tvg-id="IquiqueTV.cl@SD" tvg-logo="https://i.imgur.com/ZpXXLox.png" group-title="Chile",Iquique TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/iquique-tv.m3u8
+#EXTINF:-1 tvg-id="ISATV.cl@SD" tvg-logo="https://i.imgur.com/24qGdyn.jpeg" group-title="Chile",ISA TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/isa-tv.m3u8
+#EXTINF:-1 tvg-id="IslitaTV.cl@SD" tvg-logo="https://i.imgur.com/YGLbCeC.png" group-title="Chile",Islita TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/islita-tv.m3u8
 #EXTINF:-1 tvg-id="ITVPatagonia.cl@SD" tvg-logo="https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg" group-title="Chile",ITV Patagonia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/itv-patagonia.m3u8
-#EXTINF:-1 tvg-id="JuntosTV.cl@SD" tvg-logo="https://i.imgur.com/U62q2eM.png" group-title="Chile",Juntos TV (720p)
+#EXTINF:-1 tvg-id="JuntosTV.cl@SD" tvg-logo="https://i.imgur.com/U62q2eM.png" group-title="Chile",Juntos TV (Chile) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/juntos-tv-chile.m3u8
+#EXTINF:-1 tvg-id="LaChilenaTV.cl@SD" tvg-logo="https://i.imgur.com/GHJkxaB.png" group-title="Chile",La Chilena TV
+https://echo-tv.mehmetbahar196842.workers.dev/la-chilena-tv.m3u8
 #EXTINF:-1 tvg-id="LaClave.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1270_La_Clave.png" group-title="Chile",La Clave (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/la-clave.m3u8
 #EXTINF:-1 tvg-id="LaComarcaTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1698_La_Comarca_TV.png" group-title="Chile",La Comarca TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/la-comarca-tv.m3u8
+#EXTINF:-1 tvg-id="LaGranjaTV.cl@SD" tvg-logo="https://i.imgur.com/90luGab.png" group-title="Chile",La Granja TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-granja-tv.m3u8
 #EXTINF:-1 tvg-id="LaMelinkanaTV.cl@SD" tvg-logo="https://i.imgur.com/I0nzI1y.png" group-title="Chile",La Melinkana TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/la-melinkana-tv.m3u8
+#EXTINF:-1 tvg-id="LaMetroTV.cl@SD" tvg-logo="https://i.imgur.com/0aoI5Zd.jpeg" group-title="Chile",La Metro TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-metro-tv.m3u8
+#EXTINF:-1 tvg-id="LaNuestra.cl@SD" tvg-logo="https://i.imgur.com/WExojSG.png" group-title="Chile",La Nuestra (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-nuestra.m3u8
 #EXTINF:-1 tvg-id="LaPopularTV.cl@SD" tvg-logo="https://i.imgur.com/AWdgMCC.png" group-title="Chile",La Popular TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/la-popular-tv.m3u8
+#EXTINF:-1 tvg-id="LaRed.cl@SD" tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Chile",La Red (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/la-red.m3u8
+#EXTINF:-1 tvg-id="LibelulaChileTV.cl@HD" tvg-logo="https://libelulachile.cl/logoTV.png" group-title="Chile",LibelulaChile TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/libelulachile-tv.m3u8
+#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Chile",Lifetime Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lifetime-latin-america.m3u8
 #EXTINF:-1 tvg-id="LilaTVPencahue.cl@SD" tvg-logo="https://i.imgur.com/widaSu3.png" group-title="Chile",Lila TV Pencahue (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/lila-tv-pencahue.m3u8
+#EXTINF:-1 tvg-id="MarayTV.cl@SD" tvg-logo="https://i.imgur.com/YinMA8c.png" group-title="Chile",Maray TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/maray-tv.m3u8
 #EXTINF:-1 tvg-id="MargaMargaTV.cl@SD" tvg-logo="https://i.imgur.com/4cg51eE.png" group-title="Chile",Marga Marga TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/marga-marga-tv.m3u8
+#EXTINF:-1 tvg-id="MasRadioTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png" group-title="Chile",Mas Radio TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mas-radio-tv.m3u8
+#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-logo="https://i.imgur.com/c1ME00r.png" group-title="Chile",Mega 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mega-2.m3u8
+#EXTINF:-1 tvg-id="Mega.cl@SD" tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile",Mega (Chile) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mega-chile.m3u8
+#EXTINF:-1 tvg-id="MegaFiccion.cl@SD" tvg-logo="https://i.imgur.com/aQdhJie.png" group-title="Chile",Mega Ficcion (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mega-ficcion.m3u8
+#EXTINF:-1 tvg-id="MeganoticiasAhora.cl@SD" tvg-logo="https://i.imgur.com/JCVEqTc.png" group-title="Chile",Meganoticias Ahora (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/meganoticias-ahora.m3u8
+#EXTINF:-1 tvg-id="MiRadioTV.cl@SD" tvg-logo="https://i.imgur.com/XEpLWJw.png" group-title="Chile",Mi Radio TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mi-radio-tv.m3u8
+#EXTINF:-1 tvg-id="MTNATV.cl@SD" tvg-logo="https://i.imgur.com/v7SA92F.png" group-title="Chile",MTNA TV
+https://echo-tv.mehmetbahar196842.workers.dev/mtna-tv.m3u8
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Chile",MTV Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-latin-america.m3u8
 #EXTINF:-1 tvg-id="MundosLacustresTV.cl@SD" tvg-logo="https://i.imgur.com/5xKtvnD.jpeg" group-title="Chile",Mundos Lacustres TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mundos-lacustres-tv.m3u8
+#EXTINF:-1 tvg-id="NadaEsImposibleTV.cl@SD" tvg-logo="https://i.imgur.com/cGNgvOD.png" group-title="Chile",Nada Es Imposible TV
+https://echo-tv.mehmetbahar196842.workers.dev/nada-es-imposible-tv.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Chile",National Geographic Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-latin-america.m3u8
+#EXTINF:-1 tvg-id="NCTV.cl@SD" tvg-logo="https://i.imgur.com/oo5vDBv.png" group-title="Chile",NCTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nctv.m3u8
+#EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Chile",Nick Jr. Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-latin-america.m3u8
+#EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Chile",Nickelodeon Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-latin-america.m3u8
 #EXTINF:-1 tvg-id="NinaTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1552_Nina_TV.png" group-title="Chile",Nina TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/nina-tv.m3u8
+#EXTINF:-1 tvg-id="NuevoTiempoTV.cl@SD" tvg-logo="https://i.imgur.com/eCPzibM.png" group-title="Chile",Nuevo Tiempo TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nuevo-tiempo-tv.m3u8
 #EXTINF:-1 tvg-id="OdiseaTV.cl@SD" tvg-logo="https://i.imgur.com/8SCnoiZ.png" group-title="Chile",Odisea TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/odisea-tv.m3u8
+#EXTINF:-1 tvg-id="OliTV.cl@SD" tvg-logo="https://i.imgur.com/2emMRvf.jpeg" group-title="Chile",Oli TV (Chile) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/oli-tv-chile.m3u8
 #EXTINF:-1 tvg-id="Opinionsur.cl@SD" tvg-logo="https://i.imgur.com/4IjhXKm.png" group-title="Chile",Opinionsur (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/opinionsur.m3u8
+#EXTINF:-1 tvg-id="OsornoTV.cl@SD" tvg-logo="https://i.imgur.com/0ELjva6.png" group-title="Chile",Osorno TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/osorno-tv.m3u8
+#EXTINF:-1 tvg-id="PalMundoFM.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1803_PalMundo_FM.png" group-title="Chile",PalMundo FM (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/palmundo-fm.m3u8
 #EXTINF:-1 tvg-id="PatagoniaRadioTV.cl@SD" tvg-logo="https://i.imgur.com/oFuWBZO.png" group-title="Chile",Patagonia Radio TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/patagonia-radio-tv.m3u8
+#EXTINF:-1 tvg-id="Pauta.cl@SD" tvg-logo="https://i.imgur.com/UAKLJAt.png" group-title="Chile",Pauta (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/pauta.m3u8
+#EXTINF:-1 tvg-id="PichilemuTV.cl@SD" tvg-logo="https://i.imgur.com/eaJVCwM.png" group-title="Chile",Pichilemu TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/pichilemu-tv.m3u8
+#EXTINF:-1 tvg-id="PolarTV.cl@SD" tvg-logo="https://i.imgur.com/4exfvPt.png" group-title="Chile",Polar TV (Chile) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/polar-tv-chile.m3u8
 #EXTINF:-1 tvg-id="PrimitivosTV.cl@SD" tvg-logo="https://i.imgur.com/w9WpbTN.jpeg" group-title="Chile",Primitivos TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/primitivos-tv.m3u8
+#EXTINF:-1 tvg-id="PuconTV.cl@SD" tvg-logo="https://i.imgur.com/nO4cV3E.png" group-title="Chile",Pucon TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/pucon-tv.m3u8
 #EXTINF:-1 tvg-id="PuranoticiaTV.cl@SD" tvg-logo="https://i.imgur.com/NklUi6Y.png" group-title="Chile",Puranoticia TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/puranoticia-tv.m3u8
 #EXTINF:-1 tvg-id="RadioAmericaTV.cl@SD" tvg-logo="https://i.imgur.com/8DXWU8z.png" group-title="Chile",Radio America TV (720p)
@@ -292,6 +274,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/radio-america-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/radio-ancoa-tv.m3u8
 #EXTINF:-1 tvg-id="RadioArmoniaTV.cl@SD" tvg-logo="https://i.imgur.com/puWBnP3.png" group-title="Chile",Radio Armonia TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-armonia-tv.m3u8
+#EXTINF:-1 tvg-id="RadioBohemiaTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1776_Radio_Bohemia_TV.png" group-title="Chile",Radio Bohemia TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/radio-bohemia-tv.m3u8
 #EXTINF:-1 tvg-id="RadioChiloe.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/409_Radio_Chiloe.png" group-title="Chile",Radio Chiloe (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-chiloe.m3u8
 #EXTINF:-1 tvg-id="RadioContemporaneaCoihueco.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1493_Radio_Contemporanea_Coihueco.png" group-title="Chile",Radio Contemporanea Coihueco (720p)
@@ -312,10 +296,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/radio-la-serena-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/radio-nuble.m3u8
 #EXTINF:-1 tvg-id="RadioPanoramica.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1502_Radio_Panoramica.png" group-title="Chile",Radio Panoramica (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-panoramica.m3u8
+#EXTINF:-1 tvg-id="RadioPopularTV.cl@SD" tvg-logo="https://i.imgur.com/71U0wTN.png" group-title="Chile",Radio Popular TV
+https://echo-tv.mehmetbahar196842.workers.dev/radio-popular-tv.m3u8
 #EXTINF:-1 tvg-id="RadioPudahuel.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png" group-title="Chile",Radio Pudahuel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-pudahuel.m3u8
 #EXTINF:-1 tvg-id="RadioRancaguaFM.cl@SD" tvg-logo="https://i.imgur.com/ZzUc6je.png" group-title="Chile",Radio Rancagua FM (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-rancagua-fm.m3u8
+#EXTINF:-1 tvg-id="RadioRitmoFM.cl@SD" tvg-logo="https://i.imgur.com/qU3E0kX.png" group-title="Chile",Radio Ritmo FM (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/radio-ritmo-fm.m3u8
 #EXTINF:-1 tvg-id="RadioUNIACC.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1744_Radio_UNIACC.png" group-title="Chile",Radio UNIACC (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-uniacc.m3u8
 #EXTINF:-1 tvg-id="RadioUniversal.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/390_Radio_Universal.png" group-title="Chile",Radio Universal (720p)
@@ -330,20 +318,44 @@ https://echo-tv.mehmetbahar196842.workers.dev/radio-vida-curico.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/radio-zona-90-3.m3u8
 #EXTINF:-1 tvg-id="RetromusicaTelevision.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Chile",Retromusica Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/retromusica-television.m3u8
+#EXTINF:-1 tvg-id="RewindTV.cl@SD" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="Chile",Rewind TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rewind-tv.m3u8
 #EXTINF:-1 tvg-id="RialTV.cl@SD" tvg-logo="https://i.imgur.com/zcwQyPI.png" group-title="Chile",Rial TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rial-tv.m3u8
 #EXTINF:-1 tvg-id="RitoqueTV.cl@SD" tvg-logo="https://i.imgur.com/nTVJcFA.png" group-title="Chile",Ritoque TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ritoque-tv.m3u8
 #EXTINF:-1 tvg-id="RoccoTV.cl@SD" tvg-logo="https://i.imgur.com/QFzCKRa.png" group-title="Chile",Rocco TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rocco-tv.m3u8
+#EXTINF:-1 tvg-id="RTCTelevision.cl@SD" tvg-logo="https://i.imgur.com/w91IBj7.png" group-title="Chile",RTC Television (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtc-television.m3u8
+#EXTINF:-1 tvg-id="RTVNuble.cl@SD" tvg-logo="https://i.imgur.com/BDKgDZG.png" group-title="Chile",RTV Nuble (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/rtv-nuble.m3u8
 #EXTINF:-1 tvg-id="SaborTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/416_Sabor_TV.png" group-title="Chile",Sabor TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/sabor-tv.m3u8
 #EXTINF:-1 tvg-id="SanNicolasTV.cl@SD" tvg-logo="https://i.imgur.com/z94YCpH.png" group-title="Chile",San Nicolas TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/san-nicolas-tv.m3u8
-#EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Chile",Star Channel (720p)
+#EXTINF:-1 tvg-id="SantaMariaTelevision.cl@SD" tvg-logo="https://i.imgur.com/SnbGpoK.png" group-title="Chile",Santa Maria Television (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/santa-maria-television.m3u8
+#EXTINF:-1 tvg-id="SensacionCosta.cl@SD" tvg-logo="https://i.imgur.com/oYQoWAB.png" group-title="Chile",Sensacion Costa (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sensacion-costa.m3u8
+#EXTINF:-1 tvg-id="Sextavision.cl@SD" tvg-logo="https://i.imgur.com/mwUZBU9.png" group-title="Chile",Sextavision (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sextavision.m3u8
+#EXTINF:-1 tvg-id="SoloBailalo.cl@SD" tvg-logo="https://i.imgur.com/SImJE7c.png" group-title="Chile",Solo Bailalo (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/solo-bailalo.m3u8
+#EXTINF:-1 tvg-id="SoloTV.cl@HD" tvg-logo="https://stream.making.cl/logo-solotv.png" group-title="Chile",Solo TV
+https://echo-tv.mehmetbahar196842.workers.dev/solo-tv.m3u8
+#EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Chile",Star Channel (Chile) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-chile.m3u8
 #EXTINF:-1 tvg-id="SURTV.cl@SD" tvg-logo="https://i.imgur.com/wDCqoor.png" group-title="Chile",SUR TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/sur-tv.m3u8
+#EXTINF:-1 tvg-id="SurenaTV.cl@SD" tvg-logo="https://i.imgur.com/ZQRb3L3.png" group-title="Chile",Surena TV
+https://echo-tv.mehmetbahar196842.workers.dev/surena-tv.m3u8
+#EXTINF:-1 tvg-id="T13EnVivo.cl@SD" tvg-logo="https://i.imgur.com/2Vlkl2x.png" group-title="Chile",T13 En Vivo (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/t13-en-vivo.m3u8
+#EXTINF:-1 tvg-id="TVinet.cl@SD" tvg-logo="https://i.imgur.com/KisHIpA.png" group-title="Chile",T-Vinet (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/t-vinet.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Chile" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Chile",TCM Latin America Chile (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tcm-latin-america-chile.m3u8
 #EXTINF:-1 tvg-id="Teleangol.cl@SD" tvg-logo="https://i.imgur.com/nhPFGs8.png" group-title="Chile",Teleangol (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/teleangol.m3u8
 #EXTINF:-1 tvg-id="TeleangolRadio.cl@SD" tvg-logo="https://i.imgur.com/nhPFGs8.png" group-title="Chile",Teleangol Radio (720p)
@@ -352,109 +364,91 @@ https://echo-tv.mehmetbahar196842.workers.dev/teleangol-radio.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/telecanal.m3u8
 #EXTINF:-1 tvg-id="TeleCauquenes.cl@SD" tvg-logo="https://i.imgur.com/cNYDqhp.png" group-title="Chile",TeleCauquenes (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/telecauquenes.m3u8
+#EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="Chile",Telemundo Internacional (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/telemundo-internacional.m3u8
+#EXTINF:-1 tvg-id="Televida.cl@SD" tvg-logo="https://i.imgur.com/bmNA8hq.png" group-title="Chile",Televida (Chile) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/televida-chile.m3u8
 #EXTINF:-1 tvg-id="TendenciasPrime.cl@SD" tvg-logo="https://i.imgur.com/nDWW4m7.png" group-title="Chile",Tendencias Prime (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tendencias-prime.m3u8
+#EXTINF:-1 tvg-id="Tevex.cl@SD" tvg-logo="https://i.imgur.com/FnInQRd.png" group-title="Chile",Tevex (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tevex.m3u8
+#EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-logo="https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png" group-title="Chile",Thema Television (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/thema-television.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Chile",TLC Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tlc-latin-america.m3u8
+#EXTINF:-1 tvg-id="TNE.cl@SD" tvg-logo="https://i.imgur.com/8QbvXva.png" group-title="Chile",TNE (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tne.m3u8
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Chile",TNT Latin America Pacific (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america-pacific.m3u8
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="Chile",TNT Series Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america.m3u8
+#EXTINF:-1 tvg-id="TNTSports.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Chile",TNT Sports (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-sports.m3u8
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Chile",TNT Sports Premium HD
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-sports-premium-hd.m3u8
+#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Chile",Tooncast (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tooncast.m3u8
 #EXTINF:-1 tvg-id="TurfMovil.cl@SD" tvg-logo="https://i.imgur.com/TwIe4lK.png" group-title="Chile",Turf Movil (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/turf-movil.m3u8
+#EXTINF:-1 tvg-id="TurismoTravelTV.cl@SD" tvg-logo="https://i.imgur.com/4ixl8Px.png" group-title="Chile",Turismo Travel TV
+https://echo-tv.mehmetbahar196842.workers.dev/turismo-travel-tv.m3u8
 #EXTINF:-1 tvg-id="Turno.cl@SD" tvg-logo="https://i.imgur.com/XuSeHBt.png" group-title="Chile",Turno (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/turno.m3u8
 #EXTINF:-1 tvg-id="TV5Linares.cl@SD" tvg-logo="https://i.imgur.com/PNKlJBj.png" group-title="Chile",TV5 Linares (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv5-linares.m3u8
+#EXTINF:-1 tvg-id="TVSenado.cl@SD" tvg-logo="https://i.imgur.com/CNUZ6ig.png" group-title="Chile",TV Senado (Chile) (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-senado-chile.m3u8
+#EXTINF:-1 tvg-id="TVShowFortaleza.br@SD" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" group-title="Chile",TV Show Fortaleza (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-show-fortaleza.m3u8
+#EXTINF:-1 tvg-id="TVUCT.cl@SD" tvg-logo="https://i.imgur.com/tpI0WQH.png" group-title="Chile",TV UCT (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-uct.m3u8
 #EXTINF:-1 tvg-id="TVUsach.cl@SD" tvg-logo="https://i.imgur.com/KDC7IVl.png" group-title="Chile",TV Usach (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-usach.m3u8
+#EXTINF:-1 tvg-id="TVPlus.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TV%2B_%282018%29.png/960px-TV%2B_%282018%29.png" group-title="Chile",TV+ (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-2.m3u8
+#EXTINF:-1 tvg-id="TVN3.cl@SD" tvg-logo="https://i.imgur.com/9LEiQPJ.png" group-title="Chile",TVN3 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/tvn3.m3u8
+#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile",TVN (Chile) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvn-chile.m3u8
 #EXTINF:-1 tvg-id="TVOSanVicente.cl@SD" tvg-logo="https://i.imgur.com/PCVWtHd.png" http-referrer="http://www.tvosanvicente.cl/" group-title="Chile",TVO San Vicente (720p)
 #EXTVLCOPT:http-referrer=http://www.tvosanvicente.cl/
 https://echo-tv.mehmetbahar196842.workers.dev/tvo-san-vicente.m3u8
-#EXTINF:-1 tvg-id="UCVTV.cl@SD" tvg-logo="https://i.postimg.cc/jjGpZf4T/UCV-Logo.png" group-title="Chile",UCV TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ucv-tv.m3u8
-#EXTINF:-1 tvg-id="UMAGTV.cl@SD" tvg-logo="https://i.imgur.com/biXepTU.png" group-title="Chile",UMAGTV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/umagtv.m3u8
-#EXTINF:-1 tvg-id="UTV.cl@SD" tvg-logo="https://i.imgur.com/ZJNSpfZ.png" group-title="Chile",UTV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/utv-chile.m3u8
-#EXTINF:-1 tvg-id="Wapp.cl@SD" tvg-logo="https://i.imgur.com/Bv1yJ1d.png" group-title="Chile",Wapp (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/wapp.m3u8
-#EXTINF:-1 tvg-id="ZonaPlayTV.cl@SD" tvg-logo="https://i.imgur.com/GewcpHv.png" group-title="Chile",Zona Play TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/zona-play-tv.m3u8
-#EXTINF:-1 tvg-id="LibelulaChileTV.cl@HD" tvg-logo="https://libelulachile.cl/logoTV.png" group-title="Chile",LibelulaChile TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/libelulachile-tv.m3u8
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/i0Qexxd.png" group-title="Chile",Hola! TV Latin America (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/hola-tv-latin-america.m3u8
-#EXTINF:-1 tvg-id="ViaX.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/VIAX-oficial.png" group-title="Chile",Via X (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/via-x.m3u8
-#EXTINF:-1 tvg-id="ZonaLatina.cl@SD" tvg-logo="https://i.imgur.com/lMyZZtk.png" group-title="Chile",Zona Latina (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/zona-latina.m3u8
-#EXTINF:-1 tvg-id="SoloBailalo.cl@SD" tvg-logo="https://i.imgur.com/SImJE7c.png" group-title="Chile",Solo Bailalo (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/solo-bailalo.m3u8
-#EXTINF:-1 tvg-id="TVinet.cl@SD" tvg-logo="https://i.imgur.com/KisHIpA.png" group-title="Chile",T-Vinet (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/t-vinet.m3u8
-#EXTINF:-1 tvg-id="TNTSports.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Chile",TNT Sports (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-sports.m3u8
-#EXTINF:-1 tvg-id="CanalLatino54.cl@SD" tvg-logo="https://i.imgur.com/mKUQoX7.png" group-title="Chile",Canal Latino 54 (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/canal-latino-54.m3u8
-#EXTINF:-1 tvg-id="TVSenado.cl@SD" tvg-logo="https://i.imgur.com/CNUZ6ig.png" group-title="Chile",TV Senado (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/tv-senado-chile.m3u8
-#EXTINF:-1 tvg-id="GVision.cl@SD" tvg-logo="https://i.imgur.com/jUPHG21.png" group-title="Chile",GVision (288p)
-https://echo-tv.mehmetbahar196842.workers.dev/gvision.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Chile",Disney Channel Latin America South
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-latin-america-south.m3u8
-#EXTINF:-1 tvg-id="AMCanal.cl@SD" tvg-logo="https://i.imgur.com/wfi9NXL.png" group-title="Chile",AM Canal
-https://echo-tv.mehmetbahar196842.workers.dev/am-canal.m3u8
-#EXTINF:-1 tvg-id="AtacamaTV.cl@SD" tvg-logo="https://i.postimg.cc/rwS082hL/atacama-tv.png" group-title="Chile",Atacama TV
-https://echo-tv.mehmetbahar196842.workers.dev/atacama-tv.m3u8
-#EXTINF:-1 tvg-id="CaracolaTV.cl@SD" tvg-logo="https://i.imgur.com/QGvfqug.png" group-title="Chile",Caracola TV
-https://echo-tv.mehmetbahar196842.workers.dev/caracola-tv.m3u8
-#EXTINF:-1 tvg-id="LaChilenaTV.cl@SD" tvg-logo="https://i.imgur.com/GHJkxaB.png" group-title="Chile",La Chilena TV
-https://echo-tv.mehmetbahar196842.workers.dev/la-chilena-tv.m3u8
-#EXTINF:-1 tvg-id="MTNATV.cl@SD" tvg-logo="https://i.imgur.com/v7SA92F.png" group-title="Chile",MTNA TV
-https://echo-tv.mehmetbahar196842.workers.dev/mtna-tv.m3u8
-#EXTINF:-1 tvg-id="NadaEsImposibleTV.cl@SD" tvg-logo="https://i.imgur.com/cGNgvOD.png" group-title="Chile",Nada Es Imposible TV
-https://echo-tv.mehmetbahar196842.workers.dev/nada-es-imposible-tv.m3u8
-#EXTINF:-1 tvg-id="RadioPopularTV.cl@SD" tvg-logo="https://i.imgur.com/71U0wTN.png" group-title="Chile",Radio Popular TV
-https://echo-tv.mehmetbahar196842.workers.dev/radio-popular-tv.m3u8
-#EXTINF:-1 tvg-id="SoloTV.cl@HD" tvg-logo="https://stream.making.cl/logo-solotv.png" group-title="Chile",Solo TV
-https://echo-tv.mehmetbahar196842.workers.dev/solo-tv.m3u8
-#EXTINF:-1 tvg-id="SurenaTV.cl@SD" tvg-logo="https://i.imgur.com/ZQRb3L3.png" group-title="Chile",Surena TV
-https://echo-tv.mehmetbahar196842.workers.dev/surena-tv.m3u8
-#EXTINF:-1 tvg-id="TNTSportsPremium.cl@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Chile",TNT Sports Premium HD
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-sports-premium-hd.m3u8
-#EXTINF:-1 tvg-id="TurismoTravelTV.cl@SD" tvg-logo="https://i.imgur.com/4ixl8Px.png" group-title="Chile",Turismo Travel TV
-https://echo-tv.mehmetbahar196842.workers.dev/turismo-travel-tv.m3u8
-#EXTINF:-1 tvg-id="VersoTV.cl@SD" tvg-logo="https://i.imgur.com/zdv4IF8.png" group-title="Chile",Verso TV
-https://echo-tv.mehmetbahar196842.workers.dev/verso-tv.m3u8
-#EXTINF:-1 tvg-id="VidaNuevaTV.cl@SD" tvg-logo="https://i.imgur.com/lxv1lre.png" group-title="Chile",Vida Nueva TV
-https://echo-tv.mehmetbahar196842.workers.dev/vida-nueva-tv.m3u8
-#EXTINF:-1 tvg-id="Canal9BioBioTelevision.cl@SD" tvg-logo="https://i.imgur.com/J2G1WMs.png" group-title="Chile",Canal 9 Bio-Bio Television (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/canal-9-bio-bio-television.m3u8
-#EXTINF:-1 tvg-id="Canal2Quellon.cl@SD" tvg-logo="https://i.imgur.com/MOwLCwT.png" group-title="Chile",Canal 2 Quellon (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/canal-2-quellon.m3u8
-#EXTINF:-1 tvg-id="TVR.cl@SD" tvg-logo="https://i.postimg.cc/prDRDZw3/TVR-Logo.png" group-title="Chile",TVR (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVR.cl@SD" tvg-logo="https://i.postimg.cc/prDRDZw3/TVR-Logo.png" group-title="Chile",TVR (Chile) (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tvr-chile.m3u8
+#EXTINF:-1 tvg-id="TVU.cl@SD" tvg-logo="https://i.ibb.co/5vFMTxt/Logo-tvu.png" group-title="Chile",TVU (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvu.m3u8
 #EXTINF:-1 tvg-id="ULosLagosTV.cl@SD" tvg-logo="https://i.imgur.com/HxUZseV.png" group-title="Chile",U Los Lagos TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/u-los-lagos-tv.m3u8
 #EXTINF:-1 tvg-id="UATV.cl@SD" tvg-logo="https://i.imgur.com/BdZGS66.png" group-title="Chile",UATV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/uatv.m3u8
-#EXTINF:-1 tvg-id="RadioRitmoFM.cl@SD" tvg-logo="https://i.imgur.com/qU3E0kX.png" group-title="Chile",Radio Ritmo FM (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/radio-ritmo-fm.m3u8
-#EXTINF:-1 tvg-id="AERadioTV.cl@SD" tvg-logo="https://i.imgur.com/425dj2i.jpeg" group-title="Chile",AE Radio TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/ae-radio-tv.m3u8
-#EXTINF:-1 tvg-id="AtacamaNoticias.cl@SD" tvg-logo="https://i.imgur.com/Avx4Ecf.png" group-title="Chile",Atacama Noticias (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/atacama-noticias.m3u8
-#EXTINF:-1 tvg-id="BuinSomosTodos.cl@SD" tvg-logo="https://i.imgur.com/zzeBtux.png" group-title="Chile",Buin Somos Todos (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/buin-somos-todos.m3u8
-#EXTINF:-1 tvg-id="CampusTV.cl@SD" tvg-logo="https://i.imgur.com/LvzLg33.png" group-title="Chile",CampusTV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/campustv.m3u8
-#EXTINF:-1 tvg-id="HolvoetTV.cl@SD" tvg-logo="https://i.imgur.com/9JKRO3R.png" group-title="Chile",Holvoet TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/holvoet-tv.m3u8
-#EXTINF:-1 tvg-id="SantaMariaTelevision.cl@SD" tvg-logo="https://i.imgur.com/SnbGpoK.png" group-title="Chile",Santa Maria Television (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/santa-maria-television.m3u8
-#EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-logo="https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png" group-title="Chile",Thema Television (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/thema-television.m3u8
-#EXTINF:-1 tvg-id="TNE.cl@SD" tvg-logo="https://i.imgur.com/8QbvXva.png" group-title="Chile",TNE (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tne.m3u8
+#EXTINF:-1 tvg-id="UCVTV.cl@SD" tvg-logo="https://i.postimg.cc/jjGpZf4T/UCV-Logo.png" group-title="Chile",UCV TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ucv-tv.m3u8
+#EXTINF:-1 tvg-id="UMAGTV.cl@SD" tvg-logo="https://i.imgur.com/biXepTU.png" group-title="Chile",UMAGTV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/umagtv.m3u8
+#EXTINF:-1 tvg-id="UniregionTV.cl@SD" tvg-logo="https://i.imgur.com/VEO6aos.png" group-title="Chile",Uniregion TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/uniregion-tv.m3u8
+#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Chile",USA Network Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/usa-network-latin-america.m3u8
+#EXTINF:-1 tvg-id="UTalcaTV.cl@SD" tvg-logo="https://i.imgur.com/2AK61FQ.png" group-title="Chile",UTalca TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/utalca-tv.m3u8
+#EXTINF:-1 tvg-id="UTV.cl@SD" tvg-logo="https://i.imgur.com/ZJNSpfZ.png" group-title="Chile",UTV (Chile) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/utv-chile.m3u8
+#EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="Chile",V Classic TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/v-classic-tv.m3u8
+#EXTINF:-1 tvg-id="VersoTV.cl@SD" tvg-logo="https://i.imgur.com/zdv4IF8.png" group-title="Chile",Verso TV
+https://echo-tv.mehmetbahar196842.workers.dev/verso-tv.m3u8
+#EXTINF:-1 tvg-id="ViaX.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/VIAX-oficial.png" group-title="Chile",Via X (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/via-x.m3u8
+#EXTINF:-1 tvg-id="VidaNuevaTV.cl@SD" tvg-logo="https://i.imgur.com/lxv1lre.png" group-title="Chile",Vida Nueva TV
+https://echo-tv.mehmetbahar196842.workers.dev/vida-nueva-tv.m3u8
+#EXTINF:-1 tvg-id="VisionPlusTV.cl@SD" tvg-logo="https://i.imgur.com/mpNcG5F.png" http-referrer="https://visionplustv.cl/" group-title="Chile",Vision Plus TV (1080i)
+#EXTVLCOPT:http-referrer=https://visionplustv.cl/
+https://echo-tv.mehmetbahar196842.workers.dev/vision-plus-tv.m3u8
 #EXTINF:-1 tvg-id="VTVValledeAconcagua.cl@SD" tvg-logo="https://i.imgur.com/0bFVvKj.png" group-title="Chile",VTV Valle de Aconcagua (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/vtv-valle-de-aconcagua.m3u8
-#EXTINF:-1 tvg-id="AricaTV.cl@SD" tvg-logo="https://i.imgur.com/I67WOgT.png" group-title="Chile",Arica TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/arica-tv.m3u8
-#EXTINF:-1 tvg-id="TVN3.cl@SD" tvg-logo="https://i.imgur.com/9LEiQPJ.png" group-title="Chile",TVN3 (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/tvn3.m3u8
+#EXTINF:-1 tvg-id="Wapp.cl@SD" tvg-logo="https://i.imgur.com/Bv1yJ1d.png" group-title="Chile",Wapp (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/wapp.m3u8
+#EXTINF:-1 tvg-id="ZonaLatina.cl@SD" tvg-logo="https://i.imgur.com/lMyZZtk.png" group-title="Chile",Zona Latina (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/zona-latina.m3u8
+#EXTINF:-1 tvg-id="ZonaPlayTV.cl@SD" tvg-logo="https://i.imgur.com/GewcpHv.png" group-title="Chile",Zona Play TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zona-play-tv.m3u8

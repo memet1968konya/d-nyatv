@@ -1,24 +1,24 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Laos",MNB World (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/mnb-world.m3u8
-#EXTINF:-1 tvg-id="OhMuangLaoTV.la@SD" tvg-logo="https://i.imgur.com/SdB3Vyr.jpg" group-title="Laos",Oh Muang Lao TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/oh-muang-lao-tv.m3u8
-#EXTINF:-1 tvg-id="VatiLao.la@SD" tvg-logo="https://i.imgur.com/NwxXABV.png" group-title="Laos",Vati Lao (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/vati-lao.m3u8
-#EXTINF:-1 tvg-id="LaoNetTV.la@SD" tvg-logo="https://i.imgur.com/ohbRT05.png" group-title="Laos",Lao Net TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/lao-net-tv.m3u8
-#EXTINF:-1 tvg-id="NingTV.la@SD" tvg-logo="https://i.imgur.com/ANnEPnK.png" group-title="Laos",Ning TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ning-tv.m3u8
-#EXTINF:-1 tvg-id="ISTV.la@SD" tvg-logo="https://i.imgur.com/TGAKFcV.jpg" group-title="Laos",ISTV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/istv-laos.m3u8
-#EXTINF:-1 tvg-id="LSTV.la@SD" tvg-logo="https://i.imgur.com/fs3dQ6J.png" group-title="Laos",LS TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/ls-tv.m3u8
 #EXTINF:-1 tvg-id="BrianTV.la@SD" tvg-logo="https://i.imgur.com/zG1WNgU.jpg" group-title="Laos",Brian TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/brian-tv.m3u8
 #EXTINF:-1 tvg-id="DaoLaneXangTV.la@SD" tvg-logo="https://i.imgur.com/yE7nZ6w.png" group-title="Laos",Dao Lane Xang TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/dao-lane-xang-tv.m3u8
 #EXTINF:-1 tvg-id="HmongStarTV.us@SD" tvg-logo="https://i.imgur.com/dRsacao.png" group-title="Laos",Hmong Star TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/hmong-star-tv.m3u8
+#EXTINF:-1 tvg-id="ISTV.la@SD" tvg-logo="https://i.imgur.com/TGAKFcV.jpg" group-title="Laos",ISTV (Laos) (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/istv-laos.m3u8
+#EXTINF:-1 tvg-id="LaoNetTV.la@SD" tvg-logo="https://i.imgur.com/ohbRT05.png" group-title="Laos",Lao Net TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/lao-net-tv.m3u8
 #EXTINF:-1 tvg-id="LookThoongTV.la@SD" tvg-logo="https://i.imgur.com/eT7iE34.png" group-title="Laos",Look Thoong TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/look-thoong-tv.m3u8
+#EXTINF:-1 tvg-id="LSTV.la@SD" tvg-logo="https://i.imgur.com/fs3dQ6J.png" group-title="Laos",LS TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/ls-tv.m3u8
+#EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Laos",MNB World (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/mnb-world.m3u8
+#EXTINF:-1 tvg-id="NingTV.la@SD" tvg-logo="https://i.imgur.com/ANnEPnK.png" group-title="Laos",Ning TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ning-tv.m3u8
+#EXTINF:-1 tvg-id="OhMuangLaoTV.la@SD" tvg-logo="https://i.imgur.com/SdB3Vyr.jpg" group-title="Laos",Oh Muang Lao TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/oh-muang-lao-tv.m3u8
+#EXTINF:-1 tvg-id="VatiLao.la@SD" tvg-logo="https://i.imgur.com/NwxXABV.png" group-title="Laos",Vati Lao (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/vati-lao.m3u8

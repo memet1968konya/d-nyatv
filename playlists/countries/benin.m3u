@@ -1,26 +1,26 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ORTBTV.bj@SD" tvg-logo="https://i.imgur.com/o6zAR88.png" http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36" group-title="Benin",ORTB TV (1080i)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/ortb-tv.m3u8
-#EXTINF:-1 tvg-id="DaabaaruTV.bj@SD" tvg-logo="https://i.imgur.com/G4niWUp.png" group-title="Benin",Daabaaru TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/daabaaru-tv.m3u8
-#EXTINF:-1 tvg-id="ICONETV.bj@SD" tvg-logo="https://i.imgur.com/Aws11wj.jpeg" group-title="Benin",ICONE TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/icone-tv.m3u8
 #EXTINF:-1 tvg-id="BeninTVJunior.bj@SD" tvg-logo="https://i.imgur.com/bWxjtuJ.png" group-title="Benin",Benin TV Junior (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/benin-tv-junior.m3u8
 #EXTINF:-1 tvg-id="BeninWebTV.bj@SD" tvg-logo="https://i.imgur.com/CYy4n0N.png" group-title="Benin",Benin Web TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/benin-web-tv.m3u8
-#EXTINF:-1 tvg-id="KassouaTV.bj@SD" tvg-logo="https://i.imgur.com/EfX3HNG.png" group-title="Benin",KassouaTV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/kassouatv.m3u8
-#EXTINF:-1 tvg-id="TVCBenin.bj@SD" tvg-logo="https://i.imgur.com/oUnEYl5.png" group-title="Benin",TVC Benin (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tvc-benin.m3u8
+#EXTINF:-1 tvg-id="DaabaaruTV.bj@SD" tvg-logo="https://i.imgur.com/G4niWUp.png" group-title="Benin",Daabaaru TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/daabaaru-tv.m3u8
 #EXTINF:-1 tvg-id="DigitalChannel.bj@SD" tvg-logo="https://digitalchannel.bj/wp-content/uploads/2025/03/cropped-logo-192x192.png" group-title="Benin",Digital Channel (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/digital-channel.m3u8
-#EXTINF:-1 tvg-id="HC2TV.bj@SD" tvg-logo="https://i.imgur.com/CV38429.jpeg" group-title="Benin",HC2 TV
-https://echo-tv.mehmetbahar196842.workers.dev/hc2-tv.m3u8
-#EXTINF:-1 tvg-id="LeNouveauManagerTV.bj@SD" tvg-logo="https://i.imgur.com/pEoOtEf.jpeg" group-title="Benin",Le Nouveau Manager TV
-https://echo-tv.mehmetbahar196842.workers.dev/le-nouveau-manager-tv.m3u8
-#EXTINF:-1 tvg-id="SpeedlineTV.bj@SD" tvg-logo="https://i.imgur.com/1lXShsh.png" group-title="Benin",Speedline TV
-https://echo-tv.mehmetbahar196842.workers.dev/speedline-tv.m3u8
 #EXTINF:-1 tvg-id="EdenTV.bj@SD" tvg-logo="https://i.imgur.com/4ClnG0x.png" group-title="Benin",Eden TV (540p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/eden-tv.m3u8
+#EXTINF:-1 tvg-id="HC2TV.bj@SD" tvg-logo="https://i.imgur.com/CV38429.jpeg" group-title="Benin",HC2 TV
+https://echo-tv.mehmetbahar196842.workers.dev/hc2-tv.m3u8
+#EXTINF:-1 tvg-id="ICONETV.bj@SD" tvg-logo="https://i.imgur.com/Aws11wj.jpeg" group-title="Benin",ICONE TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/icone-tv.m3u8
+#EXTINF:-1 tvg-id="KassouaTV.bj@SD" tvg-logo="https://i.imgur.com/EfX3HNG.png" group-title="Benin",KassouaTV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/kassouatv.m3u8
+#EXTINF:-1 tvg-id="LeNouveauManagerTV.bj@SD" tvg-logo="https://i.imgur.com/pEoOtEf.jpeg" group-title="Benin",Le Nouveau Manager TV
+https://echo-tv.mehmetbahar196842.workers.dev/le-nouveau-manager-tv.m3u8
+#EXTINF:-1 tvg-id="ORTBTV.bj@SD" tvg-logo="https://i.imgur.com/o6zAR88.png" http-user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36" group-title="Benin",ORTB TV (1080i)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/ortb-tv.m3u8
+#EXTINF:-1 tvg-id="SpeedlineTV.bj@SD" tvg-logo="https://i.imgur.com/1lXShsh.png" group-title="Benin",Speedline TV
+https://echo-tv.mehmetbahar196842.workers.dev/speedline-tv.m3u8
+#EXTINF:-1 tvg-id="TVCBenin.bj@SD" tvg-logo="https://i.imgur.com/oUnEYl5.png" group-title="Benin",TVC Benin (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tvc-benin.m3u8

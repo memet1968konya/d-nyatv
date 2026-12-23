@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="MaEzerSemayTV.us@SD" tvg-logo="https://i.imgur.com/RHG9L5h.png" group-title="Eritrea",MaEzer Semay TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/maezer-semay-tv.m3u8
 #EXTINF:-1 tvg-id="ERiTV1.er@SD" tvg-logo="https://i.imgur.com/bTR0Huw.png" group-title="Eritrea",ERi-TV 1 (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/eri-tv-1.m3u8
+#EXTINF:-1 tvg-id="MaEzerSemayTV.us@SD" tvg-logo="https://i.imgur.com/RHG9L5h.png" group-title="Eritrea",MaEzer Semay TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/maezer-semay-tv.m3u8

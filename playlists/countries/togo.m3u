@@ -1,8 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ACTV.tg@SD" tvg-logo="https://i.imgur.com/SYugK7Y.png" group-title="Togo",AC TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/ac-tv.m3u8
 #EXTINF:-1 tvg-id="ChandelTV.tg@SD" tvg-logo="https://i.imgur.com/jQO7dVE.png" group-title="Togo",Chandel TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/chandel-tv.m3u8
-#EXTINF:-1 tvg-id="TelevisionEspoir47.tg@SD" tvg-logo="https://i.imgur.com/utBh0xL.png" group-title="Togo",Television Espoir 47 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/television-espoir-47.m3u8
+#EXTINF:-1 tvg-id="DynamicGospelTV.tg@SD" tvg-logo="https://i.imgur.com/e36BNNK.jpg" group-title="Togo",Dynamic Gospel TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/dynamic-gospel-tv.m3u8
 #EXTINF:-1 tvg-id="NWEconomie.tg@SD" tvg-logo="https://i.imgur.com/OmlFQa8.png" group-title="Togo",NW Economie (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/nw-economie.m3u8
 #EXTINF:-1 tvg-id="NWInfo2.tg@SD" tvg-logo="https://i.imgur.com/0W4GqFD.png" group-title="Togo",NW Info 2 (576p)
@@ -13,11 +15,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/nw-info.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nw-magazine.m3u8
 #EXTINF:-1 tvg-id="RTJVA.tg@SD" tvg-logo="https://i.imgur.com/Ja3HVLB.jpg" group-title="Togo",RT JVA (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/rt-jva.m3u8
-#EXTINF:-1 tvg-id="TVT.tg@SD" tvg-logo="https://i.imgur.com/WtXonN9.png" group-title="Togo",TVT (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tvt-togo.m3u8
-#EXTINF:-1 tvg-id="ACTV.tg@SD" tvg-logo="https://i.imgur.com/SYugK7Y.png" group-title="Togo",AC TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/ac-tv.m3u8
-#EXTINF:-1 tvg-id="DynamicGospelTV.tg@SD" tvg-logo="https://i.imgur.com/e36BNNK.jpg" group-title="Togo",Dynamic Gospel TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/dynamic-gospel-tv.m3u8
 #EXTINF:-1 tvg-id="SOSDocteurTV.tg@SD" tvg-logo="https://i.imgur.com/wQpooHw.png" group-title="Togo",SOS Docteur TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/sos-docteur-tv.m3u8
+#EXTINF:-1 tvg-id="TelevisionEspoir47.tg@SD" tvg-logo="https://i.imgur.com/utBh0xL.png" group-title="Togo",Television Espoir 47 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/television-espoir-47.m3u8
+#EXTINF:-1 tvg-id="TVT.tg@SD" tvg-logo="https://i.imgur.com/WtXonN9.png" group-title="Togo",TVT (Togo) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/tvt-togo.m3u8

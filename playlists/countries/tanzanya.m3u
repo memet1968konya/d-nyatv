@@ -1,17 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TanzaniaSafariChannel.tz@SD" tvg-logo="https://i.imgur.com/fcLFYhn.png" group-title="Tanzania",Tanzania Safari Channel (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tanzania-safari-channel.m3u8
-#EXTINF:-1 tvg-id="TBC2.tz@SD" tvg-logo="https://i.imgur.com/VkUJt2q.png" group-title="Tanzania",TBC2 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tbc2.m3u8
-#EXTINF:-1 tvg-id="IBNTVAfrica.tz@SD" tvg-logo="https://i.imgur.com/eKy2ocd.png" group-title="Tanzania",IBN TV Africa (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ibn-tv-africa.m3u8
-#EXTINF:-1 tvg-id="IBNTV.tz@SD" tvg-logo="https://i.imgur.com/hkV51ij.png" group-title="Tanzania",IBN TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/ibn-tv.m3u8
-#EXTINF:-1 tvg-id="MahaasinTV.tz@SD" tvg-logo="https://i.imgur.com/wdfdKvC.png" group-title="Tanzania",Mahaasin TV
-https://echo-tv.mehmetbahar196842.workers.dev/mahaasin-tv.m3u8
-#EXTINF:-1 tvg-id="TBC1.tz@SD" tvg-logo="https://i.imgur.com/OmiVZ1u.png" group-title="Tanzania",TBC1
-https://echo-tv.mehmetbahar196842.workers.dev/tbc1.m3u8
-#EXTINF:-1 tvg-id="UrejeshoTVAfrica.ke@SD" tvg-logo="https://i.imgur.com/u7xDXEt.jpg" group-title="Tanzania",Urejesho TV Africa (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/urejesho-tv-africa.m3u8
 #EXTINF:-1 tvg-id="DodomaTV.tz@SD" tvg-logo="https://i.imgur.com/bLq9eFa.png" group-title="Tanzania",Dodoma TV (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/dodoma-tv.m3u8
+#EXTINF:-1 tvg-id="IBNTV.tz@SD" tvg-logo="https://i.imgur.com/hkV51ij.png" group-title="Tanzania",IBN TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/ibn-tv.m3u8
+#EXTINF:-1 tvg-id="IBNTVAfrica.tz@SD" tvg-logo="https://i.imgur.com/eKy2ocd.png" group-title="Tanzania",IBN TV Africa (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ibn-tv-africa.m3u8
+#EXTINF:-1 tvg-id="MahaasinTV.tz@SD" tvg-logo="https://i.imgur.com/wdfdKvC.png" group-title="Tanzania",Mahaasin TV
+https://echo-tv.mehmetbahar196842.workers.dev/mahaasin-tv.m3u8
+#EXTINF:-1 tvg-id="TanzaniaSafariChannel.tz@SD" tvg-logo="https://i.imgur.com/fcLFYhn.png" group-title="Tanzania",Tanzania Safari Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tanzania-safari-channel.m3u8
+#EXTINF:-1 tvg-id="TBC1.tz@SD" tvg-logo="https://i.imgur.com/OmiVZ1u.png" group-title="Tanzania",TBC1
+https://echo-tv.mehmetbahar196842.workers.dev/tbc1.m3u8
+#EXTINF:-1 tvg-id="TBC2.tz@SD" tvg-logo="https://i.imgur.com/VkUJt2q.png" group-title="Tanzania",TBC2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tbc2.m3u8
+#EXTINF:-1 tvg-id="UrejeshoTVAfrica.ke@SD" tvg-logo="https://i.imgur.com/u7xDXEt.jpg" group-title="Tanzania",Urejesho TV Africa (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/urejesho-tv-africa.m3u8

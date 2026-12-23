@@ -29,6 +29,7 @@
  "xptv-us": "https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8",
  "xptv1": "https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8",
  "xptv2": "https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8",
+ "xsports": "http://186.219.52.187/zoomoo/index.m3u8",
  "xtotv": "https://www.sccbolivia.com/dash/720p.mpd",
  "xtra-tv": "https://edge.essastream.com/xtratv/index.m3u8",
  "xtrema-accion": "https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8",

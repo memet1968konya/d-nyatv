@@ -1,13 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="BahrainTV.bh@SD" tvg-logo="https://i.imgur.com/LTD0jIm.png" group-title="Bahrain",Bahrain TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/bahrain-tv.m3u8
-#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Bahrain",BTL TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
-#EXTINF:-1 tvg-id="LuaLuaTV.uk@SD" tvg-logo="https://i.imgur.com/Xoeeogw.png" group-title="Bahrain",LuaLua TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/lualua-tv.m3u8
 #EXTINF:-1 tvg-id="BahrainQuran.bh@SD" tvg-logo="https://i.imgur.com/er5hOK4.png" group-title="Bahrain",Bahrain Quran (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/bahrain-quran.m3u8
 #EXTINF:-1 tvg-id="BahrainSports1.bh@SD" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Bahrain",Bahrain Sports 1 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/bahrain-sports-1.m3u8
 #EXTINF:-1 tvg-id="BahrainSports2.bh@SD" tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-title="Bahrain",Bahrain Sports 2 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/bahrain-sports-2.m3u8
+#EXTINF:-1 tvg-id="BahrainTV.bh@SD" tvg-logo="https://i.imgur.com/LTD0jIm.png" group-title="Bahrain",Bahrain TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bahrain-tv.m3u8
+#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Bahrain",BTL TV (Netherlands) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
+#EXTINF:-1 tvg-id="LuaLuaTV.uk@SD" tvg-logo="https://i.imgur.com/Xoeeogw.png" group-title="Bahrain",LuaLua TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lualua-tv.m3u8

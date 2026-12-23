@@ -1,41 +1,41 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="FOXCentral.mx@Nicaragua" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Nicaragua",FOX Central Nicaragua (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/fox-central-nicaragua.m3u8
-#EXTINF:-1 tvg-id="TN8.ni@SD" tvg-logo="https://i.imgur.com/m0Zdxiz.png" group-title="Nicaragua",TN8 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tn8.m3u8
-#EXTINF:-1 tvg-id="WTVCanal20.ni@SD" tvg-logo="https://i.imgur.com/nb81xeU.png" group-title="Nicaragua",WTV Canal 20 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/wtv-canal-20.m3u8
-#EXTINF:-1 tvg-id="OlamMetroTV.ni@SD" tvg-logo="https://i.imgur.com/dDZnyUA.jpeg" group-title="Nicaragua",Olam Metro TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/olam-metro-tv.m3u8
-#EXTINF:-1 tvg-id="VivaNicaraguaCanal13.ni@SD" tvg-logo="https://i.imgur.com/9q7Ajz4.png" group-title="Nicaragua",Viva Nicaragua Canal 13 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/viva-nicaragua-canal-13.m3u8
-#EXTINF:-1 tvg-id="Canal10.ni@SD" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="Nicaragua",Canal 10 (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/canal-10-nicaragua.m3u8
+#EXTINF:-1 tvg-id="Canal6.ni@SD" tvg-logo="https://i.imgur.com/6BWAZdq.png" group-title="Nicaragua",Canal 6 (Nicaragua) (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/canal-6-nicaragua.m3u8
 #EXTINF:-1 tvg-id="Canal7Boaco.ni@SD" tvg-logo="https://i.imgur.com/chXNX9k.jpeg" group-title="Nicaragua",Canal 7 Boaco (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/canal-7-boaco.m3u8
+#EXTINF:-1 tvg-id="Canal10.ni@SD" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="Nicaragua",Canal 10 (Nicaragua) (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-10-nicaragua.m3u8
 #EXTINF:-1 tvg-id="Canal15.ni@SD" tvg-logo="https://i.imgur.com/DGBMuEs.png" group-title="Nicaragua",Canal 15 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/canal-15.m3u8
-#EXTINF:-1 tvg-id="CDNN23.ni@SD" tvg-logo="https://i.imgur.com/7CNzlB6.png" group-title="Nicaragua",CDNN 23 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/cdnn-23.m3u8
 #EXTINF:-1 tvg-id="CanalCvision.ni@SD" tvg-logo="https://i.imgur.com/WUq3NlG.png" group-title="Nicaragua",Canal Cvision (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/canal-cvision.m3u8
+#EXTINF:-1 tvg-id="CDNN23.ni@SD" tvg-logo="https://i.imgur.com/7CNzlB6.png" group-title="Nicaragua",CDNN 23 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/cdnn-23.m3u8
 #EXTINF:-1 tvg-id="EscuchameRadioTV.ni@SD" tvg-logo="https://i.imgur.com/gt6UvG8.png" group-title="Nicaragua",Escuchame Radio TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/escuchame-radio-tv.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@Nicaragua" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Nicaragua",FOX Central Nicaragua (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fox-central-nicaragua.m3u8
 #EXTINF:-1 tvg-id="JBN.ni@SD" tvg-logo="https://i.imgur.com/vFi0FMZ.png" group-title="Nicaragua",JBN (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/jbn.m3u8
 #EXTINF:-1 tvg-id="MegaBox.ni@SD" tvg-logo="https://i.imgur.com/JqaW7Ei.png" group-title="Nicaragua",MegaBox (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/megabox.m3u8
 #EXTINF:-1 tvg-id="MTVChontales.ni@SD" tvg-logo="https://i.imgur.com/zgUPYdv.png" group-title="Nicaragua",MTV Chontales (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-chontales.m3u8
+#EXTINF:-1 tvg-id="OlamMetroTV.ni@SD" tvg-logo="https://i.imgur.com/dDZnyUA.jpeg" group-title="Nicaragua",Olam Metro TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/olam-metro-tv.m3u8
 #EXTINF:-1 tvg-id="RadioVisiondeDiosStereo.ni@SD" tvg-logo="https://i.imgur.com/ckY8DRW.jpg" group-title="Nicaragua",Radio Vision de Dios Stereo (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/radio-vision-de-dios-stereo.m3u8
+#EXTINF:-1 tvg-id="TN8.ni@SD" tvg-logo="https://i.imgur.com/m0Zdxiz.png" group-title="Nicaragua",TN8 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tn8.m3u8
 #EXTINF:-1 tvg-id="TV45.ni@SD" tvg-logo="https://i.imgur.com/sI0msrn.png" group-title="Nicaragua",TV 45 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tv-45.m3u8
 #EXTINF:-1 tvg-id="TVONENicaragua.ni@SD" tvg-logo="https://i.imgur.com/FNk6rdz.png" group-title="Nicaragua",TVONE Nicaragua (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tvone-nicaragua.m3u8
-#EXTINF:-1 tvg-id="VosTV.ni@SD" tvg-logo="https://i.imgur.com/Lbi87xv.png" group-title="Nicaragua",Vos TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/vos-tv-nicaragua.m3u8
-#EXTINF:-1 tvg-id="Canal6.ni@SD" tvg-logo="https://i.imgur.com/6BWAZdq.png" group-title="Nicaragua",Canal 6 (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/canal-6-nicaragua.m3u8
+#EXTINF:-1 tvg-id="VivaNicaraguaCanal13.ni@SD" tvg-logo="https://i.imgur.com/9q7Ajz4.png" group-title="Nicaragua",Viva Nicaragua Canal 13 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/viva-nicaragua-canal-13.m3u8
 #EXTINF:-1 tvg-id="VivaTV.ni@SD" tvg-logo="https://i.imgur.com/n0buXRa.jpeg" group-title="Nicaragua",Viva TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/viva-tv.m3u8
+#EXTINF:-1 tvg-id="VosTV.ni@SD" tvg-logo="https://i.imgur.com/Lbi87xv.png" group-title="Nicaragua",Vos TV (Nicaragua) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/vos-tv-nicaragua.m3u8
+#EXTINF:-1 tvg-id="WTVCanal20.ni@SD" tvg-logo="https://i.imgur.com/nb81xeU.png" group-title="Nicaragua",WTV Canal 20 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/wtv-canal-20.m3u8
