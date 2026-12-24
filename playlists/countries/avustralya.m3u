@@ -156,8 +156,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/the-pet-collective-australia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ticker-news.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us@SD" tvg-logo="https://i.imgur.com/JMnxswq.png" group-title="Australia",ToonGoggles (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/toongoggles.m3u8
-#EXTINF:-1 tvg-id="TVSN.au@SD" tvg-logo="https://i.imgur.com/lmoAFm3.png" group-title="Australia",TVSN (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tvsn.m3u8
 #EXTINF:-1 tvg-id="TVSNBeauty.au@SD" tvg-logo="https://i.imgur.com/lmoAFm3.png" group-title="Australia",TVSN Beauty (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tvsn-beauty.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.au@SD" tvg-logo="https://i.imgur.com/GTxN2nH.png" group-title="Australia",WeatherSpy (Australia) (720p)

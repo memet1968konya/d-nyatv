@@ -59,10 +59,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/dazn-darts-x-pluto-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dazn-heldinnen-x-pluto-tv.m3u8
 #EXTINF:-1 tvg-id="DieNeueZeitTV.ch@SD" tvg-logo="https://i.imgur.com/K3lvrog.png" group-title="Switzerland",Die Neue Zeit TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/die-neue-zeit-tv.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Switzerland",Disney Channel (France) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-france.m3u8
 #EXTINF:-1 tvg-id="DMAX.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Switzerland",DMAX (Germany) (576p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany.m3u8
-#EXTINF:-1 tvg-id="DMAX.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Switzerland",DMAX (Germany) HD (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany-hd.m3u8
 #EXTINF:-1 tvg-id="DMAX.it@SD" tvg-logo="https://i.imgur.com/uGd9fnn.png" group-title="Switzerland",DMAX (Italy) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-italy.m3u8
 #EXTINF:-1 tvg-id="DMAX.it@HD" tvg-logo="https://i.imgur.com/uGd9fnn.png" group-title="Switzerland",DMAX (Italy) HD (720p)
@@ -198,7 +198,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/rt-france.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rtl9.m3u8
 #EXTINF:-1 tvg-id="RTLZwei.de@Schweiz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="Switzerland",RTL Zwei Schweiz (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/rtl-zwei-schweiz.m3u8
-#EXTINF:-1 tvg-id="RTLup.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" group-title="Switzerland",RTLup (576p)
+#EXTINF:-1 tvg-id="RTLup.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" http-referrer="https://w1.hopslan.com" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Switzerland",RTLup (576p)
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/rtlup.m3u8
 #EXTINF:-1 tvg-id="RTS1.ch@SD" tvg-logo="https://i.imgur.com/OP5lHv9.png" group-title="Switzerland",RTS 1 (Switzerland) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rts-1-switzerland.m3u8

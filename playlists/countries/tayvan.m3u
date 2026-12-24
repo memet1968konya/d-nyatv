@@ -7,6 +7,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/beautiful-life-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cgntv-chinese.m3u8
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@Taiwan" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="Taiwan",Cinemax Asia Taiwan (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cinemax-asia-taiwan.m3u8
+#EXTINF:-1 tvg-id="CTiEntertainment.tw@SD" tvg-logo="https://i.imgur.com/FLzDLMv.png" group-title="Taiwan",CTi Entertainment
+https://echo-tv.mehmetbahar196842.workers.dev/cti-entertainment.m3u8
 #EXTINF:-1 tvg-id="CTiVariety.tw@SD" tvg-logo="https://i.imgur.com/tqsKObw.png" group-title="Taiwan",CTi Variety (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cti-variety.m3u8
 #EXTINF:-1 tvg-id="CTSNews.tw@SD" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="Taiwan",CTS News [Geo-blocked]
@@ -23,8 +25,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/discovery-asia-taiwan.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ebc-financial-news.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" tvg-logo="https://i.imgur.com/oUhYdea.png" group-title="Taiwan",EBC Foreign Movie
 https://echo-tv.mehmetbahar196842.workers.dev/ebc-foreign-movie.m3u8
+#EXTINF:-1 tvg-id="EBCMovie.tw@SD" tvg-logo="https://i.imgur.com/wCHFqoD.png" group-title="Taiwan",EBC Movie
+https://echo-tv.mehmetbahar196842.workers.dev/ebc-movie.m3u8
 #EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="Taiwan",EBC News (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ebc-news.m3u8
+#EXTINF:-1 tvg-id="EBCVariety.tw@SD" tvg-logo="https://i.imgur.com/H0lfVpg.png" group-title="Taiwan",EBC Variety
+https://echo-tv.mehmetbahar196842.workers.dev/ebc-variety.m3u8
 #EXTINF:-1 tvg-id="FTV.tw@SD" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="Taiwan",FTV (Taiwan) (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ftv-taiwan.m3u8
 #EXTINF:-1 tvg-id="FTVOne.tw@SD" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="Taiwan",FTV One (720p) [Not 24/7]
@@ -59,5 +65,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/ttv-news.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tvbs-news.m3u8
 #EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="Taiwan",TVBS-Asia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tvbs-asia.m3u8
+#EXTINF:-1 tvg-id="VideolandDrama.tw@SD" tvg-logo="https://drama.videoland.com.tw/images/drama_logo.png" group-title="Taiwan",Videoland Drama
+https://echo-tv.mehmetbahar196842.workers.dev/videoland-drama.m3u8
+#EXTINF:-1 tvg-id="VideolandMaxTV.tw@SD" tvg-logo="https://i.imgur.com/YGOpkiy.png" group-title="Taiwan",Videoland Max TV
+https://echo-tv.mehmetbahar196842.workers.dev/videoland-max-tv.m3u8
+#EXTINF:-1 tvg-id="VideolandMovie.tw@SD" tvg-logo="https://i.imgur.com/nrurO3e.png" group-title="Taiwan",Videoland Movie
+https://echo-tv.mehmetbahar196842.workers.dev/videoland-movie.m3u8
+#EXTINF:-1 tvg-id="VideolandSports.tw@SD" tvg-logo="https://i.imgur.com/9FCjq5E.png" group-title="Taiwan",Videoland Sports
+https://echo-tv.mehmetbahar196842.workers.dev/videoland-sports.m3u8
 #EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="Taiwan",WXTV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/wxtv.m3u8

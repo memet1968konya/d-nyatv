@@ -25,6 +25,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/canal-zoom.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-france.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Belgium",Disney Channel (Belgium)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-belgium.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Belgium",Disney Channel (France) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-france.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Belgium",FIFA+ French (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/fifa-french.m3u8
 #EXTINF:-1 tvg-id="FomixTV.nl@HD" tvg-logo="https://i.imgur.com/7SLYEMG.png" http-referrer="https://www.fomix.nl" group-title="Belgium",FomixTV (1080p)

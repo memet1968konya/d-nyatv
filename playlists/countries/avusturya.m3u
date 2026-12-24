@@ -43,8 +43,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/dazn-darts-x-pluto-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dazn-heldinnen-x-pluto-tv.m3u8
 #EXTINF:-1 tvg-id="DMAX.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Austria",DMAX (Germany) (576p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany.m3u8
-#EXTINF:-1 tvg-id="DMAX.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Austria",DMAX (Germany) HD (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany-hd.m3u8
 #EXTINF:-1 tvg-id="DrakeJosh.de@DACH" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="Austria",Drake & Josh
 https://echo-tv.mehmetbahar196842.workers.dev/drake-josh.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Austria",FIFA+ German (720p)
@@ -152,8 +150,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-serien.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/r9.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Austria",Red Bull TV DE (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/red-bull-tv-de.m3u8
-#EXTINF:-1 tvg-id="RTLSuper.de@HD" tvg-logo="https://i.imgur.com/KbdK8t9.png" group-title="Austria",RTL Super HD (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/rtl-super-hd.m3u8
 #EXTINF:-1 tvg-id="RTV.at@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/RTV_OOE_Logo.png" group-title="Austria",RTV (Austria) (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/rtv-austria.m3u8
 #EXTINF:-1 tvg-id="SabrinaTotalverhext.de@DACH" tvg-logo="https://images.pluto.tv/channels/622f40c901d4b70007ad7609/colorLogoPNG.png" group-title="Austria",Sabrina: Total verhext!

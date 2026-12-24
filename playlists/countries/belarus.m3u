@@ -15,8 +15,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/belarus-4-gomel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/belarus-4-vitebsk.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by@SD" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Belarus",Belarus-5 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/belarus-5.m3u8
-#EXTINF:-1 tvg-id="Belarus5.by@HD" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Belarus",Belarus-5 HD (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/belarus-5-hd.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by@Internet" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Belarus",Belarus-5 Internet (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/belarus-5-internet.m3u8
 #EXTINF:-1 tvg-id="Belarus24.by@SD" tvg-logo="https://i.imgur.com/BP7tY6F.png" group-title="Belarus",Belarus-24 (576p)

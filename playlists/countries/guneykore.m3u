@@ -3,6 +3,8 @@
 https://echo-tv.mehmetbahar196842.workers.dev/abn.m3u8
 #EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-logo="https://i.imgur.com/dtfiG9k.png" group-title="South Korea",Arirang Radio (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/arirang-radio.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@Korea" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="South Korea",Arirang TV Korea (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/arirang-tv-korea.m3u8
 #EXTINF:-1 tvg-id="BBSTV.kr@SD" tvg-logo="https://i.imgur.com/01UmXRe.png" group-title="South Korea",BBS TV (South Korea) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bbs-tv-south-korea.m3u8
 #EXTINF:-1 tvg-id="BTNTV.kr@SD" tvg-logo="https://i.imgur.com/sOoS7RQ.png" group-title="South Korea",BTN TV (South Korea) (1080p)
@@ -118,6 +120,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/nbs.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nhtv.m3u8
 #EXTINF:-1 tvg-id="NSHomeShopping.kr@SD" tvg-logo="https://i.imgur.com/Q9xsDQo.png" group-title="South Korea",NS Home Shopping (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ns-home-shopping.m3u8
+#EXTINF:-1 tvg-id="NSShopPlus.kr@SD" tvg-logo="https://i.imgur.com/7KmXNci.png" group-title="South Korea",NS Shop+ (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ns-shop.m3u8
 #EXTINF:-1 tvg-id="OUN.kr@SD" tvg-logo="https://i.imgur.com/7s6JtcU.png" group-title="South Korea",OUN (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/oun.m3u8
 #EXTINF:-1 tvg-id="RTV.kr@SD" tvg-logo="https://i.imgur.com/Vhp7yR7.png" group-title="South Korea",RTV (South Korea) (720p)

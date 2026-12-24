@@ -9,6 +9,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/celestial-movies.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/golden-jade.m3u8
 #EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk@SD" tvg-logo="https://i.imgur.com/jaIdkbz.png" group-title="Hong Kong",Hong Kong International Business Channel (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/hong-kong-international-business-channel.m3u8
+#EXTINF:-1 tvg-id="HOY76.hk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png" group-title="Hong Kong",HOY 76
+https://echo-tv.mehmetbahar196842.workers.dev/hoy-76.m3u8
+#EXTINF:-1 tvg-id="HOY77.hk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png" group-title="Hong Kong",HOY 77
+https://echo-tv.mehmetbahar196842.workers.dev/hoy-77.m3u8
+#EXTINF:-1 tvg-id="HOY78.hk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png" group-title="Hong Kong",HOY 78
+https://echo-tv.mehmetbahar196842.workers.dev/hoy-78.m3u8
 #EXTINF:-1 tvg-id="HOYInfotainment.hk@HD" tvg-logo="https://i.imgur.com/LNokYLQ.png" group-title="Hong Kong",HOY Infotainment (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/hoy-infotainment.m3u8
 #EXTINF:-1 tvg-id="HOYTV.hk@SD" tvg-logo="https://i.imgur.com/NfVZPTT.png" group-title="Hong Kong",HOY TV (1080p) [Geo-blocked]
@@ -17,6 +23,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/hoy-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/jade.m3u8
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-logo="https://i.imgur.com/laGiFM1.png" group-title="Hong Kong",Mei Ah Movie Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mei-ah-movie-channel.m3u8
+#EXTINF:-1 tvg-id="nowBaoguMovies.hk@SD" tvg-logo="https://i.imgur.com/3BnztrM.png" group-title="Hong Kong",now Baogu Movies
+https://echo-tv.mehmetbahar196842.workers.dev/now-baogu-movies.m3u8
+#EXTINF:-1 tvg-id="nowBaoguSuperstars.hk@SD" tvg-logo="https://i.imgur.com/d2atGOi.png" group-title="Hong Kong",now Baogu Superstars
+https://echo-tv.mehmetbahar196842.workers.dev/now-baogu-superstars.m3u8
+#EXTINF:-1 tvg-id="nowChineseDramaChannel.hk@SD" tvg-logo="https://i.imgur.com/yNPdhWu.png" group-title="Hong Kong",now Chinese Drama Channel
+https://echo-tv.mehmetbahar196842.workers.dev/now-chinese-drama-channel.m3u8
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="Hong Kong",Pet Club TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pet-club-tv.m3u8
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png" group-title="Hong Kong",Phoenix Chinese Channel (720p)
@@ -35,3 +47,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/rthk-tv-34.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rthk-tv-35.m3u8
 #EXTINF:-1 tvg-id="ViuTV.hk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png" group-title="Hong Kong",ViuTV (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/viutv.m3u8
+#EXTINF:-1 tvg-id="ViuTVsix.hk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png" group-title="Hong Kong",ViuTVsix
+https://echo-tv.mehmetbahar196842.workers.dev/viutvsix.m3u8

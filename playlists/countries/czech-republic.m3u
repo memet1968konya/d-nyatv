@@ -22,16 +22,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/ballcasterz.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/barrandov-krimi.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="Czech Republic",BBC Earth Czechia
 https://echo-tv.mehmetbahar196842.workers.dev/bbc-earth-czechia.m3u8
-#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="Czech Republic",Canal+ Action Europe Czechia
-https://echo-tv.mehmetbahar196842.workers.dev/canal-action-europe-czechia.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@CzechRepublic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Czech Republic",Cartoon Network CEE Czech Republic
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-czech-republic.m3u8
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Czechia" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="Czech Republic",Cartoonito CEE Czechia
 https://echo-tv.mehmetbahar196842.workers.dev/cartoonito-cee-czechia.m3u8
-#EXTINF:-1 tvg-id="Cinemax2CentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" group-title="Czech Republic",Cinemax 2 Central Europe
-https://echo-tv.mehmetbahar196842.workers.dev/cinemax-2-central-europe.m3u8
-#EXTINF:-1 tvg-id="CinemaxCentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Czech Republic",Cinemax Central Europe
-https://echo-tv.mehmetbahar196842.workers.dev/cinemax-central-europe.m3u8
 #EXTINF:-1 tvg-id="CNNPrimaNews.cz@SD" tvg-logo="https://i.imgur.com/elZyUjX.png" group-title="Czech Republic",CNN Prima News (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cnn-prima-news.m3u8
 #EXTINF:-1 tvg-id="CT1.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/%C4%8CT1_logo_2012.svg/960px-%C4%8CT1_logo_2012.svg.png" group-title="Czech Republic",CT1
@@ -200,8 +194,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/sport1-czech-republic-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sport2.m3u8
 #EXTINF:-1 tvg-id="Sport2.cz@HD" tvg-logo="https://i.imgur.com/UxflVoU.png" group-title="Czech Republic",Sport2 HD
 https://echo-tv.mehmetbahar196842.workers.dev/sport2-hd.m3u8
-#EXTINF:-1 tvg-id="SportyTV.cz@SD" tvg-logo="https://i.imgur.com/Wz5bQKx.jpeg" group-title="Czech Republic",Sporty TV
-https://echo-tv.mehmetbahar196842.workers.dev/sporty-tv.m3u8
 #EXTINF:-1 tvg-id="Story4.hu@Czechia" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/Story4_CZ_2026.svg/revision/latest?cb=20260905012248" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Czech Republic",Story4 Czechia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/story4-czechia.m3u8

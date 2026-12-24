@@ -82,8 +82,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/alcarria-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/almeria-24h-tv.m3u8
 #EXTINF:-1 tvg-id="AMCBreak.es@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="Spain",AMC Break (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/amc-break.m3u8
-#EXTINF:-1 tvg-id="AMCEurope.uk@Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Spain",AMC Europe Spain (720p)
+#EXTINF:-1 tvg-id="AMCEurope.uk@Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Spain",AMC Europe Spain (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/amc-europe-spain.m3u8
+#EXTINF:-1 tvg-id="AMCLiving.es@SD" tvg-logo="https://i.ibb.co/VRP6BnZ/AMC-Living.png" group-title="Spain",AMC Living
+https://echo-tv.mehmetbahar196842.workers.dev/amc-living.m3u8
 #EXTINF:-1 tvg-id="Anaylos7.us@Spain" tvg-logo="https://i.imgur.com/X5g6gXS.png" group-title="Spain",Ana y los 7
 https://echo-tv.mehmetbahar196842.workers.dev/ana-y-los-7.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@Spanish" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Spain",Angel TV Spanish (720p)
@@ -110,6 +112,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/axn-spain.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/axn-white-united-states.m3u8
 #EXTINF:-1 tvg-id="AzCorazon.mx@SD" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Spain",Az Corazon (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/az-corazon.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@Spain" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Spain",BabyTV Spain (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/babytv-spain.m3u8
 #EXTINF:-1 tvg-id="BailenTV.es@SD" tvg-logo="https://i.imgur.com/a64hwzq.png" group-title="Spain",Bailen TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/bailen-tv.m3u8
 #EXTINF:-1 tvg-id="BBCDrama.uk@Spain" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Spain",BBC Drama (1080p)
@@ -119,6 +123,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/bcn-gospel-tv-hd.m3u8
 #EXTINF:-1 tvg-id="BDNBadalona.es@SD" tvg-logo="https://i.imgur.com/ktasO33.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Spain",BDN Badalona (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://echo-tv.mehmetbahar196842.workers.dev/bdn-badalona.m3u8
+#EXTINF:-1 tvg-id="BeMad.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BeMad_2022_Logo.svg/960px-BeMad_2022_Logo.svg.png" group-title="Spain",Be Mad (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/be-mad.m3u8
 #EXTINF:-1 tvg-id="Beteve.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png" group-title="Spain",Beteve (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/beteve.m3u8
 #EXTINF:-1 tvg-id="BetisTV.es@SD" tvg-logo="https://i.imgur.com/OI7kQzs.png" group-title="Spain",Betis TV (1080p)
@@ -280,6 +286,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/empenos-a-lo-bestia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/emporda-tv.m3u8
 #EXTINF:-1 tvg-id="Enelpuntodemira.us@Spain" tvg-logo="https://i.imgur.com/E9grXd9.png" group-title="Spain",En el punto de mira
 https://echo-tv.mehmetbahar196842.workers.dev/en-el-punto-de-mira.m3u8
+#EXTINF:-1 tvg-id="Energy.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png" group-title="Spain",Energy (Spain) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/energy-spain.m3u8
 #EXTINF:-1 tvg-id="Esport3.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" group-title="Spain",Esport3 (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/esport3.m3u8
 #EXTINF:-1 tvg-id="Esport3.es@Originals" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" group-title="Spain",Esport3 Originals (1080p) [Not 24/7]
@@ -553,6 +561,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sal-television-cadiz.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sensacine-tv-x-pluto.m3u8
 #EXTINF:-1 tvg-id="SolMusica.es@SD" tvg-logo="https://i.imgur.com/rbJrmPw.png" group-title="Spain",Sol Musica (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/sol-musica.m3u8
+#EXTINF:-1 tvg-id="Somos.es@SD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="Spain",Somos
+https://echo-tv.mehmetbahar196842.workers.dev/somos.m3u8
 #EXTINF:-1 tvg-id="SouthParkVersionOriginal.de@ES" tvg-logo="https://images.pluto.tv/channels/63d7a8e5a9957100086bfc23/colorLogoPNG.png" group-title="Spain",South Park Version Original
 https://echo-tv.mehmetbahar196842.workers.dev/south-park-version-original.m3u8
 #EXTINF:-1 tvg-id="SpektraTV.es@SD" tvg-logo="https://i.imgur.com/0zCt8e4.png" group-title="Spain",SpektraTV (720p)
@@ -693,6 +703,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/urola-telebista.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/vaya-semanita.m3u8
 #EXTINF:-1 tvg-id="VentdelnordTV.es@SD" tvg-logo="https://i.imgur.com/6sUkVOd.png" group-title="Spain",Ventdelnord TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/ventdelnord-tv.m3u8
+#EXTINF:-1 tvg-id="VinTV.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png" group-title="Spain",VinTV
+https://echo-tv.mehmetbahar196842.workers.dev/vintv.m3u8
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Spain",Vinx TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/vinx-tv.m3u8
 #EXTINF:-1 tvg-id="Vision6TV.es@SD" tvg-logo="https://i.imgur.com/TB1wMQ7.jpg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Spain",Vision 6 TV (720p)
@@ -701,6 +713,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/vision-6-tv.m3u8
 #EXTINF:-1 tvg-id="VOTVVallesOriental.es@SD" tvg-logo="https://i.imgur.com/1g2Z64L.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Spain",VOTV Valles Oriental (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://echo-tv.mehmetbahar196842.workers.dev/votv-valles-oriental.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.es@SD" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="Spain",Warner TV (Spain)
+https://echo-tv.mehmetbahar196842.workers.dev/warner-tv-spain.m3u8
 #EXTINF:-1 tvg-id="WaterBear.ch@SD" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" group-title="Spain",WaterBear (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/waterbear.m3u8
 #EXTINF:-1 tvg-id="XaloaTelebista.es@SD" tvg-logo="https://i.imgur.com/buitZQD.png" group-title="Spain",Xaloa Telebista (1080p)
@@ -711,3 +725,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/xptv1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/xptv2.m3u8
 #EXTINF:-1 tvg-id="XPTVUS.es@SD" tvg-logo="https://i.imgur.com/1m7kDmc.png" group-title="Spain",XPTV US (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/xptv-us.m3u8
+#EXTINF:-1 tvg-id="XTRM.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png" group-title="Spain",XTRM (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/xtrm.m3u8

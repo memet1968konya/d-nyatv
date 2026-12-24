@@ -39,6 +39,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/buying-blind-denmark.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/camp-kulinaris.m3u8
 #EXTINF:-1 tvg-id="CarolineintheCity.se@SE" tvg-logo="https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoPNG.png" group-title="Sweden",Caroline in the City
 https://echo-tv.mehmetbahar196842.workers.dev/caroline-in-the-city.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk@Sweden" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Sweden",Cartoon Network Western Europe Sweden (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-western-europe-sweden.m3u8
 #EXTINF:-1 tvg-id="ChappellesShow.se@SE" tvg-logo="https://images.pluto.tv/channels/65e976ad0d456100082d9b74/colorLogoPNG.png" group-title="Sweden",Chappelle's Show
 https://echo-tv.mehmetbahar196842.workers.dev/chappelle-s-show.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.se@SE" tvg-logo="https://images.pluto.tv/channels/61c0989431084d0007eab12d/colorLogoPNG.png" group-title="Sweden",Comedy Central (Sweden)

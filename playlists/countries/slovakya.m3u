@@ -16,8 +16,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/arena-sport-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/axn-white-united-states.m3u8
 #EXTINF:-1 tvg-id="BarrandovKrimi.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Logo-krimi-barrandov-color.svg/960px-Logo-krimi-barrandov-color.svg.png" group-title="Slovakia",Barrandov Krimi (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/barrandov-krimi.m3u8
-#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="Slovakia",Canal+ Action Europe Czechia
-https://echo-tv.mehmetbahar196842.workers.dev/canal-action-europe-czechia.m3u8
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Slovakia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="Slovakia",Canal+ Action Europe Slovakia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-action-europe-slovakia.m3u8
 #EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="Slovakia",Canal+ Sport 2 SK

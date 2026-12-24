@@ -171,7 +171,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-united-kingdom.m3u
 https://echo-tv.mehmetbahar196842.workers.dev/cartoonito-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="CBBC.uk@SD" tvg-logo="https://i.imgur.com/tk8G4CU.png" group-title="United Kingdom",CBBC (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbbc.m3u8
-#EXTINF:-1 tvg-id="CBeebies.uk@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png" group-title="United Kingdom",CBeebies (United Kingdom) (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CBBC.uk@HD" tvg-logo="https://i.imgur.com/tk8G4CU.png" group-title="United Kingdom",CBBC HD [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/cbbc-hd.m3u8
+#EXTINF:-1 tvg-id="CBeebies.uk@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png" group-title="United Kingdom",CBeebies (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbeebies-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="United Kingdom",Channel 4 (United Kingdom) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/channel-4-united-kingdom.m3u8

@@ -70,6 +70,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",Cartoon Network CEE Germany
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-germany.m3u8
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Germany" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="Germany",Cartoonito CEE Germany (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoonito-cee-germany.m3u8
 #EXTINF:-1 tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png" group-title="Germany",CC Pluto TV
 https://echo-tv.mehmetbahar196842.workers.dev/cc-pluto-tv.m3u8
 #EXTINF:-1 tvg-id="ChaosCity.us@Germany" tvg-logo="https://i.imgur.com/1UZNdRH.png" group-title="Germany",Chaos City
@@ -102,8 +104,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/die-neue-zeit-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/disney-tv.m3u8
 #EXTINF:-1 tvg-id="DMAX.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Germany",DMAX (Germany) (576p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany.m3u8
-#EXTINF:-1 tvg-id="DMAX.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Germany",DMAX (Germany) HD (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany-hd.m3u8
 #EXTINF:-1 tvg-id="DMF.de@SD" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="Germany",DMF (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/dmf.m3u8
 #EXTINF:-1 tvg-id="Dokusat.de@SD" tvg-logo="https://i.imgur.com/GadfTwF.png" group-title="Germany",Dokusat (1080p)
@@ -365,6 +365,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/qvc-zwei.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/radio-21-tv.m3u8
 #EXTINF:-1 tvg-id="RadioBremenFernsehen.de@SD" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="Germany",Radio Bremen Fernsehen (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/radio-bremen-fernsehen.m3u8
+#EXTINF:-1 tvg-id="RadioBremenFernsehen.de@HD" tvg-logo="https://i.imgur.com/wsTOcuX.png" http-referrer="rbhlslive.akamaized.net" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Germany",Radio Bremen Fernsehen HD (360p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=rbhlslive.akamaized.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/radio-bremen-fernsehen-hd.m3u8
 #EXTINF:-1 tvg-id="RadioWeserTVBremen.de@SD" tvg-logo="" group-title="Germany",Radio Weser TV Bremen (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-weser-tv-bremen.m3u8
 #EXTINF:-1 tvg-id="RAN1.de@SD" tvg-logo="https://i.imgur.com/zRg2BEa.png" group-title="Germany",RAN1 (1080p)
@@ -399,13 +403,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/rockland-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rt-de.m3u8
 #EXTINF:-1 tvg-id="RTL.de@SD" tvg-logo="https://i.imgur.com/94K94k2.png" group-title="Germany",RTL (Germany)
 https://echo-tv.mehmetbahar196842.workers.dev/rtl-germany.m3u8
-#EXTINF:-1 tvg-id="RTLSuper.de@HD" tvg-logo="https://i.imgur.com/KbdK8t9.png" group-title="Germany",RTL Super HD (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/rtl-super-hd.m3u8
 #EXTINF:-1 tvg-id="RTLZwei.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="Germany",RTL Zwei
 https://echo-tv.mehmetbahar196842.workers.dev/rtl-zwei.m3u8
 #EXTINF:-1 tvg-id="RTLZwei.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="Germany",RTL Zwei HD (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/rtl-zwei-hd.m3u8
-#EXTINF:-1 tvg-id="RTLup.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" group-title="Germany",RTLup (576p)
+#EXTINF:-1 tvg-id="RTLup.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" http-referrer="https://w1.hopslan.com" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Germany",RTLup (576p)
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/rtlup.m3u8
 #EXTINF:-1 tvg-id="SaarlandFernsehen1.de@SD" tvg-logo="https://i.imgur.com/OodehFV.png" group-title="Germany",Saarland Fernsehen 1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/saarland-fernsehen-1.m3u8
@@ -425,6 +429,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sachsen-fernsehen-leipzig.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/salve-tv.m3u8
 #EXTINF:-1 tvg-id="SAT1Gold.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="Germany",SAT.1 Gold (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/sat-1-gold.m3u8
+#EXTINF:-1 tvg-id="SAT1Gold.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="Germany",SAT.1 Gold HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/sat-1-gold-hd.m3u8
 #EXTINF:-1 tvg-id="Seenluft24.de@SD" tvg-logo="https://i.imgur.com/3TgBg9v.jpg" group-title="Germany",Seenluft24 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/seenluft24.m3u8
 #EXTINF:-1 tvg-id="SenderNeuJerusalem.de@SD" tvg-logo="" group-title="Germany",Sender Neu Jerusalem (576p)
@@ -548,7 +554,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-munster.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-siegen.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de@Wuppertal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="Germany",WDR Fernsehen Wuppertal (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/wdr-fernsehen-wuppertal.m3u8
-#EXTINF:-1 tvg-id="WELT.de@SD" tvg-logo="https://i.imgur.com/s4TZoxx.png" group-title="Germany",WELT
+#EXTINF:-1 tvg-id="WELT.de@SD" tvg-logo="https://i.imgur.com/s4TZoxx.png" http-referrer="https://s5.hopslan.com" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Germany",WELT (576p)
+#EXTVLCOPT:http-referrer=https://s5.hopslan.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/welt.m3u8
 #EXTINF:-1 tvg-id="WeltderWunderTV.de@SD" tvg-logo="https://i.imgur.com/DLXssJe.png" group-title="Germany",Welt der Wunder TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/welt-der-wunder-tv.m3u8

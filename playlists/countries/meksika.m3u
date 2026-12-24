@@ -135,6 +135,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/filmex.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/filmex-clasico.m3u8
 #EXTINF:-1 tvg-id="FOX.mx@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Mexico",FOX (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox.m3u8
+#EXTINF:-1 tvg-id="FX.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Mexico",FX (Mexico) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fx-mexico.m3u8
 #EXTINF:-1 tvg-id="GikTVMX.mx@SD" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="Mexico",GikTVMX (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/giktvmx.m3u8
 #EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-logo="https://i.imgur.com/OOEkyM2.png" group-title="Mexico",Golden Plus (1080p)

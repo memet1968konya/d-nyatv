@@ -54,6 +54,7 @@
  "unimas-kftr-dt": "https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8",
  "unimas-kuvn-dt": "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8",
  "unimas-mountain": "http://168.228.44.241:9997/play/a09e/index.m3u8",
+ "unimas-west": "https://unidfp-nlds158.global.ssl.fastly.net/nlds/univisionnow/unimas_west2/as/live/unimas_west2_hd_pc.m3u8?t1=null",
  "unimas-wfut-dt": "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8",
  "unimas-wxtv-dt": "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8",
  "uninettuno-university-tv": "https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8",
@@ -109,7 +110,7 @@
  "urejesho-tv-africa": "https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8",
  "urfa-natik-tv": "https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8",
  "urola-telebista": "https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8",
- "usa-network": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+ "usa-network": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
  "usa-network-latin-america": "http://138.121.15.230:9002/USA/index.m3u8",
  "usa-today": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8",
  "ushuaia-tv": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8",
@@ -118,6 +119,7 @@
  "usmptv": "http://187.102.210.46/USMP/index.m3u8",
  "ustad": "http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8",
  "utalca-tv": "https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8",
+ "utrk": "https://stream.utrk.kg/tv/utrk2026/playlist.m3u8",
  "utsav-bharat": "https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
  "utsav-plus": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8",
  "utv-africa": "https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8",
@@ -129,7 +131,6 @@
  "utv-kenya": "https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8",
  "utv-palakkad": "https://em4qj6nedyvg-hls-live.wmncdn.net/liveunit/89b1e919eed04e59383cf820d644c20e.sdp/playlist.m3u8",
  "utv-romania": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8",
- "utv-romania-hd": "http://92.83.151.161:8808/play/a054/index.m3u8",
  "uva-tv": "https://www.uvatvhd.com/hls.php?file=live.m3u8",
  "uvagut-tv": "https://hls.uvagut.tv/hls/uvagut/playlist.m3u8"
 }

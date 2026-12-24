@@ -5,10 +5,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/adria-music-television.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/arena-sport-1-premium.m3u8
 #EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="Slovenia",AXN Spin (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/axn-spin.m3u8
-#EXTINF:-1 tvg-id="Cinemax2CentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" group-title="Slovenia",Cinemax 2 Central Europe
-https://echo-tv.mehmetbahar196842.workers.dev/cinemax-2-central-europe.m3u8
-#EXTINF:-1 tvg-id="CinemaxCentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Slovenia",Cinemax Central Europe
-https://echo-tv.mehmetbahar196842.workers.dev/cinemax-central-europe.m3u8
 #EXTINF:-1 tvg-id="ExodusTV.si@SD" tvg-logo="https://i.imgur.com/WKr5ncQ.png" group-title="Slovenia",Exodus TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/exodus-tv.m3u8
 #EXTINF:-1 tvg-id="FolxSlovenija.si@SD" tvg-logo="https://i.imgur.com/RK1IASU.png" group-title="Slovenia",Folx Slovenija

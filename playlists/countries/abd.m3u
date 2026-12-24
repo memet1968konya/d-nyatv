@@ -61,6 +61,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/90-s-kids.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/90s-kids-tv-2.m3u8
 #EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="United States",90s Throwback
 https://echo-tv.mehmetbahar196842.workers.dev/90s-throwback.m3u8
+#EXTINF:-1 tvg-id="AE.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="United States",A&E (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/a-e.m3u8
 #EXTINF:-1 tvg-id="AasthaInternational.in@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png" group-title="United States",Aastha International (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/aastha-international.m3u8
 #EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://i.imgur.com/pvXZ8DX.png" http-referrer="https://tvnow.st" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246" group-title="United States",ABC (1080p)
@@ -423,6 +425,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/beach-tv-key-west-florida-keys.m3u
 https://echo-tv.mehmetbahar196842.workers.dev/beach-tv-myrtle-beach-the-grand-strand.m3u8
 #EXTINF:-1 tvg-id="BeachTVPanamaCity.us@SD" tvg-logo="https://i.imgur.com/HCQDvEe.png" group-title="United States",Beach TV Panama City (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/beach-tv-panama-city.m3u8
+#EXTINF:-1 tvg-id="beINSportsUSA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="United States",beIN Sports USA (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bein-sports-usa.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="United States",beIN SPORTS XTRA (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bein-sports-xtra.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="United States",beIN SPORTS XTRA en Espanol (1080p)
@@ -527,7 +531,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/bptv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bpx-tv-radio.m3u8
 #EXTINF:-1 tvg-id="BratTV.us@SD" tvg-logo="https://i.imgur.com/Kkcp9Bk.png" group-title="United States",Brat TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/brat-tv.m3u8
-#EXTINF:-1 tvg-id="Bravo.us@East" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="United States",Bravo (720p)
+#EXTINF:-1 tvg-id="Bravo.us@East" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="United States",Bravo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bravo.m3u8
 #EXTINF:-1 tvg-id="BrevardGovernmentAccessTV.us@SD" tvg-logo="https://i.imgur.com/eUTDIQ2.png" group-title="United States",Brevard Government Access TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/brevard-government-access-tv.m3u8
@@ -669,6 +673,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cbs-news-sacramento.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-sports-golazo-network.m3u8
 #EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" tvg-logo="https://i.imgur.com/q8BENJg.png" group-title="United States",CBS Sports HQ (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-sports-hq.m3u8
+#EXTINF:-1 tvg-id="CBSSportsNetworkUSA.us@HD" tvg-logo="https://i.imgur.com/A8CnA8g.png" group-title="United States",CBS Sports Network USA HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/cbs-sports-network-usa-hd.m3u8
 #EXTINF:-1 tvg-id="CCTV.us@SD" tvg-logo="" group-title="United States",CC-TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cc-tv.m3u8
 #EXTINF:-1 tvg-id="CCX1.us@SD" tvg-logo="https://i.imgur.com/1hHW3IK.png" group-title="United States",CCX1 (1080p)
@@ -1205,8 +1211,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/fox-weather-wofl.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/free-speech-tv.m3u8
 #EXTINF:-1 tvg-id="FreeStuff.us@SD" tvg-logo="https://31u.duckdns.org/logo" group-title="United States",Free Stuff (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/free-stuff.m3u8
-#EXTINF:-1 tvg-id="Freeform.us@East" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="United States",Freeform (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/freeform.m3u8
+#EXTINF:-1 tvg-id="Freeform.us@West" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="United States",Freeform West (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/freeform-west.m3u8
 #EXTINF:-1 tvg-id="FrightFlix.us@SD" tvg-logo="https://i.imgur.com/rgNQYAl.png" group-title="United States",FrightFlix (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/frightflix.m3u8
 #EXTINF:-1 tvg-id="FTFSports.us@SD" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="United States",FTF Sports (720p)
@@ -1241,7 +1247,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/galveston-county-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/galxy-tv.m3u8
 #EXTINF:-1 tvg-id="GameShowCentral.us@SD" tvg-logo="https://i.imgur.com/Uuc5h1s.png" group-title="United States",Game Show Central (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/game-show-central.m3u8
-#EXTINF:-1 tvg-id="GameShowNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png" group-title="United States",Game Show Network (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="GameShowNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png" group-title="United States",Game Show Network (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/game-show-network.m3u8
 #EXTINF:-1 tvg-id="GanjeHozourTV.us@SD" tvg-logo="https://i.imgur.com/TnQYtKh.png" group-title="United States",Ganj e Hozour TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ganj-e-hozour-tv.m3u8
@@ -1279,11 +1285,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/global-fashion-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/globalworldtv.m3u8
 #EXTINF:-1 tvg-id="GMTV.us@SD" tvg-logo="https://i.imgur.com/GJYb8c8.png" group-title="United States",GMTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/gmtv.m3u8
+#EXTINF:-1 tvg-id="GODTV.uk@USA" tvg-logo="https://i.imgur.com/hW4g2oe.png" group-title="United States",GOD TV USA (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/god-tv-usa.m3u8
 #EXTINF:-1 tvg-id="GodsLearningChannel.us@KPCBDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f3/God%27s_Learning_Channel_logo_2022.png" group-title="United States",God's Learning Channel KPCB-DT (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/god-s-learning-channel-kpcb-dt.m3u8
 #EXTINF:-1 tvg-id="GolazoNetwork.us@SD" tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png" group-title="United States",Golazo Network (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/golazo-network.m3u8
-#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="United States",Golf Channel (United States) (576p)
+#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="United States",Golf Channel (United States) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/golf-channel-united-states.m3u8
 #EXTINF:-1 tvg-id="GoodLife45.us@SD" tvg-logo="https://i.imgur.com/AQfVNMK.png" group-title="United States",GoodLife 45 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/goodlife-45.m3u8
@@ -1585,6 +1593,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/leominster-tv-public.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/lex-tv.m3u8
 #EXTINF:-1 tvg-id="LGTV.us@SD" tvg-logo="https://i.imgur.com/d5w2pT4.png" group-title="United States",LGTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/lgtv.m3u8
+#EXTINF:-1 tvg-id="Lifetime.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="United States",Lifetime (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/lifetime.m3u8
 #EXTINF:-1 tvg-id="LifetimeMovies.us@East" tvg-logo="https://i.imgur.com/BWmqYTO.png" group-title="United States",Lifetime Movies (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/lifetime-movies.m3u8
 #EXTINF:-1 tvg-id="LifevisionTV.us@SD" tvg-logo="" group-title="United States",LifevisionTV (406p) [Not 24/7]
@@ -1621,7 +1631,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/llbn-tv-latino.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/llbn-tv-romanian.m3u8
 #EXTINF:-1 tvg-id="LLBNTVSouthAsia.us@SD" tvg-logo="https://i.imgur.com/WsOfy19.png" group-title="United States",LLBN TV South Asia (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/llbn-tv-south-asia.m3u8
-#EXTINF:-1 tvg-id="LocalNow.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/LocalNow_logo_2020.png/500px-LocalNow_logo_2020.png" group-title="United States",Local Now (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="LocalNow.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/LocalNow_logo_2020.png/500px-LocalNow_logo_2020.png" group-title="United States",Local Now
 https://echo-tv.mehmetbahar196842.workers.dev/local-now.m3u8
 #EXTINF:-1 tvg-id="Localish.us@SD" tvg-logo="https://i.imgur.com/ACEbGD5.png" group-title="United States",Localish (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/localish.m3u8
@@ -1725,6 +1735,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/mega-tv-united-states-wsbs-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/merit-street.m3u8
 #EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-logo="https://new.opencaster.com/uploads/logos/logo_14_1752798826.png" group-title="United States",Metaleitor TV
 https://echo-tv.mehmetbahar196842.workers.dev/metaleitor-tv.m3u8
+#EXTINF:-1 tvg-id="MeTV.us@SD" tvg-logo="https://play-lh.googleusercontent.com/PO0C2_-FdOtMVn1rw_Q0_iystfcf6Ab8h1Q37P8fEgSLuAkQJBCI9kax_FIkUgXppgs4" group-title="United States",MeTV
+https://echo-tv.mehmetbahar196842.workers.dev/metv.m3u8
 #EXTINF:-1 tvg-id="MeTVToons.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" group-title="United States",MeTV Toons
 https://echo-tv.mehmetbahar196842.workers.dev/metv-toons.m3u8
 #EXTINF:-1 tvg-id="MidnightPulp.us@SD" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png" group-title="United States",Midnight Pulp (1080p)
@@ -1755,6 +1767,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/mission-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/misterios-sin-resolver.m3u8
 #EXTINF:-1 tvg-id="MLB.us@SD" tvg-logo="https://i.imgur.com/ym3su2J.png" group-title="United States",MLB (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mlb.m3u8
+#EXTINF:-1 tvg-id="MLBNetwork.us@SD" tvg-logo="https://i.imgur.com/sA5V39D.png" group-title="United States",MLB Network (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mlb-network.m3u8
 #EXTINF:-1 tvg-id="MMATV.us@SD" tvg-logo="https://i.imgur.com/Qxco1eW.png" group-title="United States",MMA TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/mma-tv.m3u8
 #EXTINF:-1 tvg-id="MNT.us@KCTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/960px-MyNetworkTV_2D_Logo.svg.png" group-title="United States",MNT KCTV (1080p) [Geo-blocked]
@@ -1903,6 +1917,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/nbc-comedy-vault.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-lx-home.m3u8
 #EXTINF:-1 tvg-id="NBCNewsNOW.us@SD" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="United States",NBC News NOW (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-news-now.m3u8
+#EXTINF:-1 tvg-id="NBCSportsBoston.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/NBC_Sports_Boston.png/960px-NBC_Sports_Boston.png" group-title="United States",NBC Sports Boston (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nbc-sports-boston.m3u8
+#EXTINF:-1 tvg-id="NBCSportsCaliforniaPlus.us@HD" tvg-logo="" group-title="United States",NBC Sports California Plus (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/nbc-sports-california-plus.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="United States",NBC Sports NOW (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-sports-now.m3u8
 #EXTINF:-1 tvg-id="NBCLX.us@SD" tvg-logo="https://i.imgur.com/5iT7hEa.png" group-title="United States",NBCLX (1080p)
@@ -1967,6 +1985,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/newsy.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nfl-channel.m3u8
 #EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="United States",NFL Network (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nfl-network.m3u8
+#EXTINF:-1 tvg-id="NFLRedZone.us@SD" tvg-logo="https://i.imgur.com/5lPqQj5.png" group-title="United States",NFL RedZone (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/nfl-redzone.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us@SD" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="United States",NHL Network (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nhl-network.m3u8
 #EXTINF:-1 tvg-id="NHRATV.us@SD" tvg-logo="https://i.imgur.com/jZgcm4k.png" group-title="United States",NHRA TV (1080p)
@@ -2775,6 +2795,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/tosh-0.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/totally-turtles.m3u8
 #EXTINF:-1 tvg-id="ToughJobs.us@SD" tvg-logo="https://images.pluto.tv/channels/65c69bf23ef47d0008583967/colorLogoPNG.png" group-title="United States",Tough Jobs
 https://echo-tv.mehmetbahar196842.workers.dev/tough-jobs.m3u8
+#EXTINF:-1 tvg-id="TravelChannel.us@East" tvg-logo="https://i.imgur.com/RmHGeP1.png" group-title="United States",Travel Channel (United States) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/travel-channel-united-states.m3u8
 #EXTINF:-1 tvg-id="TribecaChannel.us@SD" tvg-logo="https://i.imgur.com/JCpFAll.png" group-title="United States",Tribeca Channel (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tribeca-channel.m3u8
 #EXTINF:-1 tvg-id="TrueCrimeNetwork.us@SD" tvg-logo="https://www.truecrimenetworktv.com/sites/all/themes/jntheme/images/tcnetwork-logo-main.png" group-title="United States",True Crime Network (1080p) [Geo-blocked]
@@ -2783,7 +2805,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/true-crime-network.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/true-crime-now.m3u8
 #EXTINF:-1 tvg-id="TrueHistory.us@SD" tvg-logo="https://i.imgur.com/1BHDGXx.png" group-title="United States",True History (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/true-history.m3u8
-#EXTINF:-1 tvg-id="truTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png" group-title="United States",truTV (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="truTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png" group-title="United States",truTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/trutv.m3u8
 #EXTINF:-1 tvg-id="truTV.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png" group-title="United States",truTV West (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/trutv-west.m3u8
@@ -2895,6 +2917,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/unimas-kftr-dt.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-kuvn-dt.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@Mountain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas Mountain (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-mountain.m3u8
+#EXTINF:-1 tvg-id="UniMas.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" http-referrer="https://tv.univision.com" group-title="United States",UniMas West (1080p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://tv.univision.com
+https://echo-tv.mehmetbahar196842.workers.dev/unimas-west.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@WFUTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/WFUT-DT_(2021).svg/960px-WFUT-DT_(2021).svg.png" group-title="United States",UniMas WFUT-DT (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-wfut-dt.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@WXTVDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas WXTV-DT (1080p)
@@ -2922,7 +2947,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/univision-wltv-dt.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/univision-tlnovelas.m3u8
 #EXTINF:-1 tvg-id="UnsolvedMysteries.us@US" tvg-logo="https://i.imgur.com/De3khrX.png" group-title="United States",Unsolved Mysteries (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/unsolved-mysteries.m3u8
-#EXTINF:-1 tvg-id="USANetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="United States",USA Network (720p)
+#EXTINF:-1 tvg-id="USANetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="United States",USA Network (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/usa-network.m3u8
 #EXTINF:-1 tvg-id="USATODAY.us@SD" tvg-logo="https://i.imgur.com/37K0AZX.png" group-title="United States",USA TODAY (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/usa-today.m3u8
@@ -3080,6 +3105,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/wu-tang-collection.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/wvcu-lp.m3u8
 #EXTINF:-1 tvg-id="WVVHCD181.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3f/WVVH-CD_logo.png" group-title="United States",WVVH-CD 18.1 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/wvvh-cd-18-1.m3u8
+#EXTINF:-1 tvg-id="WWENetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" group-title="United States",WWE Network (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/wwe-network.m3u8
 #EXTINF:-1 tvg-id="WWONTVChannel48.us@SD" tvg-logo="https://i.imgur.com/l4qHAq6.png" group-title="United States",WWON-TV Channel 48
 https://echo-tv.mehmetbahar196842.workers.dev/wwon-tv-channel-48.m3u8
 #EXTINF:-1 tvg-id="XFCTV.us@SD" tvg-logo="https://i.imgur.com/LcfzmG0.png" group-title="United States",XFC TV (720p)

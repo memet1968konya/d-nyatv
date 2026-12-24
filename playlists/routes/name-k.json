@@ -264,7 +264,7 @@
  "kurir-tv": "https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8",
  "kus-kus": "https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8",
  "kviff-tv": "http://antik.streaming.tivio.studio/channels/HC7JIqyyvQMl0mnqbbnI/index.m3u8",
- "kvn-tv": "http://178.124.179.122:8080/KVN-TV/index.m3u8",
+ "kvn-tv": "https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv",
  "kvtn-dt-25-1": "https://jk3lzkn4lw79-hls-live.5centscdn.com/VTN2/bcaafe9ad8d42834b08e762ac58596b8.sdp/playlist.m3u8",
  "kyiv": "https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8"
 }

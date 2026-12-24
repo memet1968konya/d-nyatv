@@ -13,6 +13,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/altena-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/assen-tv.m3u8
 #EXTINF:-1 tvg-id="AT5.nl@SD" tvg-logo="https://i.imgur.com/iAiSlEL.png" group-title="Netherlands",AT5 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/at5.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@Netherlands" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Netherlands",BabyTV Netherlands
+https://echo-tv.mehmetbahar196842.workers.dev/babytv-netherlands.m3u8
 #EXTINF:-1 tvg-id="BEATTV.nl@SD" tvg-logo="https://i.imgur.com/egK33Dj.png" group-title="Netherlands",BEATTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/beattv.m3u8
 #EXTINF:-1 tvg-id="BNRNieuwsradio.nl@SD" tvg-logo="https://i.imgur.com/d0KLwkj.png" group-title="Netherlands",BNR Nieuwsradio (720p) [Geo-blocked]

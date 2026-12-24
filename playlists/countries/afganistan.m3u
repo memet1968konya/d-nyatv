@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4Afghanistan.fr@SD" tvg-logo="" group-title="Afghanistan",4 Afghanistan
 https://echo-tv.mehmetbahar196842.workers.dev/4-afghanistan.m3u8
+#EXTINF:-1 tvg-id="11TV.af@SD" tvg-logo="https://i.imgur.com/0Ey0nMc.png" group-title="Afghanistan",11 TV [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/11-tv.m3u8
 #EXTINF:-1 tvg-id="ABNAfghanistan.us@SD" tvg-logo="https://i.imgur.com/LI30mAt.png" group-title="Afghanistan",ABN Afghanistan (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/abn-afghanistan.m3u8
 #EXTINF:-1 tvg-id="AfghanNobelMovies.ca@SD" tvg-logo="https://i.ibb.co/zfdbVSm/logo-1.png" group-title="Afghanistan",Afghan Nobel Movies (720p)

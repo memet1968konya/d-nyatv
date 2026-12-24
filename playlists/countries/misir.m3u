@@ -3,6 +3,10 @@
 https://echo-tv.mehmetbahar196842.workers.dev/aghapy-tv.m3u8
 #EXTINF:-1 tvg-id="AlGhadTV.eg@SD" tvg-logo="https://i.imgur.com/ga6NXb9.png" group-title="Egypt",Al Ghad TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-ghad-tv.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg@SD" tvg-logo="https://i.imgur.com/5GVcS8t.png" group-title="Egypt",Al Kahera Wal Nas 2 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/al-kahera-wal-nas-2.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas.eg@SD" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png" group-title="Egypt",Al Kahera Wal Nas (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/al-kahera-wal-nas.m3u8
 #EXTINF:-1 tvg-id="AlMasriyah.eg@SD" tvg-logo="https://i.ibb.co/Kx7wmXCQ/almasriya.png" group-title="Egypt",Al Masriyah (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-masriyah.m3u8
 #EXTINF:-1 tvg-id="AlQaheraNews.eg@SD" tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="Egypt",Al Qahera News (1080p)
@@ -66,5 +70,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/nogoumfmtv.m3u8
 #EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg@SD" tvg-logo="https://i.imgur.com/dGlKoLW.png" http-referrer="https://rotana.net/" group-title="Egypt",Rotana Cinema Egypt (1080p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://echo-tv.mehmetbahar196842.workers.dev/rotana-cinema-egypt.m3u8
+#EXTINF:-1 tvg-id="TeN.eg@SD" tvg-logo="https://i.imgur.com/gMnn6PD.png" group-title="Egypt",TeN (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/ten.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="Egypt",Watan TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/watan-tv.m3u8
