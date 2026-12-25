@@ -384,6 +384,7 @@
  "dt-play": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
  "dtv-8": "https://watch.davestv8.com/hls/stream.m3u8",
  "dtv-den-bosch": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+ "dtv-honduras": "https://streaming.onnethn.com/DTV/index.m3u8",
  "dtv-hungary": "http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8",
  "dtv-maashorst": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live",
  "dtv-oss-bernheze": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live",

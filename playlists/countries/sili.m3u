@@ -396,6 +396,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/turismo-travel-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/turno.m3u8
 #EXTINF:-1 tvg-id="TV5Linares.cl@SD" tvg-logo="https://i.imgur.com/PNKlJBj.png" group-title="Chile",TV5 Linares (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv5-linares.m3u8
+#EXTINF:-1 tvg-id="TVChile.cl@SD" tvg-logo="https://i.imgur.com/oYFto0V.png" group-title="Chile",TV Chile (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-chile.m3u8
 #EXTINF:-1 tvg-id="TVSenado.cl@SD" tvg-logo="https://i.imgur.com/CNUZ6ig.png" group-title="Chile",TV Senado (Chile) (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-senado-chile.m3u8
 #EXTINF:-1 tvg-id="TVShowFortaleza.br@SD" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" group-title="Chile",TV Show Fortaleza (720p)

@@ -103,7 +103,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/tv-west.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tvc-nigeria.m3u8
 #EXTINF:-1 tvg-id="UTVAfrica.ng@SD" tvg-logo="https://www.utvafrica.com/images/utv-logo.png" group-title="Nigeria",UTV Africa (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/utv-africa.m3u8
-#EXTINF:-1 tvg-id="WaffiTV.ng@SD" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" group-title="Nigeria",Waffi TV (240p)
+#EXTINF:-1 tvg-id="WaffiTV.ng@SD" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" group-title="Nigeria",Waffi TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/waffi-tv.m3u8
 #EXTINF:-1 tvg-id="WapTV.ng@SD" tvg-logo="https://i.imgur.com/Djng8pI.png" group-title="Nigeria",Wap TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/wap-tv.m3u8

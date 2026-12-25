@@ -439,6 +439,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cctv-4-asia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cctv-4-europe.m3u8
 #EXTINF:-1 tvg-id="CelebTVUK.uk@HD" tvg-logo="https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png" group-title="International",Celeb TV UK (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/celeb-tv-uk.m3u8
+#EXTINF:-1 tvg-id="CelestialClassicMovies.hk@SD" tvg-logo="https://i.imgur.com/1VhXilw.png" group-title="International",Celestial Classic Movies
+https://echo-tv.mehmetbahar196842.workers.dev/celestial-classic-movies.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="International",CGTN (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cgtn.m3u8
 #EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-logo="https://i.imgur.com/AkFFrS7.png" group-title="International",CGTN Arabic (1080p)
