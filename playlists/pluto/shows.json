@@ -526,13 +526,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -686,13 +686,13 @@
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
  },
  {
   "name": "Die Australien-Saga",
@@ -1145,14 +1145,14 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf85e67a5624e68d6c7063/standard2_3_1793033702956.jpg?format=webp"
  },
  {
-  "name": "Jesus von Nazareth",
-  "url": "https://pluto.tv/gsa/shows/jesus-von-nazareth/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6ae9cb59a586c4b3c9a32cb5/poster_1793706841808.jpg?format=webp"
- },
- {
   "name": "Julia – Wege zum Glück",
   "url": "https://pluto.tv/gsa/shows/julia-wege-zum-gluck/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a211190a87694f9962c6b90/poster_1780553161764.jpg?format=webp"
+ },
+ {
+  "name": "Just Tattoo Of Us",
+  "url": "https://pluto.tv/gsa/shows/just-tattoo-of-us-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60c0e800413741001af9c1cb/standard2_3_1790722088911.jpg?format=webp"
  },
  {
   "name": "Karagül – Black Rose",
@@ -1440,6 +1440,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6667f5f0fe060c00134efc3d/poster.jpg?format=webp"
  },
  {
+  "name": "Primetime",
+  "url": "https://pluto.tv/gsa/shows/primetime-ptv4/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/698321a6cd24a9501ef2b664/poster_1770201512216.jpg?format=webp"
+ },
+ {
   "name": "Profiling Paris",
   "url": "https://pluto.tv/gsa/shows/profiling-paris-vod/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a799b170218a8f8ee4d4b20/poster_1786358201389.jpg?format=webp"
@@ -1473,6 +1478,11 @@
   "name": "Rick Azas",
   "url": "https://pluto.tv/gsa/shows/rick-azas/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
+ },
+ {
+  "name": "Roast Battle",
+  "url": "https://pluto.tv/gsa/shows/roast-battle-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f4803ea17dc86001a79e17e/standard2_3_1790722089402.jpg?format=webp"
  },
  {
   "name": "Room Raiders",
@@ -1598,11 +1608,6 @@
   "name": "Star Trek: Lower Decks",
   "url": "https://pluto.tv/gsa/shows/star-trek-lower-decks-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6970e22351ef20e55565c17b/standard2_3_1773855765118.jpg?format=webp"
- },
- {
-  "name": "Star Trek: Short Treks",
-  "url": "https://pluto.tv/gsa/shows/star-trek-short-treks-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65ae3556debc810013c6aa8a/standard2_3_1790722443794.jpg?format=webp"
  },
  {
   "name": "Star Trek: The Next Generation",
@@ -1825,11 +1830,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6435586c8cd0fd001a29571a/standard2_3_1784886481278.jpg?format=webp"
  },
  {
-  "name": "Unentdeckt – Mörder unter uns",
-  "url": "https://pluto.tv/gsa/shows/killer-in-plain-sight-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65095230c564500013aa4798/poster.jpg?format=webp"
- },
- {
   "name": "Unheimliche Begegnungen",
   "url": "https://pluto.tv/gsa/shows/close-encounters-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf6c58bbd3ac7fc59340ec/poster_1793027161467.jpg?format=webp"
@@ -1880,9 +1880,19 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b16d0f8fe67523d97c968ee/standard2_3_1796657401708.jpg?format=webp"
  },
  {
+  "name": "Wipeout Canada",
+  "url": "https://pluto.tv/gsa/shows/wipeout-canada-ptv2/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf66/poster_1784613016851.jpg?format=webp"
+ },
+ {
   "name": "Women Behind Bars",
   "url": "https://pluto.tv/gsa/shows/women-behind-bars-1-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b574df31b5b82067e262599/poster.jpg?format=webp"
+ },
+ {
+  "name": "World Finals",
+  "url": "https://pluto.tv/gsa/shows/world-finals-ptv4/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/69832ba8cd24a9501ef58f06/poster_1770204073915.jpg?format=webp"
  },
  {
   "name": "World Poker Tour",
