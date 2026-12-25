@@ -17,6 +17,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/alwifak-news-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/arabica-tv.m3u8
 #EXTINF:-1 tvg-id="AssiratTV.ir@SD" tvg-logo="https://i.imgur.com/ps4Gtj0.png" group-title="Lebanon",Assirat TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/assirat-tv.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Lebanon",Cartoon Network CEE France (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-france.m3u8
 #EXTINF:-1 tvg-id="CharityTV.lb@SD" tvg-logo="https://i.imgur.com/U9z8WBY.png" group-title="Lebanon",Charity TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/charity-tv.m3u8
 #EXTINF:-1 tvg-id="FutureTV.lb@SD" tvg-logo="https://i.imgur.com/OaqEpwe.png" group-title="Lebanon",Future TV (1080p)

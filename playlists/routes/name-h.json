@@ -140,7 +140,7 @@
  "hispan-tv": "https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8",
  "histoire-tv": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8",
  "historia": "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8",
- "historia-hd": "https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8",
+ "historia-hd": "http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8",
  "historia-y-vida": "https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8",
  "history-2-latin-america": "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
  "history-2-latin-america-brazil": "http://45.177.114.114/HISTORY_2/index.m3u8",

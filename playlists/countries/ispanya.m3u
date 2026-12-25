@@ -334,7 +334,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/guada-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hamaika-telebista.m3u8
 #EXTINF:-1 tvg-id="Historia.es@SD" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="Spain",Historia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/historia.m3u8
-#EXTINF:-1 tvg-id="Historia.es@HD" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="Spain",Historia HD (1080p)
+#EXTINF:-1 tvg-id="Historia.es@HD" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="Spain",Historia HD (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/historia-hd.m3u8
 #EXTINF:-1 tvg-id="HistoriaYVida.es@SD" tvg-logo="https://i.imgur.com/56ZtCA1.png" group-title="Spain",Historia Y Vida (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/historia-y-vida.m3u8

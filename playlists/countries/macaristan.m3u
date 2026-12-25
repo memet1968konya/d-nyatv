@@ -38,6 +38,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/berente-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/btv-hungary.m3u8
 #EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu@SD" tvg-logo="https://i.imgur.com/CqqWtzo.png" group-title="Hungary",Budapest Europa Televizio (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/budapest-europa-televizio.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Hungary",Cartoon Network CEE
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee.m3u8
 #EXTINF:-1 tvg-id="CityTV.hu@SD" tvg-logo="https://i.imgur.com/u0AKhzj.png" group-title="Hungary",City TV (Hungary)
 https://echo-tv.mehmetbahar196842.workers.dev/city-tv-hungary.m3u8
 #EXTINF:-1 tvg-id="CoolTV.hu@SD" tvg-logo="https://i.imgur.com/rXJtthd.png" group-title="Hungary",Cool TV (Hungary) (1080p) [Geo-blocked]

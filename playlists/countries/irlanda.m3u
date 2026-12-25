@@ -23,6 +23,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cula4.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/discovery-channel-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="Ireland",DMAX (United Kingdom) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-united-kingdom.m3u8
+#EXTINF:-1 tvg-id="DublinCommunityTelevision.ie@SD" tvg-logo="https://i.imgur.com/Jmvq8qA.png" group-title="Ireland",Dublin Community Television (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/dublin-community-television.m3u8
 #EXTINF:-1 tvg-id="GeordieShore.de@GB" tvg-logo="https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png" group-title="Ireland",Geordie Shore (Germany) GB
 https://echo-tv.mehmetbahar196842.workers.dev/geordie-shore-germany-gb.m3u8
 #EXTINF:-1 tvg-id="HorseCountryTV.uk@SD" tvg-logo="https://i.imgur.com/1x6zYZr.png" group-title="Ireland",Horse & Country TV (1080p)

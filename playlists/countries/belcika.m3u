@@ -21,6 +21,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/bx1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/canal-z.m3u8
 #EXTINF:-1 tvg-id="CanalZoom.be@SD" tvg-logo="https://i.imgur.com/JUNP8Rx.png" group-title="Belgium",Canal Zoom [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/canal-zoom.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Belgium",Cartoon Network CEE France (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-france.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Belgium",Comedy Central (France) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-france.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Belgium",Disney Channel (Belgium)

@@ -3,6 +3,8 @@
 https://echo-tv.mehmetbahar196842.workers.dev/4-fun-kids.m3u8
 #EXTINF:-1 tvg-id="4FunTV.pl@SD" tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="Poland",4 Fun TV (288p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/4-fun-tv.m3u8
+#EXTINF:-1 tvg-id="13Ulica.pl@SD" tvg-logo="https://i.imgur.com/0gCNnLq.png" group-title="Poland",13 Ulica (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/13-ulica.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Poland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Poland",AMC Europe Poland (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/amc-europe-poland.m3u8
 #EXTINF:-1 tvg-id="AmericanCrimeChannel.pl@Poland" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png" group-title="Poland",American Crime Channel (720p)
@@ -35,10 +37,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/btb-info.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/buzzfeed-unsolved.m3u8
 #EXTINF:-1 tvg-id="CarCityAdventures.pl@SD" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/bd356b80-79d9-46ff-9674-e69aaf10022f-width200-quality90.jpeg" group-title="Poland",Car City Adventures (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/car-city-adventures.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Poland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Poland",Cartoon Network CEE Poland (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-poland.m3u8
 #EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl@SD" tvg-logo="https://i.imgur.com/kSZCvah.png" group-title="Poland",Crime + Investigation Polsat (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/crime-investigation-polsat.m3u8
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee@SD" tvg-logo="https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png" group-title="Poland",CTV Dla Ciebie TV
 https://echo-tv.mehmetbahar196842.workers.dev/ctv-dla-ciebie-tv.m3u8
+#EXTINF:-1 tvg-id="DaVinci.pl@SD" tvg-logo="https://i.imgur.com/V8AUJP6.png" group-title="Poland",Da Vinci (404p)
+https://echo-tv.mehmetbahar196842.workers.dev/da-vinci-2.m3u8
 #EXTINF:-1 tvg-id="DiscoPoloMusic.pl@SD" tvg-logo="https://i.imgur.com/ZZbuTv7.png" group-title="Poland",Disco Polo Music (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/disco-polo-music.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Poland",Disney Channel (Poland) HD (1080p)
@@ -82,6 +88,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/filmbox-emotion.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/filmbox-hits.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Poland" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" group-title="Poland",FILMBOX+ One (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/filmbox-one.m3u8
+#EXTINF:-1 tvg-id="Fox.pl@SD" tvg-logo="https://i.imgur.com/hSDN9YQ.png" group-title="Poland",Fox (Poland)
+https://echo-tv.mehmetbahar196842.workers.dev/fox-poland.m3u8
 #EXTINF:-1 tvg-id="GloryKickboxing.us@Poland" tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="Poland",Glory Kickboxing Poland (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/glory-kickboxing-poland.m3u8
 #EXTINF:-1 tvg-id="Grjngo.pl@SD" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/22c730ab-2e9f-47dc-b35a-ad8c081fec40-width200-quality90.jpeg" group-title="Poland",Grjngo (720p)

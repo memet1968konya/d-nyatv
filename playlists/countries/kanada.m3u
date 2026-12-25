@@ -45,7 +45,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/bob-l-eponge.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bonanza-ca.m3u8
 #EXTINF:-1 tvg-id="BondiRescue.us@CA" tvg-logo="https://images.pluto.tv/channels/66166989635c7500084105a2/colorLogoPNG.png" group-title="Canada",Bondi Rescue (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bondi-rescue.m3u8
-#EXTINF:-1 tvg-id="Bravo.us@East" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="Canada",Bravo (1080p)
+#EXTINF:-1 tvg-id="Bravo.ca@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png" group-title="Canada",Bravo (Canada) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bravo-canada.m3u8
+#EXTINF:-1 tvg-id="Bravo.us@East" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="Canada",Bravo (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bravo.m3u8
 #EXTINF:-1 tvg-id="BritishComedy.us@CA" tvg-logo="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png" group-title="Canada",British Comedy
 https://echo-tv.mehmetbahar196842.workers.dev/british-comedy.m3u8
