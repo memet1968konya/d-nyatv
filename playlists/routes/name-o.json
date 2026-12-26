@@ -135,6 +135,7 @@
  "one-channel": "https://onechannel.siliconweb.com/one/stream/chunks.m3u8",
  "one-doco": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8",
  "one-edge": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8",
+ "one-germany-hd": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8",
  "one-golf": "http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8",
  "one-israel": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8",
  "one-malta": "https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8",

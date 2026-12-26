@@ -440,6 +440,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/rede-minas.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rede-ngt.m3u8
 #EXTINF:-1 tvg-id="RedeRC.br@SD" tvg-logo="https://i.imgur.com/y9dqo3f.png" group-title="Brazil",Rede RC (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/rede-rc.m3u8
+#EXTINF:-1 tvg-id="REDESBC.br@HD" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" group-title="Brazil",REDE SBC
+https://echo-tv.mehmetbahar196842.workers.dev/rede-sbc.m3u8
 #EXTINF:-1 tvg-id="RedeSeculo21.br@SD" tvg-logo="" group-title="Brazil",Rede Seculo 21 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rede-seculo-21.m3u8
 #EXTINF:-1 tvg-id="RedeSPTV.br@SD" tvg-logo="https://i.imgur.com/kh3LGAP.png" group-title="Brazil",Rede SPTV (360p)

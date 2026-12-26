@@ -39,6 +39,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/autentic-history.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/autentic-travel.m3u8
 #EXTINF:-1 tvg-id="Avatar.de@GB" tvg-logo="https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png" group-title="United Kingdom",Avatar (Germany)
 https://echo-tv.mehmetbahar196842.workers.dev/avatar-germany.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@UK" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="United Kingdom",BabyTV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/babytv.m3u8
 #EXTINF:-1 tvg-id="BBCAlba.uk@SD" tvg-logo="https://i.imgur.com/36KDxLg.png" group-title="United Kingdom",BBC Alba [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/bbc-alba.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk@UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" group-title="United Kingdom",BBC Four (720p) [Not 24/7]

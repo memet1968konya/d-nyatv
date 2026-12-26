@@ -104,7 +104,7 @@
  "el-trece-internacional-latin-america": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8",
  "el-tv": "https://live.eltv.az/live/eltv/playlist.m3u8",
  "el-watania-1": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
- "el-watania-2": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+ "el-watania-2": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
  "elbeshara-gtv": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8",
  "elche-7-tv": "https://elche7tv.gestec-video.com/hls/canal2.m3u8",
  "eldo-tv": "https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8",
