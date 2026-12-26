@@ -315,11 +315,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/629f2c0285514f0013afa0e2/poster.jpg?format=webp"
  },
  {
-  "name": "Auf Verbrecherjagd – Polizistenmord in Manchester",
-  "url": "https://pluto.tv/gsa/movies/68b17a3399a2f3e74ad5eccf/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68b17a3399a2f3e74ad5eccf/poster_1780382161647.jpg?format=webp"
- },
- {
   "name": "Aufstand in Arizona",
   "url": "https://pluto.tv/gsa/movies/690493e16538cde566cb6daf/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/690493e16538cde566cb6daf/poster_1761931295617.jpg?format=webp"
@@ -880,14 +875,19 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b22ca9ae1e49e006c34c0a0/standard2_3_1797442203607.jpg?format=webp"
  },
  {
-  "name": "Der Schrei der schwarzen Wölfe",
-  "url": "https://pluto.tv/gsa/movies/63f4e91a494735001372ac6b/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/63f4e91a494735001372ac6b/poster.jpg?format=webp"
+  "name": "Der Prinz und ich 2 - Königliche Hochzeit",
+  "url": "https://pluto.tv/gsa/movies/66bb750261ac50001431bd59/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/66bb750261ac50001431bd59/poster_1767788306372.jpg?format=webp"
  },
  {
   "name": "Der Schrei der schwarzen Wölfe",
   "url": "https://pluto.tv/gsa/movies/68adb848a64d66fd0b58964f/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68adb848a64d66fd0b58964f/poster_1778874527107.jpg?format=webp"
+ },
+ {
+  "name": "Der Schrei der schwarzen Wölfe",
+  "url": "https://pluto.tv/gsa/movies/63f4e91a494735001372ac6b/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/63f4e91a494735001372ac6b/poster.jpg?format=webp"
  },
  {
   "name": "Der Sportpenner",
@@ -1020,6 +1020,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6229c831956df9001a7e1748/poster_1767809316321.jpg?format=webp"
  },
  {
+  "name": "Die Ostsee von oben",
+  "url": "https://pluto.tv/gsa/movies/6229c835956df9001a7e1bef/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6229c835956df9001a7e1bef/poster_1767797460106.jpg?format=webp"
+ },
+ {
   "name": "Die Schneekönigin",
   "url": "https://pluto.tv/gsa/movies/5d49b1c6d73e3f5c5d02e014/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/5d49b1c6d73e3f5c5d02e014/poster.jpg?format=webp"
@@ -1043,6 +1048,11 @@
   "name": "Dragonquest",
   "url": "https://pluto.tv/gsa/movies/619388a79cf7fb001a5b67ab/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/619388a79cf7fb001a5b67ab/poster_1767987417683.jpg?format=webp"
+ },
+ {
+  "name": "Dragoon Wells Massacre",
+  "url": "https://pluto.tv/gsa/movies/64ddf541e675cb001306a6a2/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64ddf540e675cb001306a683/standard2_3_1783693442087.jpg?format=webp"
  },
  {
   "name": "Ein Cowboy Zu Weihnachten",
@@ -1380,11 +1390,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6ac8de4a7102b85b82ff5612/poster_1791549004255.jpg?format=webp"
  },
  {
-  "name": "Justin Bieber: Never Say Never",
-  "url": "https://pluto.tv/gsa/movies/64c251052273310013901752/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/64c251052273310013901752/poster.jpg?format=webp"
- },
- {
   "name": "Karate Tiger - Der letzte Kampf",
   "url": "https://pluto.tv/gsa/movies/66433629e42c230013361c58/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/66433629e42c230013361c58/poster_1782212401691.jpg?format=webp"
@@ -1503,6 +1508,11 @@
   "name": "Madagascar – Land of the Chameleons",
   "url": "https://pluto.tv/gsa/movies/5b4f7d20ceaa02ba6fa0f049/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/5b4f7d20ceaa02ba6fa0f049/poster.jpg?format=webp"
+ },
+ {
+  "name": "Madagaskar",
+  "url": "https://pluto.tv/gsa/movies/6787c50a38bbae0013d4675c/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6787c50a38bbae0013d4675c/poster.jpg?format=webp"
  },
  {
   "name": "Made In America",
@@ -1885,6 +1895,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6ac6317173415cc4aef6d1c7/poster_1791373723823.jpg?format=webp"
  },
  {
+  "name": "Star Crash – Sterne im Duell",
+  "url": "https://pluto.tv/gsa/movies/6a4f9885099657513d2e8077/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6a4f9885099657513d2e8077/poster_1787004002277.jpg?format=webp"
+ },
+ {
   "name": "Stay",
   "url": "https://pluto.tv/gsa/movies/607d86a95426cf001a3bcfff/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/607d86a75426cf001a3bcffa/standard2_3_1773911161219.jpg?format=webp"
@@ -2045,9 +2060,9 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68adb9b24f8d4a9917b4ac0b/poster_1767788405174.jpg?format=webp"
  },
  {
-  "name": "Unsere Pauker gehen in die Luft",
-  "url": "https://pluto.tv/gsa/movies/63f772d4c806d400148823c9/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/63f772d4c806d400148823c9/poster_1767798309576.jpg?format=webp"
+  "name": "Unser Doktor ist der Beste",
+  "url": "https://pluto.tv/gsa/movies/63dbaccf8c7f8e001ab20a48/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/63dbaccf8c7f8e001ab20a48/poster_1767805202461.jpg?format=webp"
  },
  {
   "name": "Unter Feinden - Walking with the Enemy",

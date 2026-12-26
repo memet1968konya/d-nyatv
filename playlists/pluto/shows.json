@@ -526,13 +526,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -885,11 +885,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60b9dafa55ae3c001373c88b/poster_1767404257842.jpg?format=webp"
  },
  {
-  "name": "Extraordinary Humans",
-  "url": "https://pluto.tv/gsa/shows/extraordinary-humans-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa92b7516100013eb15d3/poster_1767391424755.jpg?format=webp"
- },
- {
   "name": "F2: Tackling Europe",
   "url": "https://pluto.tv/gsa/shows/f2-tackling-europe-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f58fc13967d6600130807ee/poster.jpg?format=webp"
@@ -1225,6 +1220,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/67c6dd301e81deb9605b93bd/poster_1767657138735.jpg?format=webp"
  },
  {
+  "name": "Königliche Mythen entlarvt",
+  "url": "https://pluto.tv/gsa/shows/royal-historys-myths-and-secrets/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66e2b8d2e087310013f5d646/poster_1767639605641.jpg?format=webp"
+ },
+ {
   "name": "Küstenwache",
   "url": "https://pluto.tv/gsa/shows/kustenwache/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/680114a0a48bbcbd684e1e8e/standard2_3_1773854281438.jpg?format=webp"
@@ -1410,11 +1410,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/689c8137cfeec4dc2cd631e5/standard2_3_1773855001383.jpg?format=webp"
  },
  {
-  "name": "Percy Stuart",
-  "url": "https://pluto.tv/gsa/shows/percy-stuart-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60cafd15d67d6200131c439a/poster_1767401467439.jpg?format=webp"
- },
- {
   "name": "Perry Mason",
   "url": "https://pluto.tv/gsa/shows/perry-mason-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64f981a4f439aa001301b5dc/standard2_3_1789458841370.jpg?format=webp"
@@ -1478,6 +1473,11 @@
   "name": "Rick Azas",
   "url": "https://pluto.tv/gsa/shows/rick-azas/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
+ },
+ {
+  "name": "River Fighters 2020",
+  "url": "https://pluto.tv/gsa/shows/river-fighters-2020-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/61dc1212f72e7b001a6c9d12/poster.jpg?format=webp"
  },
  {
   "name": "Roast Battle",
@@ -1675,6 +1675,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2bc8a5622a48cc3ff47a2a/standard2_3_1798031526104.jpg?format=webp"
  },
  {
+  "name": "Teen Mom OG",
+  "url": "https://pluto.tv/gsa/shows/teen-mom-de-ptv3/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5cf5bce1b8aa8c89c16c300f/poster_1768003524357.jpg?format=webp"
+ },
+ {
   "name": "Teen Mom: Young & Pregnant",
   "url": "https://pluto.tv/gsa/shows/teen-mom-young-and-pregnant-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6268e2924a1dfc001300f0b5/poster_1767642484198.jpg?format=webp"
@@ -1713,6 +1718,11 @@
   "name": "The Challenge",
   "url": "https://pluto.tv/gsa/shows/the-challenge-de-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6528edc091ee7c001a9e8019/standard2_3_1787061961823.jpg?format=webp"
+ },
+ {
+  "name": "The Challenge: Champs Vs. Stars 2",
+  "url": "https://pluto.tv/gsa/shows/the-challenge-champs-vs-stars-2-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6076d8108119a5001a73f2de/poster.jpg?format=webp"
  },
  {
   "name": "The Dresden Files",
@@ -1840,11 +1850,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf6c58bbd3ac7fc59340ec/poster_1793027161467.jpg?format=webp"
  },
  {
-  "name": "Venus Club",
-  "url": "https://pluto.tv/gsa/shows/venus-club/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6afeee9de94c65a6a1c8eba5/poster_1795092126524.jpg?format=webp"
- },
- {
   "name": "Verbrechen unterm Mikroskop",
   "url": "https://pluto.tv/gsa/shows/catching-historys-criminals-the-forensic-story-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/612ddb8186e1e000167324ce/poster_1767398767082.jpg?format=webp"
@@ -1883,11 +1888,6 @@
   "name": "Will & Grace",
   "url": "https://pluto.tv/gsa/shows/will-and-grace-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b16d0f8fe67523d97c968ee/standard2_3_1796657401708.jpg?format=webp"
- },
- {
-  "name": "Wipeout Canada",
-  "url": "https://pluto.tv/gsa/shows/wipeout-canada-ptv2/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf66/poster_1784613016851.jpg?format=webp"
  },
  {
   "name": "Women Behind Bars",
