@@ -249,7 +249,7 @@
  "france-2": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
  "france-24": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
  "france-24-arabic": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
- "france-24-english": "https://freem3u.xyz/api/live/play.m3u8?vid=96",
+ "france-24-english": "https://france24.lls.pbs.org/index.m3u8",
  "france-24-spanish": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
  "france-3": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
  "france-3-cote-d-azur": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8",

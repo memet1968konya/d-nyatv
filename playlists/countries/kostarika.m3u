@@ -121,7 +121,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/tv-sur-canal-14.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tvn-14.m3u8
 #EXTINF:-1 tvg-id="UrbanoTV.cr@SD" tvg-logo="https://i.imgur.com/KVVU9PI.png" group-title="Costa Rica",Urbano TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/urbano-tv.m3u8
-#EXTINF:-1 tvg-id="VideoTourChannel.cr@SD" tvg-logo="https://i.imgur.com/zEi8eMC.png" group-title="Costa Rica",Video Tour Channel
+#EXTINF:-1 tvg-id="VideoTourChannel.cr@SD" tvg-logo="https://i.imgur.com/zEi8eMC.png" group-title="Costa Rica",Video Tour Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/video-tour-channel.m3u8
 #EXTINF:-1 tvg-id="VintageMusic.cr@SD" tvg-logo="https://i.imgur.com/KImqYnN.jpeg" group-title="Costa Rica",Vintage Music (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/vintage-music.m3u8

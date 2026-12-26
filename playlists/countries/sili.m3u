@@ -91,7 +91,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/chocolate-fm.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cinecanal-pacific.m3u8
 #EXTINF:-1 tvg-id="CiudadanoRadio.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1655_Ciudadano_Radio.png" group-title="Chile",Ciudadano Radio (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ciudadano-radio.m3u8
-#EXTINF:-1 tvg-id="ClubTV.cl@SD" tvg-logo="https://i.imgur.com/6fmQLF8.png" group-title="Chile",Club TV (720p)
+#EXTINF:-1 tvg-id="ClubTV.cl@SD" tvg-logo="https://i.imgur.com/6fmQLF8.png" group-title="Chile",Club TV (Chile) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/club-tv.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Chile",Comedy Central Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-latin-america.m3u8

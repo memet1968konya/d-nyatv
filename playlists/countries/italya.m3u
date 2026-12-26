@@ -99,6 +99,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cine34-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/class-cnbc.m3u8
 #EXTINF:-1 tvg-id="ClassTVModa.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Class-tv-moda.png/960px-Class-tv-moda.png" group-title="Italy",Class TV Moda (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/class-tv-moda.m3u8
+#EXTINF:-1 tvg-id="ClubTV.it@SD" tvg-logo="" group-title="Italy",Club TV (Italy) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/club-tv-italy.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Italy",Comedy Central (Italy) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-italy.m3u8
 #EXTINF:-1 tvg-id="CompanyTV.it@SD" tvg-logo="https://i.imgur.com/ccdwsWj.png" group-title="Italy",Company TV (720p)
@@ -265,7 +267,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/mediaset-italia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mediterraniatv.m3u8
 #EXTINF:-1 tvg-id="MedjugorjeItaliaTV.it@SD" tvg-logo="" group-title="Italy",Medjugorje Italia TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/medjugorje-italia-tv.m3u8
-#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="Italy",MGG TV
+#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="Italy",MGG TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mgg-tv.m3u8
 #EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://i.imgur.com/gAMQfUw.png" group-title="Italy",Milan TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/milan-tv.m3u8
@@ -427,8 +429,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/radiofreccia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rai-1.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" group-title="Italy",Rai 1 HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-1-hd.m3u8
-#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Italy",Rai 2 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" group-title="Italy",Rai 2 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-2.m3u8
 #EXTINF:-1 tvg-id="Rai2.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" group-title="Italy",Rai 2 HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-2-hd.m3u8

@@ -128,8 +128,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/channel-10-russia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/channel-12.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Russia",Channel One (Russia) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/channel-one-russia.m3u8
-#EXTINF:-1 tvg-id="ChannelOne.ru@HD" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Russia",Channel One (Russia) HD (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/channel-one-russia-hd.m3u8
 #EXTINF:-1 tvg-id="Channel16.ru@SD" tvg-logo="https://i.imgur.com/7tNDKHe.png" group-title="Russia",Channel-16 (406p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/channel-16-2.m3u8
 #EXTINF:-1 tvg-id="Che.ru@SD" tvg-logo="https://i.imgur.com/ZOcDGpB.png" group-title="Russia",Che! (576p)

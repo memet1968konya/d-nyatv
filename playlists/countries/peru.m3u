@@ -224,7 +224,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/master-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/media-tv.m3u8
 #EXTINF:-1 tvg-id="MegaTVJaen.pe@SD" tvg-logo="https://i.imgur.com/zK1YcpJ.png" group-title="Peru",Mega TV Jaen (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mega-tv-jaen.m3u8
-#EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe@SD" tvg-logo="https://i.imgur.com/0B04qgM.png" group-title="Peru",Metropolitana del Cuzco
+#EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe@SD" tvg-logo="https://i.imgur.com/0B04qgM.png" group-title="Peru",Metropolitana del Cuzco (768p)
 https://echo-tv.mehmetbahar196842.workers.dev/metropolitana-del-cuzco.m3u8
 #EXTINF:-1 tvg-id="MielTV.pe@SD" tvg-logo="https://i.imgur.com/dPSFrCs.png" group-title="Peru",Miel TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/miel-tv.m3u8

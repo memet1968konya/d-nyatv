@@ -21,8 +21,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/barinas-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bta-tv.m3u8
 #EXTINF:-1 tvg-id="Canal21Tachira.ve@SD" tvg-logo="https://i.imgur.com/7Tb7CF4.jpg" group-title="Venezuela",Canal 21 Tachira (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-21-tachira.m3u8
-#EXTINF:-1 tvg-id="CanalCdelZulia.ve@HD" tvg-logo="https://i.imgur.com/ew44KOZ.png" http-referrer="https://canalc.vercel.app" group-title="Venezuela",Canal C del Zulia (1080p)
-#EXTVLCOPT:http-referrer=https://canalc.vercel.app
+#EXTINF:-1 tvg-id="CanalCdelZulia.ve@HD" tvg-logo="https://i.imgur.com/ew44KOZ.png" group-title="Venezuela",Canal C del Zulia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/canal-c-del-zulia.m3u8
 #EXTINF:-1 tvg-id="CanalDiplomatico.ve@SD" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png" group-title="Venezuela",Canal Diplomatico
 https://echo-tv.mehmetbahar196842.workers.dev/canal-diplomatico.m3u8

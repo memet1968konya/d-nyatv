@@ -79,7 +79,7 @@
  "universal-cinema": "http://45.167.1.138:8000/play/a06m",
  "universal-comedy": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8",
  "universal-crime": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8",
- "universal-tv-latin-america": "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
+ "universal-tv-latin-america": "http://38.250.174.39:8199/play/a01f/index.m3u8",
  "universal-tv-latin-america-colombia": "http://38.134.250.110:8000/play/a006/index.m3u8",
  "universal-tv-latin-america-mexico": "https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8",
  "universitaria-tv": "https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8",
@@ -130,7 +130,7 @@
  "utv-iraq": "https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8",
  "utv-kenya": "https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8",
  "utv-palakkad": "https://em4qj6nedyvg-hls-live.wmncdn.net/liveunit/89b1e919eed04e59383cf820d644c20e.sdp/playlist.m3u8",
- "utv-romania": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8",
+ "utv-romania": "http://85.122.151.4:2323",
  "uva-tv": "https://www.uvatvhd.com/hls.php?file=live.m3u8",
  "uvagut-tv": "https://hls.uvagut.tv/hls/uvagut/playlist.m3u8"
 }

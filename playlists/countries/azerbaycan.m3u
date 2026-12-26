@@ -1,19 +1,43 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AnewZTV.az@SD" tvg-logo="https://i.imgur.com/Lwgdbuu.png" group-title="Azerbaijan",AnewZ TV
+https://echo-tv.mehmetbahar196842.workers.dev/anewz-tv.m3u8
 #EXTINF:-1 tvg-id="ARB24.az@SD" tvg-logo="https://i.imgur.com/mtvIFyq.png" http-referrer="https://tvstream.az/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" group-title="Azerbaijan",ARB 24
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/arb-24.m3u8
-#EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" group-title="Azerbaijan",Ayaz TV
+#EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" group-title="Azerbaijan",Ayaz TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ayaz-tv.m3u8
-#EXTINF:-1 tvg-id="AzTV.az@SD" tvg-logo="https://i.imgur.com/snBMMeH.png" group-title="Azerbaijan",Az TV
+#EXTINF:-1 tvg-id="AzTV.az@SD" tvg-logo="https://i.imgur.com/snBMMeH.png" group-title="Azerbaijan",Az TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/az-tv.m3u8
+#EXTINF:-1 tvg-id="BakuTV.az@SD" tvg-logo="https://i.imgur.com/r4FzxSg.png" group-title="Azerbaijan",Baku.TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/baku-tv.m3u8
 #EXTINF:-1 tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="Azerbaijan",CBC (Azerbaijan) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbc-azerbaijan.m3u8
 #EXTINF:-1 tvg-id="CBCSport.az@HD" tvg-logo="https://i.imgur.com/3mEdjuq.png" group-title="Azerbaijan",CBC Sport [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbc-sport.m3u8
+#EXTINF:-1 tvg-id="DunyaTV.az@SD" tvg-logo="" group-title="Azerbaijan",Dunya TV [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/dunya-tv.m3u8
+#EXTINF:-1 tvg-id="ELTV.az@SD" tvg-logo="https://i.imgur.com/tTlokZ2.png" group-title="Azerbaijan",EL TV [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/el-tv.m3u8
+#EXTINF:-1 tvg-id="IctimaiTV.az@SD" tvg-logo="https://i.imgur.com/HzY4VMo.png" group-title="Azerbaijan",Ictimai TV [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ictimai-tv.m3u8
 #EXTINF:-1 tvg-id="KanalS.az@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" group-title="Azerbaijan",Kanal S
 https://echo-tv.mehmetbahar196842.workers.dev/kanal-s.m3u8
+#EXTINF:-1 tvg-id="KapazTV.az@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png" group-title="Azerbaijan",Kapaz TV [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/kapaz-tv.m3u8
 #EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Azerbaijan",KN Music TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/kn-music-tv.m3u8
+#EXTINF:-1 tvg-id="MedeniyyetTV.az@SD" tvg-logo="https://i.imgur.com/PlvaDIa.png" group-title="Azerbaijan",Medeniyyet TV [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/medeniyyet-tv.m3u8
+#EXTINF:-1 tvg-id="RealTV.az@SD" tvg-logo="https://i.imgur.com/e2KFL0R.png" group-title="Azerbaijan",Real TV [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/real-tv.m3u8
+#EXTINF:-1 tvg-id="SesTV.az@SD" tvg-logo="https://static-media.streema.com/media/cache/3e/fb/3efb133741549123233a38b37113c293.jpg" group-title="Azerbaijan",Ses TV [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ses-tv.m3u8
+#EXTINF:-1 tvg-id="ShowPlusTV.az@SD" tvg-logo="https://i.imgur.com/Je2DGSG.jpg" group-title="Azerbaijan",Show Plus TV
+https://echo-tv.mehmetbahar196842.workers.dev/show-plus-tv.m3u8
+#EXTINF:-1 tvg-id="SpaceTV.az@SD" tvg-logo="https://i.imgur.com/ufvVQJH.png" group-title="Azerbaijan",Space TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/space-tv.m3u8
+#EXTINF:-1 tvg-id="VilayetTV.az@SD" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png" group-title="Azerbaijan",Vilayet TV
+https://echo-tv.mehmetbahar196842.workers.dev/vilayet-tv.m3u8
 #EXTINF:-1 tvg-id="XezerTV.az@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/05/Xazar_TV_Logo.png" group-title="Azerbaijan",Xezer TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/xezer-tv.m3u8

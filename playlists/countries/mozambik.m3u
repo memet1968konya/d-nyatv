@@ -4,7 +4,7 @@
 https://echo-tv.mehmetbahar196842.workers.dev/ecotv.m3u8
 #EXTINF:-1 tvg-id="MNTV.mz@SD" tvg-logo="https://mntv.co.mz/wp-content/uploads/2025/11/Prancheta-4_1-1.png" group-title="Mozambique",MNTV
 https://echo-tv.mehmetbahar196842.workers.dev/mntv.m3u8
-#EXTINF:-1 tvg-id="ReinoInfantil.mz@SD" tvg-logo="https://i.imgur.com/oAygpDw.png" group-title="Mozambique",Reino Infantil
+#EXTINF:-1 tvg-id="ReinoInfantil.mz@SD" tvg-logo="https://i.imgur.com/oAygpDw.png" group-title="Mozambique",Reino Infantil (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/reino-infantil.m3u8
 #EXTINF:-1 tvg-id="TelevisaoAcademica.mz@SD" tvg-logo="https://i.imgur.com/YmxGoPW.png" group-title="Mozambique",Televisao Academica (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/televisao-academica.m3u8

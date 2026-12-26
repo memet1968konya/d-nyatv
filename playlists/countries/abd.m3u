@@ -2173,6 +2173,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/pickleball-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pixl-tv.m3u8
 #EXTINF:-1 tvg-id="Placid.us@EastHD" tvg-logo="https://static.wikitide.net/indietvwiki/0/03/Placid_(2026).svg" group-title="United States",Placid (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/placid.m3u8
+#EXTINF:-1 tvg-id="PleasantProgrammingTheRobotMeditationChannel.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="United States",Pleasant Programming – The Robot Meditation Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/pleasant-programming-the-robot-meditation-channel.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAction.us@US" tvg-logo="https://i.imgur.com/tDapGal.png" group-title="United States",Pluto TV Action
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-action.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAdventure.us@US" tvg-logo="https://images.pluto.tv/channels/653bdb0fbdf3cf00089cc395/colorLogoPNG.png" group-title="United States",Pluto TV Adventure

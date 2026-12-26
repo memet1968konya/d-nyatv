@@ -84,7 +84,7 @@
  "global-social-tv": "https://stream.castr.com/6809124f3f3e7e594c63cf15/live_8e5d0b50206a11f08690576446b3c082/index.fmp4.m3u8",
  "global-tv-dominican-republic": "https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8",
  "global-tv-mongolia": "https://cdn4.skygo.mn/live/disk1/GlobalTV/DASH-FTA/GlobalTV.mpd",
- "global-tv-peru": "http://190.93.224.42/GLOBAL/index.m3u8",
+ "global-tv-peru": "http://38.250.174.39:8199/play/a03z/index.m3u8",
  "globaltv": "https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8",
  "globalworldtv": "https://media.streambrothers.com:1936/8052/8052/playlist.m3u8",
  "globe-tv": "https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8",

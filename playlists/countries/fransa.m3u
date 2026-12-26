@@ -265,7 +265,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/mdl.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/melody.m3u8
 #EXTINF:-1 tvg-id="Mezzo.fr@SD" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="France",Mezzo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mezzo.m3u8
-#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="France",MGG TV
+#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="France",MGG TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mgg-tv.m3u8
 #EXTINF:-1 tvg-id="MonteCarloDigitalTelevision.fr@HD" tvg-logo="https://i.imgur.com/99h8F1y.jpeg" group-title="France",Monte Carlo Digital Television (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/monte-carlo-digital-television.m3u8
@@ -369,7 +369,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/rt-france.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rtl9.m3u8
 #EXTINF:-1 tvg-id="ScienceVieTV.fr@SD" tvg-logo="https://i.imgur.com/9ELsSMI.png" group-title="France",Science & Vie TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/science-vie-tv.m3u8
-#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" group-title="France",SciFi
+#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" group-title="France",SciFi (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/scifi.m3u8
 #EXTINF:-1 tvg-id="ScreamIN.fr@SD" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="France",ScreamIN (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/screamin.m3u8
@@ -530,7 +530,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/voyages-saveurs.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/w9.m3u8
 #EXTINF:-1 tvg-id="WalkerTexasRanger.us@France" tvg-logo="https://i.imgur.com/0N7EhuD.png" group-title="France",Walker Texas Ranger
 https://echo-tv.mehmetbahar196842.workers.dev/walker-texas-ranger.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="France",Warner TV (France)
+#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="France",Warner TV (France) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/warner-tv-france.m3u8
 #EXTINF:-1 tvg-id="Yaquelaveritequicompte.us@France" tvg-logo="https://i.imgur.com/MDHN2Vc.png" group-title="France",Y'a que la verite qui compte
 https://echo-tv.mehmetbahar196842.workers.dev/y-a-que-la-verite-qui-compte.m3u8

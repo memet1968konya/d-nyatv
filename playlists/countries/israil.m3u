@@ -49,7 +49,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/fomo.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/foody.m3u8
 #EXTINF:-1 tvg-id="FreeTVComedy2.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp" group-title="Israel",FreeTV Comedy 2
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-comedy-2.m3u8
-#EXTINF:-1 tvg-id="FreeTVComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="Israel",FreeTV Comedy
+#EXTINF:-1 tvg-id="FreeTVComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="Israel",FreeTV Comedy (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-comedy.m3u8
 #EXTINF:-1 tvg-id="FreeTVDoco.il@SD" tvg-logo="https://cms.freetv.tv/uploads/doco_921225597b.webp" group-title="Israel",FreeTV Doco
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-doco.m3u8
@@ -57,7 +57,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/freetv-doco.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-drama.m3u8
 #EXTINF:-1 tvg-id="FreeTVFood.il@SD" tvg-logo="https://cms.freetv.tv/uploads/food_ce2f05de9f.webp" group-title="Israel",FreeTV Food
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-food.m3u8
-#EXTINF:-1 tvg-id="FreeTVLifestyle.il@SD" tvg-logo="https://cms.freetv.tv/uploads/lifestyle_139fcc1577.webp" group-title="Israel",FreeTV Lifestyle
+#EXTINF:-1 tvg-id="FreeTVLifestyle.il@SD" tvg-logo="https://cms.freetv.tv/uploads/lifestyle_139fcc1577.webp" group-title="Israel",FreeTV Lifestyle (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-lifestyle.m3u8
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" group-title="Israel",FreeTV Movies 10 Stars
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-10-stars.m3u8
@@ -65,21 +65,21 @@ https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-10-stars.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-action.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp" group-title="Israel",FreeTV Movies Comedy
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-comedy.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="Israel",FreeTV Movies Drama
+#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="Israel",FreeTV Movies Drama (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-drama.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesFamily.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png" group-title="Israel",FreeTV Movies Family
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-family.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="Israel",FreeTV Movies Feel Good
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-feel-good.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="Israel",FreeTV Movies Horror
+#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="Israel",FreeTV Movies Horror (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-horror.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp" group-title="Israel",FreeTV Movies Israeli
+#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp" group-title="Israel",FreeTV Movies Israeli (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-israeli.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesRomantic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp" group-title="Israel",FreeTV Movies Romantic
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-romantic.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesThriller.il@SD" tvg-logo="https://cms.freetv.tv/uploads/tvthriller_679621a6ed.png" group-title="Israel",FreeTV Movies Thriller
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-movies-thriller.m3u8
-#EXTINF:-1 tvg-id="FreeTVMusic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvmusic_b9f76bbef8.webp" group-title="Israel",FreeTV Music
+#EXTINF:-1 tvg-id="FreeTVMusic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvmusic_b9f76bbef8.webp" group-title="Israel",FreeTV Music (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-music.m3u8
 #EXTINF:-1 tvg-id="FreeTVSeriesGlobal.il@SD" tvg-logo="https://cms.freetv.tv/uploads/series_global_0b4913dd85.webp" group-title="Israel",FreeTV Series Global
 https://echo-tv.mehmetbahar196842.workers.dev/freetv-series-global.m3u8

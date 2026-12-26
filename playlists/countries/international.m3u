@@ -279,7 +279,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/axn-latin-america-south.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/axn-spin.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.us@SD" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="International",AXN White (United States) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/axn-white-united-states.m3u8
-#EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" group-title="International",Ayaz TV
+#EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" group-title="International",Ayaz TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ayaz-tv.m3u8
 #EXTINF:-1 tvg-id="AzCinema.mx@SD" tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="International",Az Cinema (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/az-cinema.m3u8
@@ -1264,7 +1264,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/mekameleen-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/memorias-tv-classic.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVFilm.co@SD" tvg-logo="https://i.imgur.com/vNfjW6Y.png" group-title="International",Memorias TV Film (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/memorias-tv-film.m3u8
-#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="International",MGG TV
+#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="International",MGG TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mgg-tv.m3u8
 #EXTINF:-1 tvg-id="MiMusicaHits.us@SD" tvg-logo="https://i.imgur.com/z9MlLFL.png" group-title="International",Mi Musica Hits (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mi-musica-hits.m3u8
@@ -1720,7 +1720,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-vida-real-latam.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWesternSerien.de@DACH" tvg-logo="https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png" group-title="International",Pluto TV Western Serien
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-serien.m3u8
-#EXTINF:-1 tvg-id="PMC.ae@SD" tvg-logo="https://i.imgur.com/AbrHI7K.png" group-title="International",PMC
+#EXTINF:-1 tvg-id="PMC.ae@SD" tvg-logo="https://i.imgur.com/AbrHI7K.png" group-title="International",PMC (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pmc.m3u8
 #EXTINF:-1 tvg-id="PMCRoyale.ae@SD" tvg-logo="" group-title="International",PMC Royale (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pmc-royale.m3u8
@@ -1887,7 +1887,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/smash-radio-tt.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/smithsonian-channel-pluto-tv-latam.m3u8
 #EXTINF:-1 tvg-id="SohailTV.ca@SD" tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png" group-title="International",Sohail TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sohail-tv.m3u8
-#EXTINF:-1 tvg-id="Somos.es@SD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="International",Somos
+#EXTINF:-1 tvg-id="Somos.es@SD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="International",Somos (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/somos.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="International",Sony Channel Andes (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sony-channel-andes.m3u8
@@ -2274,7 +2274,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/vantage-base.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/vantage-classic.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee@HD" tvg-logo="https://vantagetv.ee/vantage_dance.png" group-title="International",Vantage Dance (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/vantage-dance.m3u8
-#EXTINF:-1 tvg-id="VantageMusic.ee@HD" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="International",Vantage Music (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="VantageMusic.ee@HD" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="International",Vantage Music (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/vantage-music.m3u8
 #EXTINF:-1 tvg-id="VantageRock.ee@HD" tvg-logo="https://vantagetv.ee/vantage_rock.png" group-title="International",Vantage Rock (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/vantage-rock.m3u8
@@ -2345,7 +2345,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/yol-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/yoy-international.m3u8
 #EXTINF:-1 tvg-id="YRFMusic.in@Nepal" tvg-logo="https://i.imgur.com/mxx05Z9.png" group-title="International",YRF Music Nepal
 https://echo-tv.mehmetbahar196842.workers.dev/yrf-music-nepal.m3u8
-#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" tvg-logo="https://i.imgur.com/ZxknutA.png" group-title="International",Zee Aflam (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" tvg-logo="https://i.imgur.com/ZxknutA.png" group-title="International",Zee Aflam (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/zee-aflam.m3u8
 #EXTINF:-1 tvg-id="ZeeAlwan.ae@SD" tvg-logo="https://i.imgur.com/OLuCox7.png" group-title="International",Zee Alwan (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/zee-alwan.m3u8

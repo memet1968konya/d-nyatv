@@ -42,7 +42,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/antena-stars-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/antenaplay-events.m3u8
 #EXTINF:-1 tvg-id="AntenaSport.ro@SD" tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg" group-title="Romania",AntenaSport
 https://echo-tv.mehmetbahar196842.workers.dev/antenasport.m3u8
-#EXTINF:-1 tvg-id="ArdealTV.ro@SD" tvg-logo="https://i.imgur.com/5XwtFKd.png" group-title="Romania",Ardeal TV
+#EXTINF:-1 tvg-id="ArdealTV.ro@SD" tvg-logo="https://i.imgur.com/5XwtFKd.png" group-title="Romania",Ardeal TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ardeal-tv.m3u8
 #EXTINF:-1 tvg-id="ArgesTV.ro@SD" tvg-logo="https://i.imgur.com/qufz6nk.png" group-title="Romania",Arges TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/arges-tv.m3u8
@@ -488,7 +488,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/tvr-targu-mures.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tvr-timisoara.m3u8
 #EXTINF:-1 tvg-id="TVSat.ro@SD" tvg-logo="https://i.imgur.com/54GHZMv.png" group-title="Romania",TVSat (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tvsat.m3u8
-#EXTINF:-1 tvg-id="UTV.ro@SD" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="Romania",UTV (Romania) (576i)
+#EXTINF:-1 tvg-id="UTV.ro@SD" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="Romania",UTV (Romania) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/utv-romania.m3u8
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="Romania",Viasat Epic Drama Romania (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/viasat-epic-drama-romania.m3u8
