@@ -526,13 +526,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -668,6 +668,11 @@
   "name": "Derrick",
   "url": "https://pluto.tv/gsa/shows/derrick-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5cff784c1462a9ddb5cbeef5/standard2_3_1785403801553.jpg?format=webp"
+ },
+ {
+  "name": "Despoten",
+  "url": "https://pluto.tv/gsa/shows/despoten-1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b51c41a6a2c9acc73666655/poster.jpg?format=webp"
  },
  {
   "name": "Deutschland grillt - Feuer und Flamme für grenzenlosen Genuss",
@@ -1105,11 +1110,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b217852ae73cc0560c330d7/poster.jpg?format=webp"
  },
  {
-  "name": "Imperien der Vergangenheit",
-  "url": "https://pluto.tv/gsa/shows/empire-games-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a759e90f672c3d2df4f8ab3/poster_1786093201844.jpg?format=webp"
- },
- {
   "name": "In kleiner Runde",
   "url": "https://pluto.tv/gsa/shows/in-kleiner-runde/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6af71efd5f66dc5a854436d0/poster_1794580258784.jpg?format=webp"
@@ -1210,6 +1210,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a17f061114ca7fcbe50573d/poster_1787157362702.jpg?format=webp"
  },
  {
+  "name": "Kommissarin Lund - Das Verbrechen",
+  "url": "https://pluto.tv/gsa/shows/kommissarin-lund-das-verbrechen/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/681b64bcafe56ba72e017e60/poster_1767657139776.jpg?format=webp"
+ },
+ {
   "name": "Kräuterwelten",
   "url": "https://pluto.tv/gsa/shows/krauterwelten/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60c87fb9adcfc00013d4aa7d/poster_1767396052570.jpg?format=webp"
@@ -1218,11 +1223,6 @@
   "name": "Kurz vor Ewig - Wie wir den Code des Alterns knacken",
   "url": "https://pluto.tv/gsa/shows/more-life-decoding-the-secret-of-aging/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/67c6dd301e81deb9605b93bd/poster_1767657138735.jpg?format=webp"
- },
- {
-  "name": "Königliche Mythen entlarvt",
-  "url": "https://pluto.tv/gsa/shows/royal-historys-myths-and-secrets/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66e2b8d2e087310013f5d646/poster_1767639605641.jpg?format=webp"
  },
  {
   "name": "Küstenwache",
@@ -1440,11 +1440,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/698321a6cd24a9501ef2b664/poster_1770201512216.jpg?format=webp"
  },
  {
-  "name": "Profiling Paris",
-  "url": "https://pluto.tv/gsa/shows/profiling-paris-vod/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a799b170218a8f8ee4d4b20/poster_1786358201389.jpg?format=webp"
- },
- {
   "name": "Rachs 5€-Küche",
   "url": "https://pluto.tv/gsa/shows/rachs-5euro-kuche/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66d02d5446be43001396cb7d/poster.jpg?format=webp"
@@ -1635,11 +1630,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/68a318a306254fd0f6708ead/standard2_3_1773854281184.jpg?format=webp"
  },
  {
-  "name": "Strongman Champions League",
-  "url": "https://pluto.tv/gsa/shows/strongman-champions-league-1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5db71ca0d38336c389595f43/poster_1784263429662.jpg?format=webp"
- },
- {
   "name": "Städte am Meer",
   "url": "https://pluto.tv/gsa/shows/stadte-am-meer-1-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b98c597e75b237082025350/poster_1785356193419.jpg?format=webp"
@@ -1673,11 +1663,6 @@
   "name": "Taxi",
   "url": "https://pluto.tv/gsa/shows/taxi-ptv9/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2bc8a5622a48cc3ff47a2a/standard2_3_1798031526104.jpg?format=webp"
- },
- {
-  "name": "Teen Mom OG",
-  "url": "https://pluto.tv/gsa/shows/teen-mom-de-ptv3/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5cf5bce1b8aa8c89c16c300f/poster_1768003524357.jpg?format=webp"
  },
  {
   "name": "Teen Mom: Young & Pregnant",
@@ -1813,6 +1798,11 @@
   "name": "Total Wipeout UK",
   "url": "https://pluto.tv/gsa/shows/total-wipeout-uk-ptv2/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf64/standard2_3_1797615022206.jpg?format=webp"
+ },
+ {
+  "name": "Trackmasters",
+  "url": "https://pluto.tv/gsa/shows/trackmasters-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60ace57267fa53001308ffec/poster.jpg?format=webp"
  },
  {
   "name": "Trajectory: Meilenstiene in der Erkundungs des Weltraums",
