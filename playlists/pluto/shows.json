@@ -526,13 +526,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -1620,6 +1620,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6970e22351ef20e55565c17b/standard2_3_1773855765118.jpg?format=webp"
  },
  {
+  "name": "Star Trek: Short Treks",
+  "url": "https://pluto.tv/gsa/shows/star-trek-short-treks-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65ae3556debc810013c6aa8a/standard2_3_1790722443794.jpg?format=webp"
+ },
+ {
   "name": "Star Trek: The Next Generation",
   "url": "https://pluto.tv/gsa/shows/star-trek-the-next-generation-ptv5/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/697a0850cd24a9501e1b3b61/standard2_3_1785359161578.jpg?format=webp"
@@ -1805,11 +1810,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf64/standard2_3_1797615022206.jpg?format=webp"
  },
  {
-  "name": "Trackmasters",
-  "url": "https://pluto.tv/gsa/shows/trackmasters-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60ace57267fa53001308ffec/poster.jpg?format=webp"
- },
- {
   "name": "Trajectory: Meilenstiene in der Erkundungs des Weltraums",
   "url": "https://pluto.tv/gsa/shows/trajectory-milestones-in-space-exploration-ptv6/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/68d40158e466f791b59dbb76/poster_1790722442340.jpg?format=webp"
@@ -1855,11 +1855,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/69a53de05791ba8c1367f847/poster_1772436960997.jpg?format=webp"
  },
  {
-  "name": "Viper",
-  "url": "https://pluto.tv/gsa/shows/viper-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b7caa0ab3edd0013f7ccd2/poster_1787005802480.jpg?format=webp"
- },
- {
   "name": "Voll daneben, voll im Leben",
   "url": "https://pluto.tv/gsa/shows/freaks-and-geeks-series/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5ef24c16f44321001a7bf39f/standard2_3_1793003401281.jpg?format=webp"
@@ -1888,6 +1883,11 @@
   "name": "Wipeout Australia",
   "url": "https://pluto.tv/gsa/shows/wipeout-australia-ptv2/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f593f77ef4cad2da95e/poster_1784613013936.jpg?format=webp"
+ },
+ {
+  "name": "Wipeout Canada",
+  "url": "https://pluto.tv/gsa/shows/wipeout-canada-ptv2/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf66/poster_1784613016851.jpg?format=webp"
  },
  {
   "name": "Women Behind Bars",
