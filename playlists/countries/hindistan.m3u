@@ -1386,7 +1386,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/shubh-cinema-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/shubh-tv.m3u8
 #EXTINF:-1 tvg-id="ShubhsandeshTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV/images/LOGO_HD/image.png" group-title="India",Shubhsandesh TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/shubhsandesh-tv.m3u8
-#EXTINF:-1 tvg-id="SindhTV.in@SD" tvg-logo="https://papaji.freetvindia.com/media/Sindth_TV.png" group-title="India",Sindh TV (India) (720p)
+#EXTINF:-1 tvg-id="SindhTV.in@SD" tvg-logo="https://papaji.freetvindia.com/media/Sindth_TV.png" group-title="India",Sindh TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/sindh-tv-india.m3u8
 #EXTINF:-1 tvg-id="SiriKannada.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143790_ld_h9_aa.png?lock=720x540" group-title="India",Siri Kannada (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/siri-kannada.m3u8

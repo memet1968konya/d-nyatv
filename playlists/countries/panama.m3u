@@ -45,8 +45,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/super-q-panama.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/telemetro.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Panama",TNT Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america.m3u8
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="Panama",TNT Series Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america.m3u8
 #EXTINF:-1 tvg-id="TropiQ997FM.pa@SD" tvg-logo="https://i.imgur.com/5rPdHhb.png" group-title="Panama",Tropi Q 99.7 FM (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tropi-q-99-7-fm.m3u8
 #EXTINF:-1 tvg-id="TVMax.pa@SD" tvg-logo="https://i.imgur.com/XcrkfGh.png" group-title="Panama",TVMax (1080p)

@@ -105,7 +105,6 @@
  "on-life": "https://freem3u.xyz/api/live/play.m3u8?vid=188",
  "on-movies": "https://freem3u.xyz/api/live/play.m3u8?vid=181",
  "on-music": "https://freem3u.xyz/api/live/play.m3u8?vid=185",
- "on-news-hd": "http://103.250.28.74:8000/play/a046/index.m3u8",
  "on-o2tv": "https://freem3u.xyz/api/live/play.m3u8?vid=136",
  "on-patrol-live": "https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8",
  "on-phim-viet": "https://vmttv.dpdns.org/tv360?id=175",

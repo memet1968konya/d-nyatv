@@ -128,7 +128,6 @@
  "62bba9339cf904561c41": "http://ott-7.sevstar.net/belarus24/index.m3u8",
  "62bd8264a33c6a6f2724": "https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8",
  "62c94fea9a8040e75504": "https://euhls.persiana.live/hls/stream.m3u8",
- "62c9728e89aef9ec3bf8": "http://103.250.28.74:8000/play/a04k/index.m3u8",
  "62cbf7624b0782becc20": "https://cdn1.etbon.eus/oc1/index.m3u8",
  "62d435474bb1ef703169": "https://tgn.bozztv.com/watc57/watc57-2/watc57-2/index.m3u8",
  "62d4976281b0fcfea321": "https://rpn.bozztv.com/ignitelive/ignitetv/ignitetv/tracks-v1a1/mono.m3u8",
@@ -261,7 +260,6 @@
  "652267ab2b40eb1912b6": "https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8",
  "6527f1cd9af7e3aafaaf": "https://d2lk5u59tns74c.cloudfront.net/out/v1/f5846689505a485a8d4d4c424009c1b3/index.m3u8",
  "652ce20e07ff94cdc49c": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8",
- "65361616de863234dc32": "http://115.42.65.142:9981/stream/channelid/299762256",
  "65394017d5db23917988": "https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8",
  "653a15e74781057dc54e": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
  "65411e490f9a1d9aa1a5": "http://31.148.48.15/STS_Kids_HD/index.m3u8",
@@ -378,7 +376,6 @@
  "67c883166de2649625c8": "https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8",
  "67cb1c4cd2987c663680": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
  "67df82bd77537bf703c0": "http://23.237.104.106:8080/USA_MTV/index.m3u8",
- "67e0ab46c7137c281e20": "http://185.77.12.179:9981/stream/channelid/788918401?profile=pass",
  "67e1472b1b4c743a138e": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm",
  "67f1bed77f2870b45284": "https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8",
  "6801e342dec77c69ccbf": "https://cdn.pishow.tv/ott/live/1053/master.m3u8",
@@ -557,7 +554,6 @@
  "6c20aed4c5c3387ed906": "https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd",
  "6c239eea648824c744d0": "https://edge.enhdtv.com/unciontv/index.m3u8",
  "6c2723ddbc924a2f45e9": "https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8",
- "6c29ffee7b29e936d906": "http://168.196.127.137:6001/play/a095/index.m3u8",
  "6c39f47f4585e23f2445": "https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8",
  "6c3c0903b7011484e23f": "https://cdn.ntv.ru/th_style/playlist.m3u8",
  "6c40c2ab7a593986e0e5": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
@@ -699,6 +695,5 @@
  "6fd04c9adbfd64aa92af": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8",
  "6fd2767ce7ea18e6a5aa": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8",
  "6fe5072623161430be9c": "https://fta.ektv.in/live/182/master.m3u8",
- "6fea8e20c63084dbbe08": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
- "6ff159f898ededbabc94": "http://103.250.28.74:8000/play/a04i/index.m3u8"
+ "6fea8e20c63084dbbe08": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8"
 }

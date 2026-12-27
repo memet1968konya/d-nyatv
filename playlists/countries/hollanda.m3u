@@ -93,8 +93,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/ml5-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-netherlands-hd.m3u8
 #EXTINF:-1 tvg-id="NH.nl@SD" tvg-logo="https://i.imgur.com/SPkK4md.png" group-title="Netherlands",NH (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nh.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.nl@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Netherlands",Nickelodeon (Netherlands)
-https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-netherlands.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.nl@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Netherlands",Nickelodeon (Netherlands) HD (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-netherlands-hd.m3u8
 #EXTINF:-1 tvg-id="NOOSTV.nl@SD" tvg-logo="https://i.imgur.com/X8xLcpT.png" group-title="Netherlands",NOOS TV (720p)

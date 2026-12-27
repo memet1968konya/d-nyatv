@@ -67,8 +67,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/espn-5-latin-america.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/espn-6-latin-america.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Ecuador",ESPN Latin America Colombia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/espn-latin-america-colombia.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Ecuador",Food Network Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/food-network-latin-america.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Ecuador",FX Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fx-latin-america.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" group-title="Ecuador",Gamavision (1080p)
@@ -212,8 +210,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/telesucesos.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tlc-latin-america.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Ecuador",TNT Latin America Pacific (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america-pacific.m3u8
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="Ecuador",TNT Series Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Ecuador",Tooncast (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tooncast.m3u8
 #EXTINF:-1 tvg-id="TVColorCanal36.ec@SD" tvg-logo="https://i.imgur.com/QJW6khK.jpg" group-title="Ecuador",TV Color Canal 36 (720p)

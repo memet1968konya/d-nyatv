@@ -407,9 +407,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-arabic.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-asia-hd.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="International",Cartoon Network CEE France (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-france.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="International",Cartoon Network CEE Germany
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-germany.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlanticHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="International",Cartoon Network Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-latin-america.m3u8
@@ -627,8 +624,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/discovery-theater-latin-america.m3
 https://echo-tv.mehmetbahar196842.workers.dev/discovery-turbo-latin-america.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="International",Discovery World (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/discovery-world.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="International",Disney Channel (Belgium)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-belgium.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.bg@SD" tvg-logo="https://i.imgur.com/UxrAiAe.png" group-title="International",Disney Channel (Bulgaria) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-bulgaria.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="International",Disney Channel (Czech Republic)
@@ -887,8 +882,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/folk-klub-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/fomixtv.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkEMEA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="International",Food Network EMEA (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/food-network-emea.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="International",Food Network Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/food-network-latin-america.m3u8
 #EXTINF:-1 tvg-id="ForYouTV.cm@SD" tvg-logo="https://i.imgur.com/1oMboXL.png" group-title="International",For You TV
 https://echo-tv.mehmetbahar196842.workers.dev/for-you-tv.m3u8
 #EXTINF:-1 tvg-id="FoxBusinessNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.png" group-title="International",Fox Business Network (576p)
@@ -990,7 +983,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/hbo-2-latin-america-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hbo-3-central-europe-hd.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="International",HBO Asia HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/hbo-asia-hd.m3u8
-#EXTINF:-1 tvg-id="HBOAsia.sg@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="International",HBO Asia SD (576p)
+#EXTINF:-1 tvg-id="HBOAsia.sg@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="International",HBO Asia SD (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/hbo-asia-sd.m3u8
 #EXTINF:-1 tvg-id="HBOCentralEurope.hu@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="International",HBO Central Europe HD (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/hbo-central-europe-hd.m3u8
@@ -1432,8 +1425,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/nick-comedy-central-1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-australia.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.de@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="International",Nickelodeon (Germany)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-germany.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.nl@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="International",Nickelodeon (Netherlands)
-https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-netherlands.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.nl@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="International",Nickelodeon (Netherlands) HD (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-netherlands-hd.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.pl@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="International",Nickelodeon (Poland) (404p)
@@ -1442,8 +1433,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-poland.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="NickelodeonArabia.ae@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="International",Nickelodeon Arabia (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-arabia.m3u8
-#EXTINF:-1 tvg-id="NickelodeonAsia.sg@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="International",Nickelodeon Asia HD (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-asia-hd.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClasico.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoPNG_1750157294622.png" group-title="International",Nickelodeon Clasico (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-clasico.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassics.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png" group-title="International",Nickelodeon Classics (720p)
@@ -1812,7 +1801,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/rt-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rt-arabic.m3u8
 #EXTINF:-1 tvg-id="RTDocumentary.ru@English" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="International",RT Documentary (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/rt-documentary.m3u8
-#EXTINF:-1 tvg-id="RTenEspanol.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="International",RT en Espanol (1080p)
+#EXTINF:-1 tvg-id="RTenEspanol.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" http-referrer="https://odysee.com/" group-title="International",RT en Espanol (1080p)
+#EXTVLCOPT:http-referrer=https://odysee.com/
 https://echo-tv.mehmetbahar196842.workers.dev/rt-en-espanol.m3u8
 #EXTINF:-1 tvg-id="RTFrance.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png" group-title="International",RT France (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/rt-france.m3u8
@@ -2089,8 +2079,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america-pacific.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="International",TNT Latin America South
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america-south.m3u8
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="International",TNT Series Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america.m3u8
 #EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="International",TNT Series Latin America South
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america-south.m3u8

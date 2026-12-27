@@ -5,6 +5,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/adventure-earth.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/autentic-history.m3u8
 #EXTINF:-1 tvg-id="AutenticTravel.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="New Zealand",Autentic Travel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/autentic-travel.m3u8
+#EXTINF:-1 tvg-id="Bravo.nz@SD" tvg-logo="https://i.imgur.com/hphQ2kw.png" http-referrer="sky-bravo-lsai-prod.fullscreen.nz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="New Zealand",Bravo (New Zealand) (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=sky-bravo-lsai-prod.fullscreen.nz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/bravo-new-zealand.m3u8
 #EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="New Zealand",BTL TV (Netherlands) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
 #EXTINF:-1 tvg-id="Channel200.nz@SD" tvg-logo="https://i.imgur.com/gAebu4q.png" group-title="New Zealand",Channel 200 (540p)
@@ -14,6 +18,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/channel-200.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/duna-world.m3u8
 #EXTINF:-1 tvg-id="DunaWorld.hu@HD" tvg-logo="https://i.imgur.com/uOBQJZS.png" group-title="New Zealand",Duna World HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/duna-world-hd.m3u8
+#EXTINF:-1 tvg-id="eden.nz@SD" tvg-logo="https://i.imgur.com/Aynl8eW.png" http-referrer="https://sky-eden-lsai-prod.fullscreen.nz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="New Zealand",eden (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://sky-eden-lsai-prod.fullscreen.nz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/eden.m3u8
 #EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="New Zealand",Euronews French (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/euronews-french.m3u8
 #EXTINF:-1 tvg-id="Firstlight.nz@SD" tvg-logo="https://i.imgur.com/gtDROeT.png" group-title="New Zealand",Firstlight (576p)
@@ -35,12 +43,24 @@ https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-australia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/parliament-tv-new-zealand.m3u8
 #EXTINF:-1 tvg-id="PBSAmerica.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/PBS_America_2022.svg/960px-PBS_America_2022.svg.png" group-title="New Zealand",PBS America (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-america.m3u8
+#EXTINF:-1 tvg-id="Rush.nz@SD" tvg-logo="https://i.imgur.com/q7kj4jo.png" http-referrer="https://sky-rush-lsai-prod.fullscreen.nz/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="New Zealand",Rush (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://sky-rush-lsai-prod.fullscreen.nz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/rush.m3u8
+#EXTINF:-1 tvg-id="SkyOpen.nz@SD" tvg-logo="https://i.imgur.com/eYyYojh.png" http-referrer="https://sky-sky-open-lsai-prod.fullscreen.nz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="New Zealand",Sky Open (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://sky-sky-open-lsai-prod.fullscreen.nz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/sky-open.m3u8
 #EXTINF:-1 tvg-id="StarChannelInternational.gr@HD" tvg-logo="https://i.imgur.com/6NUpxhr.png" group-title="New Zealand",Star Channel International (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-international.m3u8
 #EXTINF:-1 tvg-id="TeReo.nz@SD" tvg-logo="https://i.imgur.com/3CNvYUN.png" group-title="New Zealand",Te Reo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/te-reo.m3u8
 #EXTINF:-1 tvg-id="TheChatShowChannel.uk@SD" tvg-logo="https://yt3.googleusercontent.com/aQ_vvywmcBt4X1SmeEMgT3uf7bb1Z__I9XVwabeg7RrSSEuIhswMlvwhyi0Wl4PlLHwXufLgOg=s900-c-k-c0x00ffffff-no-rj" group-title="New Zealand",The Chat Show Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/the-chat-show-channel.m3u8
+#EXTINF:-1 tvg-id="Three.nz@SD" tvg-logo="https://i.imgur.com/kc57D8T.png" http-referrer="https://sky-three-lsai-prod.fullscreen.nz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="New Zealand",Three (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://sky-three-lsai-prod.fullscreen.nz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/three.m3u8
 #EXTINF:-1 tvg-id="TVNZ1.nz@SD" tvg-logo="https://i.imgur.com/Nx76HUE.png" group-title="New Zealand",TVNZ 1 [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tvnz-1.m3u8
 #EXTINF:-1 tvg-id="TVNZ2.nz@SD" tvg-logo="https://i.imgur.com/9sV4dbH.png" group-title="New Zealand",TVNZ 2 [Geo-blocked]

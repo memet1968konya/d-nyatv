@@ -40,9 +40,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/carac-4.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/carac-5.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Switzerland",Cartoon Network CEE France (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-france.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Switzerland",Cartoon Network CEE Germany
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-germany.m3u8
 #EXTINF:-1 tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png" group-title="Switzerland",CC Pluto TV
 https://echo-tv.mehmetbahar196842.workers.dev/cc-pluto-tv.m3u8
 #EXTINF:-1 tvg-id="CineNanar.fr@SD" tvg-logo="https://i.imgur.com/YnUZd3W.png" group-title="Switzerland",Cine Nanar (1080p)
@@ -190,8 +187,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-serien.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/radio-3i.m3u8
 #EXTINF:-1 tvg-id="RADIODISCOuntTV.ch@SD" tvg-logo="https://i.imgur.com/ScNYMmx.png" group-title="Switzerland",RADIO DISCOunt TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/radio-discount-tv.m3u8
-#EXTINF:-1 tvg-id="RadioTicinoChannel.ch@SD" tvg-logo="https://i.imgur.com/aY715xZ.png" group-title="Switzerland",Radio Ticino Channel (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/radio-ticino-channel-2.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Switzerland",Red Bull TV DE (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/red-bull-tv-de.m3u8
 #EXTINF:-1 tvg-id="RhoneTV.ch@SD" tvg-logo="https://i.imgur.com/YyXJaBN.png" group-title="Switzerland",Rhone TV (1080p) [Geo-blocked]

@@ -15,8 +15,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/amx-noticias.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/antena-tv.m3u8
 #EXTINF:-1 tvg-id="AsiSucedeGuanajuato.mx@SD" tvg-logo="https://i.imgur.com/6W7HUtG.png" group-title="Mexico",Asi Sucede Guanajuato (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/asi-sucede-guanajuato.m3u8
-#EXTINF:-1 tvg-id="AyMSports.mx@SD" tvg-logo="https://i.imgur.com/yu3Bpbd.png" group-title="Mexico",AyM Sports (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/aym-sports.m3u8
 #EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="Mexico",Azteca 7 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/azteca-7.m3u8
 #EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" group-title="Mexico",Azteca Deportes Network (720p)
@@ -175,7 +173,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/lifetime-latin-america-mexico.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/lobo-tv.m3u8
 #EXTINF:-1 tvg-id="MariaVision.mx@SD" tvg-logo="https://i.imgur.com/GylOPxE.png" group-title="Mexico",Maria Vision (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/maria-vision.m3u8
-#EXTINF:-1 tvg-id="MC.mx@SD" tvg-logo="https://i.imgur.com/TAjbaml.png" group-title="Mexico",MC (1080p)
+#EXTINF:-1 tvg-id="MC.mx@SD" tvg-logo="https://i.imgur.com/TAjbaml.png" group-title="Mexico",MC (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mc.m3u8
 #EXTINF:-1 tvg-id="MexiquenseTV.mx@SD" tvg-logo="https://i.imgur.com/iVfzakA.png" group-title="Mexico",Mexiquense TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mexiquense-tv.m3u8
@@ -201,8 +199,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/multimedios-monterrey.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/multimedios-puebla.m3u8
 #EXTINF:-1 tvg-id="MultimediosSaltillo.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="Mexico",Multimedios Saltillo (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/multimedios-saltillo.m3u8
-#EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="Mexico",MultiPremier (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/multipremier.m3u8
 #EXTINF:-1 tvg-id="MVSTV.mx@SD" tvg-logo="https://i.imgur.com/TcB37yV.png" group-title="Mexico",MVS TV [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/mvs-tv.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx@SD" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="Mexico",MyTime Movie Network (Mexico) (720p)
