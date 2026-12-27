@@ -31,9 +31,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/re-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rtg-int.m3u8
 #EXTINF:-1 tvg-id="SeaTV.lv@SD" tvg-logo="https://i.imgur.com/11dzVLi.png" group-title="Latvia",Sea TV (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/sea-tv-2.m3u8
-#EXTINF:-1 tvg-id="TNTInternational.ru@SD" tvg-logo="https://i.imgur.com/l0RGbRI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Latvia",TNT International SD (480p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-international-sd.m3u8
 #EXTINF:-1 tvg-id="TVJurmala.lv@SD" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="Latvia",TV Jurmala (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tv-jurmala.m3u8
 #EXTINF:-1 tvg-id="TVNET.lv@SD" tvg-logo="https://i.imgur.com/jzv1ssE.png" group-title="Latvia",TVNET (360p)

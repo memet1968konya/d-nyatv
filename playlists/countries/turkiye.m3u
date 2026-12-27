@@ -180,6 +180,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/kn-music-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/kocaeli-tv.m3u8
 #EXTINF:-1 tvg-id="KonyaOlayTV.tr@SD" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="Turkiye",Konya Olay TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/konya-olay-tv.m3u8
+#EXTINF:-1 tvg-id="KozaTV.tr@SD" tvg-logo="https://i.imgur.com/jeFTUGp.png" group-title="Turkiye",Koza TV
+https://echo-tv.mehmetbahar196842.workers.dev/koza-tv.m3u8
 #EXTINF:-1 tvg-id="KralPopTV.tr@SD" tvg-logo="https://i.imgur.com/ch365lh.png" group-title="Turkiye",Kral Pop TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/kral-pop-tv.m3u8
 #EXTINF:-1 tvg-id="KRT.tr@SD" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Turkiye",KRT (1080p)

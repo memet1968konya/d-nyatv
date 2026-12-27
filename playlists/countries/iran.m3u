@@ -107,6 +107,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/ifilm-english.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ifilm-persian.m3u8
 #EXTINF:-1 tvg-id="IlamTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ilam_TV.png/960px-Ilam_TV.png" group-title="Iran",Ilam TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/ilam-tv.m3u8
+#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="Iran",IMAMHUSSEINTV1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imamhusseintv1.m3u8
 #EXTINF:-1 tvg-id="IranInternational.uk@SD" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="Iran",Iran International (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/iran-international.m3u8
 #EXTINF:-1 tvg-id="IranJewishTV.ir@SD" tvg-logo="https://i.ibb.co/JWXs7csN/en.png" group-title="Iran",Iran Jewish TV (720p)

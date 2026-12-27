@@ -105,6 +105,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/ckno-fm.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/classic-tv-families-ca.m3u8
 #EXTINF:-1 tvg-id="CNN.us@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="Canada",CNN (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cnn.m3u8
+#EXTINF:-1 tvg-id="CNN.us@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="Canada",CNN HD (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/cnn-hd.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.us@CA" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png" group-title="Canada",Comedy Central (United States) CA
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-united-states-ca.m3u8
 #EXTINF:-1 tvg-id="CP24.ca@SD" tvg-logo="https://i.imgur.com/YzjZUEl.png" group-title="Canada",CP24 (576p)

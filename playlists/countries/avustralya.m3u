@@ -1,18 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="2GB.au@SD" tvg-logo="https://i.ibb.co/jwM8DFG/2GB-1.png" group-title="Australia",2GB (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/2gb.m3u8
-#EXTINF:-1 tvg-id="3AW.au@SD" tvg-logo="https://i.imgur.com/Z4MdB0S.png" group-title="Australia",3AW (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/3aw.m3u8
-#EXTINF:-1 tvg-id="6PR.au@SD" tvg-logo="https://i.imgur.com/Q9iCxg1.png" group-title="Australia",6PR (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/6pr.m3u8
 #EXTINF:-1 tvg-id="9Gem.au@Sydney" tvg-logo="https://i.imgur.com/cwLzqaw.png" group-title="Australia",9Gem (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/9gem.m3u8
 #EXTINF:-1 tvg-id="9Go.au@Sydney" tvg-logo="https://i.imgur.com/RLijQI8.png" group-title="Australia",9Go! (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/9go.m3u8
 #EXTINF:-1 tvg-id="9Life.au@Sydney" tvg-logo="https://i.imgur.com/HlJOrGI.png" group-title="Australia",9Life (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/9life.m3u8
-#EXTINF:-1 tvg-id="10Bold.au@Sydney" tvg-logo="https://i.imgur.com/2xglh33.png" group-title="Australia",10 Bold (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/10-bold.m3u8
 #EXTINF:-1 tvg-id="ABCEntertains.au@Sydney" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png" group-title="Australia",ABC Entertains (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-entertains.m3u8
 #EXTINF:-1 tvg-id="ABCKids.au@Sydney" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512" group-title="Australia",ABC Kids
@@ -105,6 +97,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/mr-bean-animated.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/naturetime-au.m3u8
 #EXTINF:-1 tvg-id="News24.au@SD" tvg-logo="https://i.imgur.com/KagpoPN.png" group-title="Australia",News24 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/news24.m3u8
+#EXTINF:-1 tvg-id="News24OnlineLivestream1.au@SD" tvg-logo="https://i.imgur.com/yRni2rT.png" group-title="Australia",News24 Online Livestream 1 (540p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/news24-online-livestream-1.m3u8
+#EXTINF:-1 tvg-id="News24OnlineLivestream2.au@SD" tvg-logo="https://i.imgur.com/yRni2rT.png" group-title="Australia",News24 Online Livestream 2 (540p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/news24-online-livestream-2.m3u8
+#EXTINF:-1 tvg-id="News24OnlineLivestream3.au@SD" tvg-logo="https://i.imgur.com/yRni2rT.png" group-title="Australia",News24 Online Livestream 3 (540p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/news24-online-livestream-3.m3u8
 #EXTINF:-1 tvg-id="News24Weather.au@SD" tvg-logo="https://i.imgur.com/HkBec1e.png" group-title="Australia",News24 Weather
 https://echo-tv.mehmetbahar196842.workers.dev/news24-weather.m3u8
 #EXTINF:-1 tvg-id="News24World.au@SD" tvg-logo="https://i.imgur.com/mzc1nJS.png" group-title="Australia",News24 World
@@ -132,12 +130,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/rai-world-premium.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/shalom-world-australia.m3u8
 #EXTINF:-1 tvg-id="ShalomWorldPrayer.us@SD" tvg-logo="https://i.imgur.com/uUrTto3.png" group-title="Australia",Shalom World Prayer (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/shalom-world-prayer.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra1.au@SD" tvg-logo="https://i.imgur.com/ZsPb8nL.png" group-title="Australia",Sky News Extra 1 (540p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/sky-news-extra-1.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra2.au@SD" tvg-logo="https://i.imgur.com/ZsPb8nL.png" group-title="Australia",Sky News Extra 2 (540p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/sky-news-extra-2.m3u8
-#EXTINF:-1 tvg-id="SkyNewsExtra3.au@SD" tvg-logo="https://i.imgur.com/ZsPb8nL.png" group-title="Australia",Sky News Extra 3 (540p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/sky-news-extra-3.m3u8
 #EXTINF:-1 tvg-id="SkyRacing1.au@SD" tvg-logo="https://i.imgur.com/Hf0EiaW.png" group-title="Australia",Sky Racing 1 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/sky-racing-1.m3u8
 #EXTINF:-1 tvg-id="SkyRacing2.au@SD" tvg-logo="https://i.imgur.com/TxQvFnQ.png" group-title="Australia",Sky Racing 2 (720p) [Geo-blocked]
@@ -156,7 +148,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/the-pet-collective-australia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ticker-news.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us@SD" tvg-logo="https://i.imgur.com/JMnxswq.png" group-title="Australia",ToonGoggles (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/toongoggles.m3u8
-#EXTINF:-1 tvg-id="TVSNBeauty.au@SD" tvg-logo="https://i.imgur.com/lmoAFm3.png" group-title="Australia",TVSN Beauty (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tvsn-beauty.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.au@SD" tvg-logo="https://i.imgur.com/GTxN2nH.png" group-title="Australia",WeatherSpy (Australia) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/weatherspy-australia.m3u8

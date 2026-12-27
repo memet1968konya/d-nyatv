@@ -280,6 +280,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/the-pet-collective-mexico.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tlaxcala-tv.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Mexico",TLC Latin America Mexico (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tlc-latin-america-mexico.m3u8
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="Mexico",TNT Series Latin America Mexico (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-series-latin-america-mexico.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Mexico",Tooncast (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tooncast.m3u8
 #EXTINF:-1 tvg-id="TransmediaTelevisionMorelia.mx@SD" tvg-logo="https://i.imgur.com/jYMpVQA.png" group-title="Mexico",Transmedia Television Morelia (614p) [Geo-blocked]

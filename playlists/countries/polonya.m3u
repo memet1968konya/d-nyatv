@@ -39,6 +39,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/buzzfeed-unsolved.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/car-city-adventures.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Poland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Poland",Cartoon Network CEE Poland (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-poland.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Poland",Comedy Central (Poland) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-poland.m3u8
 #EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl@SD" tvg-logo="https://i.imgur.com/kSZCvah.png" group-title="Poland",Crime + Investigation Polsat (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/crime-investigation-polsat.m3u8
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee@SD" tvg-logo="https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png" group-title="Poland",CTV Dla Ciebie TV
@@ -67,10 +69,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/eska-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/eska-tv-extra.m3u8
 #EXTINF:-1 tvg-id="Euronews.pl@FAST" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" group-title="Poland",Euronews (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/euronews.m3u8
-#EXTINF:-1 tvg-id="Eurosport1Polska.pl@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e7/Eurosport_1_2022.svg/revision/latest?cb=20220806090310" group-title="Poland",Eurosport 1 Polska (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/eurosport-1-polska.m3u8
-#EXTINF:-1 tvg-id="Eurosport2Polska.pl@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/16/Eurosport_2_2022.svg/revision/latest?cb=20220417183127" group-title="Poland",Eurosport 2 Polska (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/eurosport-2-polska.m3u8
 #EXTINF:-1 tvg-id="EWTNPoland.pl@SD" tvg-logo="https://i.imgur.com/VtKYELf.png" group-title="Poland",EWTN Poland (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ewtn-poland.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@Poland" tvg-logo="https://i.imgur.com/VIpQJxL.png" group-title="Poland",FailArmy Poland (720p)
@@ -110,6 +108,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/mango-poland.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/moconomy.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="Poland",Monster Jam (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/monster-jam.m3u8
+#EXTINF:-1 tvg-id="MTV.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Poland",MTV (Poland) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-poland.m3u8
 #EXTINF:-1 tvg-id="MusicTVPL.pl@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/69/Music_TV_PL.svg/revision/latest?cb=20261203182426" group-title="Poland",Music TV PL (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/music-tv-pl.m3u8
 #EXTINF:-1 tvg-id="NewsWorld.hk@FAST" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e3bf0d9-3ca6-4f65-b1d4-f180ef725d96/NewsWorld_logo_dark_-_Angela_Chan.png" group-title="Poland",NewsWorld (1080p)
@@ -132,8 +132,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/pfl-mma.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/polonia-1.m3u8
 #EXTINF:-1 tvg-id="Polsat.pl@SD" tvg-logo="https://i.imgur.com/xff6zGN.png" group-title="Poland",Polsat (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/polsat.m3u8
-#EXTINF:-1 tvg-id="PolsatFilm.pl@HD" tvg-logo="https://i.imgur.com/wGH6shZ.png" group-title="Poland",Polsat Film HD
-https://echo-tv.mehmetbahar196842.workers.dev/polsat-film-hd.m3u8
 #EXTINF:-1 tvg-id="PolsatGames.pl@HD" tvg-logo="https://i.imgur.com/OSCrBvh.png" group-title="Poland",Polsat Games HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/polsat-games-hd.m3u8
 #EXTINF:-1 tvg-id="PolsatJimJam.pl@SD" tvg-logo="https://i.imgur.com/GjppUlg.png" group-title="Poland",Polsat JimJam (576p)

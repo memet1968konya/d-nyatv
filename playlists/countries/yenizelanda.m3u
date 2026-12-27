@@ -47,8 +47,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tvnz-1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tvnz-2.m3u8
 #EXTINF:-1 tvg-id="TVNZDUKE.nz@SD" tvg-logo="https://i.imgur.com/tJf9DEI.png" group-title="New Zealand",TVNZ DUKE [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tvnz-duke.m3u8
-#EXTINF:-1 tvg-id="TVSNBeauty.au@SD" tvg-logo="https://i.imgur.com/lmoAFm3.png" group-title="New Zealand",TVSN Beauty (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tvsn-beauty.m3u8
 #EXTINF:-1 tvg-id="WairarapaTV.nz@SD" tvg-logo="https://i.imgur.com/xm4KBwE.png" group-title="New Zealand",Wairarapa TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/wairarapa-tv.m3u8
 #EXTINF:-1 tvg-id="WhakaataMaori.nz@SD" tvg-logo="https://i.imgur.com/oT3PrHZ.png" group-title="New Zealand",Whakaata Maori (1080p)

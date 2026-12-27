@@ -139,7 +139,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/fujian-comprehensive-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/fujian-straits-tv.m3u8
 #EXTINF:-1 tvg-id="GoldenEagleCartoon.cn@SD" tvg-logo="https://i.imgur.com/xfVHrKQ.png" group-title="China",Golden Eagle Cartoon (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/golden-eagle-cartoon.m3u8
-#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="China",Guangdong Satellite TV
+#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="China",Guangdong Satellite TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/guangdong-satellite-tv.m3u8
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/gxzypd.jpg" group-title="China",Guangxi Variety & Travel Channel
 https://echo-tv.mehmetbahar196842.workers.dev/guangxi-variety-travel-channel.m3u8

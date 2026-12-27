@@ -95,6 +95,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/chefi-la-cutite.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/chefi-ro.m3u8
 #EXTINF:-1 tvg-id="Chefiro.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png" group-title="Romania",Chefi.ro HD (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/chefi-ro-hd.m3u8
+#EXTINF:-1 tvg-id="ChristmasMagic.ro@SD" tvg-logo="https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png" group-title="Romania",Christmas Magic (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/christmas-magic.m3u8
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@HD" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" group-title="Romania",Cinemaraton Plus (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/cinemaraton-plus.m3u8
 #EXTINF:-1 tvg-id="Cinemax2.cz@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" group-title="Romania",Cinemax 2 Romania (576i)

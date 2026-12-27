@@ -119,6 +119,7 @@
  "god-stands-tv-punjabi": "https://online.godstands.tv:5443/WebRTCApp/streams/PunjabiStreaming.m3u8",
  "god-stands-tv-tagalog": "https://online.godstands.tv:5443/WebRTCApp/streams/Tagalog.m3u8",
  "god-stands-tv-urdu": "https://online.godstands.tv:5443/WebRTCApp/streams/UrduStreaming.m3u8",
+ "god-tv-2": "https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8",
  "god-tv-asia-2": "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
  "god-tv-usa": "https://ott.god.tv/live/us/master.m3u8",
  "gogoplaytv": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8",
