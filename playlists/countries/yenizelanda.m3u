@@ -30,8 +30,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/euronews-french.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/firstlight.m3u8
 #EXTINF:-1 tvg-id="HGTV.nz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="New Zealand",HGTV (New Zealand) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/hgtv-new-zealand.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV3.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="New Zealand",Imam Hussein TV 3 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-3.m3u8
 #EXTINF:-1 tvg-id="JuiceTV.nz@SD" tvg-logo="https://i.imgur.com/WaaaW0w.png" group-title="New Zealand",Juice TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/juice-tv.m3u8
 #EXTINF:-1 tvg-id="MovieSphere.us@AU" tvg-logo="https://i.imgur.com/h1ejU90.png" group-title="New Zealand",MovieSphere AU (1080p)

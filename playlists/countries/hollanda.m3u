@@ -50,10 +50,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/htr-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hype-visual-radio.m3u8
 #EXTINF:-1 tvg-id="IdeaalTV.nl@SD" tvg-logo="https://i.imgur.com/JLYQFoX.png" group-title="Netherlands",Ideaal TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ideaal-tv.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Netherlands",Imam Hussein TV 2 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-2.m3u8
-#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="Netherlands",IMAMHUSSEINTV1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imamhusseintv1.m3u8
 #EXTINF:-1 tvg-id="InTrouble.nl@SD" tvg-logo="https://i.imgur.com/a40chFI.png" group-title="Netherlands",InTrouble (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/introuble.m3u8
 #EXTINF:-1 tvg-id="InWonder.nl@SD" tvg-logo="https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png" group-title="Netherlands",InWonder (1080p)

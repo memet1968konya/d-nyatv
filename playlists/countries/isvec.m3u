@@ -65,10 +65,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/hogspanning.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/horse-country-tv.m3u8
 #EXTINF:-1 tvg-id="HouseofLies.se@SE" tvg-logo="https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png" group-title="Sweden",House of Lies
 https://echo-tv.mehmetbahar196842.workers.dev/house-of-lies.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Sweden",Imam Hussein TV 2 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-2.m3u8
-#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="Sweden",IMAMHUSSEINTV1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imamhusseintv1.m3u8
 #EXTINF:-1 tvg-id="JerseyShoreFamilyVacation.se@SE" tvg-logo="https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png" group-title="Sweden",Jersey Shore Family Vacation
 https://echo-tv.mehmetbahar196842.workers.dev/jersey-shore-family-vacation.m3u8
 #EXTINF:-1 tvg-id="JudgeJudy.se@SE" tvg-logo="https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoPNG.png" group-title="Sweden",Judge Judy (Sweden)

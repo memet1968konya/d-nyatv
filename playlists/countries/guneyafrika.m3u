@@ -15,6 +15,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/e-tv-news-sport.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/gnf-tv.m3u8
 #EXTINF:-1 tvg-id="HomebaseTV.za@SD" tvg-logo="https://i.imgur.com/MaLNfJG.png" group-title="South Africa",Homebase TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/homebase-tv.m3u8
+#EXTINF:-1 tvg-id="JustGospelTV.za@SD" tvg-logo="https://tv.justgospelrtv.co.za/logo" group-title="South Africa",JustGospel TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/justgospel-tv.m3u8
 #EXTINF:-1 tvg-id="LN24SA.za@SD" tvg-logo="https://i.imgur.com/Hg5YTwu.png" group-title="South Africa",LN24SA (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ln24sa.m3u8
 #EXTINF:-1 tvg-id="LoveworldSAT.ng@SD" tvg-logo="https://i.imgur.com/Fg65XCS.png" group-title="South Africa",LoveworldSAT (1080p)

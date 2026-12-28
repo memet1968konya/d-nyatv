@@ -7,8 +7,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/dushanbe-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/futbol.m3u8
 #EXTINF:-1 tvg-id="IlmvaTabiat.tj@SD" tvg-logo="https://i.imgur.com/MDULX7X.png" group-title="Tajikistan",Ilm va Tabiat (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ilm-va-tabiat.m3u8
-#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="Tajikistan",IMAMHUSSEINTV1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imamhusseintv1.m3u8
 #EXTINF:-1 tvg-id="Jahonnamo.tj@SD" tvg-logo="https://i.imgur.com/ffqdD8W.png" group-title="Tajikistan",Jahonnamo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/jahonnamo.m3u8
 #EXTINF:-1 tvg-id="Khatlon.tj@SD" tvg-logo="https://i.imgur.com/X4xVpBj.png" group-title="Tajikistan",Khatlon (576p)

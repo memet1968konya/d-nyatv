@@ -21,8 +21,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/afra-series.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/aftab-tv.m3u8
 #EXTINF:-1 tvg-id="AlWilayah.ir@SD" tvg-logo="https://i.imgur.com/OI1HQv5.png" group-title="Iran",Al Wilayah (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-wilayah.m3u8
-#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr@SD" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="Iran",Al-Zahra TV Turkic (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/al-zahra-tv-turkic.m3u8
 #EXTINF:-1 tvg-id="AlborzTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Alborz_TV_logo.svg/960px-Alborz_TV_logo.svg.png" group-title="Iran",Alborz TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/alborz-tv.m3u8
 #EXTINF:-1 tvg-id="AmouzeshTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Amouzesh_TV_logo_%282023%29.svg/500px-Amouzesh_TV_logo_%282023%29.svg.png" group-title="Iran",Amouzesh TV (576p)
@@ -109,8 +107,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/ifilm-english.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ifilm-persian.m3u8
 #EXTINF:-1 tvg-id="IlamTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ilam_TV.png/960px-Ilam_TV.png" group-title="Iran",Ilam TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/ilam-tv.m3u8
-#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="Iran",IMAMHUSSEINTV1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imamhusseintv1.m3u8
 #EXTINF:-1 tvg-id="IranInternational.uk@SD" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="Iran",Iran International (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/iran-international.m3u8
 #EXTINF:-1 tvg-id="IranJewishTV.ir@SD" tvg-logo="https://i.ibb.co/JWXs7csN/en.png" group-title="Iran",Iran Jewish TV (720p)

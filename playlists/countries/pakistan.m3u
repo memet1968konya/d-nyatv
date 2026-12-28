@@ -82,8 +82,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/grace-network.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/harpal-geo.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk@HD" tvg-logo="https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png" group-title="Pakistan",Hum TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/hum-tv.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV4.iq@SD" tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="Pakistan",Imam Hussein TV 4 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-4.m3u8
 #EXTINF:-1 tvg-id="IsaacTV.pk@SD" tvg-logo="https://i.imgur.com/RHDbsiO.png" group-title="Pakistan",Isaac TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/isaac-tv.m3u8
 #EXTINF:-1 tvg-id="JalwaTV.pk@SD" tvg-logo="https://i.imgur.com/HWb5Iat.png" group-title="Pakistan",Jalwa TV

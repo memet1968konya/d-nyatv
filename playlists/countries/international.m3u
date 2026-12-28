@@ -101,8 +101,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/al-jazeera-mubasher.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/al-jazeera-mubasher-broadcast-2.m3u8
 #EXTINF:-1 tvg-id="AlQamarTV.ae@SD" tvg-logo="https://i.imgur.com/zkBT0C8.png" group-title="International",Al Qamar TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-qamar-tv.m3u8
-#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr@SD" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="International",Al-Zahra TV Turkic (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/al-zahra-tv-turkic.m3u8
 #EXTINF:-1 tvg-id="AlaToo24.kg@SD" tvg-logo="https://i.imgur.com/vBPmUQA.png" group-title="International",Ala-Too 24 (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ala-too-24.m3u8
 #EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-logo="https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png" group-title="International",Alarabiya (1080p)
@@ -998,14 +996,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/icarly-latam.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ifc.m3u8
 #EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" tvg-logo="https://tv.ihypnosis.org.uk/logo.png" group-title="International",iHypnosis TV (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/ihypnosis-tv.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="International",Imam Hussein TV 2 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-2.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV3.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="International",Imam Hussein TV 3 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-3.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV4.iq@SD" tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="International",Imam Hussein TV 4 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-4.m3u8
-#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="International",IMAMHUSSEINTV1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imamhusseintv1.m3u8
 #EXTINF:-1 tvg-id="ImanTV.us@SD" tvg-logo="https://i.imgur.com/Vo6cEYi.png" group-title="International",Iman TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/iman-tv.m3u8
 #EXTINF:-1 tvg-id="IMPDTVWorldwide.br@SD" tvg-logo="https://i.imgur.com/9dW3AUQ.png" http-referrer="https://igrejamundial.nuvemplay.live" group-title="International",IMPD TV Worldwide (1080p)

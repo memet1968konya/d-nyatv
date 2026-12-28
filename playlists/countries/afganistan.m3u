@@ -21,10 +21,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/dunya-naw-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/eslah-tv.m3u8
 #EXTINF:-1 tvg-id="HewadTV.af@SD" tvg-logo="https://i.imgur.com/cK2eWUZ.png" group-title="Afghanistan",Hewad TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/hewad-tv.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV4.iq@SD" tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="Afghanistan",Imam Hussein TV 4 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-4.m3u8
-#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="Afghanistan",IMAMHUSSEINTV1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/imamhusseintv1.m3u8
 #EXTINF:-1 tvg-id="ImanTV.us@SD" tvg-logo="https://i.imgur.com/Vo6cEYi.png" group-title="Afghanistan",Iman TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/iman-tv.m3u8
 #EXTINF:-1 tvg-id="KayhanTV.af@SD" tvg-logo="https://i.imgur.com/2MDjU7x.png" group-title="Afghanistan",Kayhan TV (720p)
