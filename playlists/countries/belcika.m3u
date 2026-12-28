@@ -21,12 +21,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/bx1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/canal-z.m3u8
 #EXTINF:-1 tvg-id="CanalZoom.be@SD" tvg-logo="https://i.imgur.com/JUNP8Rx.png" group-title="Belgium",Canal Zoom [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/canal-zoom.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Belgium",Cartoon Network CEE France (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-france.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Belgium",Comedy Central (France) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-france.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Belgium",Disney Channel (France) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-france.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Belgium",FIFA+ French (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/fifa-french.m3u8
 #EXTINF:-1 tvg-id="FomixTV.nl@HD" tvg-logo="https://i.imgur.com/7SLYEMG.png" http-referrer="https://www.fomix.nl" group-title="Belgium",FomixTV (1080p)
@@ -54,7 +50,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/lci-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/matele.m3u8
 #EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Belgium",MCM Pop
 https://echo-tv.mehmetbahar196842.workers.dev/mcm-pop.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Belgium",MCM Top (France) (1080p)
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Belgium",MCM Top (France)
 https://echo-tv.mehmetbahar196842.workers.dev/mcm-top-france.m3u8
 #EXTINF:-1 tvg-id="MNM.be@SD" tvg-logo="https://i.imgur.com/L4cD18H.png" group-title="Belgium",MNM (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mnm.m3u8

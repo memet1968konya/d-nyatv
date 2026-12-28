@@ -17,7 +17,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/folk-klub-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/folk-tv.m3u8
 #EXTINF:-1 tvg-id="JazzTV.mk@SD" tvg-logo="https://i.imgur.com/CbQlSFX.png" group-title="North Macedonia",Jazz TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/jazz-tv.m3u8
-#EXTINF:-1 tvg-id="Kanal5.mk@SD" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="North Macedonia",Kanal 5 (North Macedonia) (360p)
+#EXTINF:-1 tvg-id="Kanal5.mk@SD" tvg-logo="https://i.imgur.com/Qw7N3S2.png" group-title="North Macedonia",Kanal 5 (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/kanal-5-north-macedonia.m3u8
 #EXTINF:-1 tvg-id="Kanal8.mk@HD" tvg-logo="https://i.imgur.com/Jpbqb3N.png" group-title="North Macedonia",Kanal 8 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/kanal-8.m3u8

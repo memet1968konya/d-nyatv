@@ -38,8 +38,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/carac-3.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/carac-4.m3u8
 #EXTINF:-1 tvg-id="Carac5.ch@SD" tvg-logo="https://i.imgur.com/giDfku4.png" group-title="Switzerland",Carac 5 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/carac-5.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Switzerland",Cartoon Network CEE France (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-france.m3u8
 #EXTINF:-1 tvg-id="CCPlutoTV.de@DACH" tvg-logo="https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG.png" group-title="Switzerland",CC Pluto TV
 https://echo-tv.mehmetbahar196842.workers.dev/cc-pluto-tv.m3u8
 #EXTINF:-1 tvg-id="CineNanar.fr@SD" tvg-logo="https://i.imgur.com/YnUZd3W.png" group-title="Switzerland",Cine Nanar (1080p)
@@ -58,8 +56,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/dazn-darts-x-pluto-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dazn-heldinnen-x-pluto-tv.m3u8
 #EXTINF:-1 tvg-id="DieNeueZeitTV.ch@SD" tvg-logo="https://i.imgur.com/K3lvrog.png" group-title="Switzerland",Die Neue Zeit TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/die-neue-zeit-tv.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Switzerland",Disney Channel (France) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-france.m3u8
 #EXTINF:-1 tvg-id="DMAX.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Switzerland",DMAX (Germany) (576p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-germany.m3u8
 #EXTINF:-1 tvg-id="DMAX.it@SD" tvg-logo="https://i.imgur.com/uGd9fnn.png" group-title="Switzerland",DMAX (Italy) (1080p)
@@ -102,7 +98,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/max-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mcleods-tochter.m3u8
 #EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Switzerland",MCM Pop
 https://echo-tv.mehmetbahar196842.workers.dev/mcm-pop.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Switzerland",MCM Top (France) (1080p)
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Switzerland",MCM Top (France)
 https://echo-tv.mehmetbahar196842.workers.dev/mcm-top-france.m3u8
 #EXTINF:-1 tvg-id="Meteonews.ch@SD" tvg-logo="https://i.imgur.com/YtYhbJD.png" group-title="Switzerland",Meteonews (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/meteonews.m3u8

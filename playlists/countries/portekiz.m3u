@@ -10,7 +10,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/axn-portugal.m3u8
 #EXTINF:-1 tvg-id="AXNMovies.pt@SD" tvg-logo="https://i.imgur.com/tJQckal.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Portugal",AXN Movies (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://echo-tv.mehmetbahar196842.workers.dev/axn-movies.m3u8
-#EXTINF:-1 tvg-id="AXNWhite.us@Portugal" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="Portugal",AXN White (United States) Portugal (576p)
+#EXTINF:-1 tvg-id="AXNWhite.us@Portugal" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="Portugal",AXN White (United States) Portugal
 https://echo-tv.mehmetbahar196842.workers.dev/axn-white-united-states-portugal.m3u8
 #EXTINF:-1 tvg-id="CNNPortugal.pt@SD" tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="Portugal",CNN Portugal (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cnn-portugal.m3u8
@@ -50,7 +50,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/mana-igreja-online.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mana-tserkov-onlayn.m3u8
 #EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Portugal",MCM Pop
 https://echo-tv.mehmetbahar196842.workers.dev/mcm-pop.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Portugal",MCM Top (France) (1080p)
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Portugal",MCM Top (France)
 https://echo-tv.mehmetbahar196842.workers.dev/mcm-top-france.m3u8
 #EXTINF:-1 tvg-id="NPCRadioeTV.pt@SD" tvg-logo="https://i.imgur.com/mw1lYWE.png" group-title="Portugal",NPC Radio e TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/npc-radio-e-tv.m3u8

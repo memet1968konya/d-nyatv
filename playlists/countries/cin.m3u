@@ -149,6 +149,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/guangzhou-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/guizhou-tv.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="China",Harbin Comprehensive News Channel
 https://echo-tv.mehmetbahar196842.workers.dev/harbin-comprehensive-news-channel.m3u8
+#EXTINF:-1 tvg-id="HarbinLifestyleChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="China",Harbin Lifestyle Channel
+https://echo-tv.mehmetbahar196842.workers.dev/harbin-lifestyle-channel.m3u8
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="China",Harbin Movie Channel
 https://echo-tv.mehmetbahar196842.workers.dev/harbin-movie-channel.m3u8
 #EXTINF:-1 tvg-id="HebeiTV.cn@SD" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="China",Hebei TV (540p)

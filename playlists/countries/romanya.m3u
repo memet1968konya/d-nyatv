@@ -36,8 +36,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/antena-3-suceava.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/antena-international.m3u8
 #EXTINF:-1 tvg-id="AntenaMonden.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/Antena_Monden_2022.png/revision/latest/scale-to-width-down/300" group-title="Romania",Antena Monden (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/antena-monden.m3u8
-#EXTINF:-1 tvg-id="AntenaStars.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300" group-title="Romania",Antena Stars (576i)
-https://echo-tv.mehmetbahar196842.workers.dev/antena-stars.m3u8
 #EXTINF:-1 tvg-id="AntenaStars.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300" group-title="Romania",Antena Stars HD (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/antena-stars-hd.m3u8
 #EXTINF:-1 tvg-id="AntenaPlayEvents.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145" group-title="Romania",AntenaPlay Events (576p) [Not 24/7]
@@ -117,14 +115,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/crime-investigation-romania.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/deparinti-ro.m3u8
 #EXTINF:-1 tvg-id="Digi24.ro@SD" tvg-logo="https://i.imgur.com/qmRnD0M.png" group-title="Romania",Digi 24 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/digi-24.m3u8
-#EXTINF:-1 tvg-id="DigiSport1.ro@HD" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="Romania",Digi Sport 1 HD (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/digi-sport-1-hd.m3u8
-#EXTINF:-1 tvg-id="DigiSport2.ro@HD" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="Romania",Digi Sport 2 HD (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/digi-sport-2-hd.m3u8
-#EXTINF:-1 tvg-id="DigiSport3.ro@SD" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="Romania",Digi Sport 3 (576i)
-https://echo-tv.mehmetbahar196842.workers.dev/digi-sport-3.m3u8
-#EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Romania",Digi Sport 4 (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/digi-sport-4.m3u8
 #EXTINF:-1 tvg-id="DiscoMix.ro@SD" tvg-logo="https://www.discomix.ro/wp-content/uploads/2023/03/Disco-Mix-1.png" group-title="Romania",Disco Mix
 https://echo-tv.mehmetbahar196842.workers.dev/disco-mix.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Romania",Discovery Channel (Romania) (576i)
@@ -327,18 +317,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/prima-sport-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/prima-sport-3.m3u8
 #EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="Romania",Prima Sport 4 (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/prima-sport-4.m3u8
-#EXTINF:-1 tvg-id="PrimaSport4.ro@HD" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="Romania",Prima Sport 4 HD
-https://echo-tv.mehmetbahar196842.workers.dev/prima-sport-4-hd.m3u8
-#EXTINF:-1 tvg-id="PrimaSport5.ro@HD" tvg-logo="https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg" group-title="Romania",Prima Sport 5 HD (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/prima-sport-5-hd.m3u8
 #EXTINF:-1 tvg-id="PrimaTV.ro@SD" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="Romania",Prima TV (Romania)
 https://echo-tv.mehmetbahar196842.workers.dev/prima-tv-romania.m3u8
-#EXTINF:-1 tvg-id="PrimaTV.ro@HD" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="Romania",Prima TV (Romania) HD (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/prima-tv-romania-hd.m3u8
 #EXTINF:-1 tvg-id="ProArena.ro@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/PRO_Arena_Logo_%282022-present%29.svg/960px-PRO_Arena_Logo_%282022-present%29.svg.png" group-title="Romania",Pro Arena HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pro-arena-hd.m3u8
-#EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="Romania",Pro Cinema (576i)
-https://echo-tv.mehmetbahar196842.workers.dev/pro-cinema.m3u8
 #EXTINF:-1 tvg-id="PROTV.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8a/Pro_TV_Aug_2025.svg/revision/latest/scale-to-width-down/1000?cb=20250810105837" group-title="Romania",PRO TV HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pro-tv-hd.m3u8
 #EXTINF:-1 tvg-id="PROTVInternational.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700" group-title="Romania",PRO TV International (576p)

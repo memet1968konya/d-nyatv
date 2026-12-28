@@ -5,11 +5,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/a2-cnn.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/albkanale-music-tv-hd.m3u8
 #EXTINF:-1 tvg-id="AlpoTV.al@SD" tvg-logo="https://i.imgur.com/Pr4ixiA.png" group-title="Albania",Alpo TV
 https://echo-tv.mehmetbahar196842.workers.dev/alpo-tv.m3u8
-#EXTINF:-1 tvg-id="BangBang.al@SD" tvg-logo="https://i.imgur.com/lpS2PpS.png" group-title="Albania",Bang Bang (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/bang-bang.m3u8
 #EXTINF:-1 tvg-id="CNA.al@SD" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png" group-title="Albania",CNA (Albania) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cna-albania.m3u8
-#EXTINF:-1 tvg-id="Cufo.al@SD" tvg-logo="https://i.imgur.com/GbBHtwD.png" group-title="Albania",Cufo (576p)
+#EXTINF:-1 tvg-id="Cufo.al@SD" tvg-logo="https://i.imgur.com/GbBHtwD.png" group-title="Albania",Cufo
 https://echo-tv.mehmetbahar196842.workers.dev/cufo.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Albania",Disney Channel EMEA (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-emea.m3u8
@@ -37,8 +35,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/rtsh-shqip.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rtsh-sport.m3u8
 #EXTINF:-1 tvg-id="Syri.al@SD" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" group-title="Albania",Syri (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/syri.m3u8
-#EXTINF:-1 tvg-id="TringTring.al@SD" tvg-logo="https://i.imgur.com/VrXyMt5.png" group-title="Albania",Tring Tring (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tring-tring.m3u8
 #EXTINF:-1 tvg-id="TropojaTelevizion.al@SD" tvg-logo="https://i.imgur.com/D3hNOVS.png" group-title="Albania",Tropoja Televizion (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tropoja-televizion.m3u8
 #EXTINF:-1 tvg-id="TV7Albania.al@SD" tvg-logo="https://i.imgur.com/tL1n9mh.png" group-title="Albania",TV 7 Albania

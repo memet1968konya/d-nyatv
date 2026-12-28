@@ -64,8 +64,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/ctb-perth-movies-channel.m3u8
 #EXTINF:-1 tvg-id="DunaWorld.hu@SD" tvg-logo="https://i.imgur.com/uOBQJZS.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Australia",Duna World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/duna-world.m3u8
-#EXTINF:-1 tvg-id="DunaWorld.hu@HD" tvg-logo="https://i.imgur.com/uOBQJZS.png" group-title="Australia",Duna World HD (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/duna-world-hd.m3u8
 #EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Australia",Euronews French (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/euronews-french.m3u8
 #EXTINF:-1 tvg-id="ExpoChannel.au@SD" tvg-logo="https://i.imgur.com/2KzCShW.png" group-title="Australia",Expo Channel (360p)
@@ -78,6 +76,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/fox-sports-news.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hope-channel-australia.m3u8
 #EXTINF:-1 tvg-id="HorseCountryTV.uk@SD" tvg-logo="https://i.imgur.com/1x6zYZr.png" group-title="Australia",Horse & Country TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/horse-country-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="Australia",Imam Hussein TV 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-3.m3u8
 #EXTINF:-1 tvg-id="INTVAustralia.au@SD" tvg-logo="https://i.imgur.com/1nJl0Pv.png" group-title="Australia",INTV Australia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/intv-australia.m3u8
 #EXTINF:-1 tvg-id="JonmoBhumiTV.au@SD" tvg-logo="https://i.imgur.com/2snahLk.png" group-title="Australia",JonmoBhumi TV (720p)

@@ -5,8 +5,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/3abn-canada.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/5aab-tv.m3u8
 #EXTINF:-1 tvg-id="48Hours.us@CA" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" group-title="Canada",48 Hours CA
 https://echo-tv.mehmetbahar196842.workers.dev/48-hours-ca.m3u8
-#EXTINF:-1 tvg-id="AE.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Canada",A&E (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/a-e.m3u8
 #EXTINF:-1 tvg-id="AfghanNobelMovies.ca@SD" tvg-logo="https://i.ibb.co/zfdbVSm/logo-1.png" group-title="Canada",Afghan Nobel Movies (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/afghan-nobel-movies.m3u8
 #EXTINF:-1 tvg-id="AfghanNobelTV.ca@SD" tvg-logo="https://i.ibb.co/0Mb1ZQC/IMG-20230628-133738.jpg" group-title="Canada",Afghan Nobel TV (720p)
@@ -15,7 +13,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/afghan-nobel-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/amazing-discoveries-tv.m3u8
 #EXTINF:-1 tvg-id="AmericasNextTopModel.us@CA" tvg-logo="https://images.pluto.tv/channels/68679fc6bb46d0bdd38ac9a4/colorLogoPNG_1756466390265.png" group-title="Canada",America's Next Top Model CA
 https://echo-tv.mehmetbahar196842.workers.dev/america-s-next-top-model-ca.m3u8
-#EXTINF:-1 tvg-id="AmericanHeroesChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="Canada",American Heroes Channel (1080p)
+#EXTINF:-1 tvg-id="AmericanHeroesChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="Canada",American Heroes Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/american-heroes-channel.m3u8
 #EXTINF:-1 tvg-id="AnimationPlus.us@SD" tvg-logo="https://i.imgur.com/OIFK6JB.png" group-title="Canada",Animation+ (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/animation.m3u8
@@ -33,9 +31,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/azan-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bar-rescue-ca.m3u8
 #EXTINF:-1 tvg-id="BestofTheDrewBarrymoreShow.us@CA" tvg-logo="https://images.pluto.tv/channels/6310cbee5a8ad300070fdb7c/colorLogoPNG.png" group-title="Canada",Best of The Drew Barrymore Show
 https://echo-tv.mehmetbahar196842.workers.dev/best-of-the-drew-barrymore-show.m3u8
-#EXTINF:-1 tvg-id="BET.us@East" tvg-logo="https://i.imgur.com/copIbc9.png" group-title="Canada",BET (United States) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/bet-united-states.m3u8
-#EXTINF:-1 tvg-id="BigTenNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Canada",Big Ten Network (1080p)
+#EXTINF:-1 tvg-id="BigTenNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Canada",Big Ten Network (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/big-ten-network.m3u8
 #EXTINF:-1 tvg-id="BNNBloomberg.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png" group-title="Canada",BNN Bloomberg
 https://echo-tv.mehmetbahar196842.workers.dev/bnn-bloomberg.m3u8
@@ -45,8 +41,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/bob-l-eponge.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bonanza-ca.m3u8
 #EXTINF:-1 tvg-id="BondiRescue.us@CA" tvg-logo="https://images.pluto.tv/channels/66166989635c7500084105a2/colorLogoPNG.png" group-title="Canada",Bondi Rescue (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bondi-rescue.m3u8
-#EXTINF:-1 tvg-id="Bravo.ca@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png" group-title="Canada",Bravo (Canada) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/bravo-canada.m3u8
 #EXTINF:-1 tvg-id="Bravo.us@East" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="Canada",Bravo (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bravo.m3u8
 #EXTINF:-1 tvg-id="BritishComedy.us@CA" tvg-logo="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png" group-title="Canada",British Comedy
@@ -150,15 +144,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/fox-business-network.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/fox-news-channel.m3u8
 #EXTINF:-1 tvg-id="Frasier.us@CA" tvg-logo="https://images.pluto.tv/channels/62f4f90e39183b000769f12b/colorLogoPNG.png" group-title="Canada",Frasier
 https://echo-tv.mehmetbahar196842.workers.dev/frasier.m3u8
-#EXTINF:-1 tvg-id="FX.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Canada",FX (Canada) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/fx-canada.m3u8
-#EXTINF:-1 tvg-id="GameShowNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png" group-title="Canada",Game Show Network (1080p)
+#EXTINF:-1 tvg-id="GameShowNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png" group-title="Canada",Game Show Network (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/game-show-network.m3u8
 #EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-logo="https://i.imgur.com/Lj69WbR.png" group-title="Canada",Game+ (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/game.m3u8
 #EXTINF:-1 tvg-id="GaundaPunjabTV.ca@SD" tvg-logo="https://i.imgur.com/ArRZRM3.png" group-title="Canada",Gaunda Punjab TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/gaunda-punjab-tv.m3u8
-#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="Canada",Golf Channel (United States) (1080p)
+#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="Canada",Golf Channel (United States) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/golf-channel-united-states.m3u8
 #EXTINF:-1 tvg-id="GTNCanada.ca@SD" tvg-logo="https://i.imgur.com/7bQPJOd.png" group-title="Canada",GTN Canada (1080i) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/gtn-canada.m3u8
@@ -212,6 +204,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/icnet-1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ifc.m3u8
 #EXTINF:-1 tvg-id="IIPCTV.ca@SD" tvg-logo="https://i.imgur.com/mIih39Y.png" group-title="Canada",IIPC TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/iipc-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="Canada",Imam Hussein TV 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-3.m3u8
 #EXTINF:-1 tvg-id="InkMaster.us@CA" tvg-logo="https://images.pluto.tv/channels/655f2d713944b60008bc7e90/colorLogoPNG.png" group-title="Canada",Ink Master CA
 https://echo-tv.mehmetbahar196842.workers.dev/ink-master-ca.m3u8
 #EXTINF:-1 tvg-id="INWILD.nl@SD" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" group-title="Canada",INWILD (1080p)
@@ -228,7 +222,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/lcn.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/legislative-assembly-of-british-columbia.m3u8
 #EXTINF:-1 tvg-id="LegislativeAssemblyofBritishColumbiaCommitteeA.ca@SD" tvg-logo="" group-title="Canada",Legislative Assembly of British Columbia Committee A
 https://echo-tv.mehmetbahar196842.workers.dev/legislative-assembly-of-british-columbia-committee-a.m3u8
-#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca@SD" tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="Canada",Legislative Assembly of Ontario
+#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca@SD" tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="Canada",Legislative Assembly of Ontario (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/legislative-assembly-of-ontario.m3u8
 #EXTINF:-1 tvg-id="LegislativeAssemblyTVNunavut.ca@SD" tvg-logo="https://i.imgur.com/wY9WhYS.png" group-title="Canada",Legislative Assembly TV Nunavut
 https://echo-tv.mehmetbahar196842.workers.dev/legislative-assembly-tv-nunavut.m3u8
@@ -248,8 +242,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/matlock-ca.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mhz.m3u8
 #EXTINF:-1 tvg-id="MissionImpossible.us@CA" tvg-logo="https://images.pluto.tv/channels/62ea43aa0c43540007f2db96/colorLogoPNG.png" group-title="Canada",Mission Impossible CA
 https://echo-tv.mehmetbahar196842.workers.dev/mission-impossible-ca.m3u8
-#EXTINF:-1 tvg-id="MLBNetwork.us@SD" tvg-logo="https://i.imgur.com/sA5V39D.png" group-title="Canada",MLB Network (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/mlb-network.m3u8
 #EXTINF:-1 tvg-id="MontrealGreekTV.ca@SD" tvg-logo="https://i.imgur.com/Y5YnUit.png" group-title="Canada",Montreal Greek TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/montreal-greek-tv.m3u8
 #EXTINF:-1 tvg-id="MorePlutoTVComedy.us@CA" tvg-logo="https://images.pluto.tv/channels/62e91c3add66e00007eeb24c/colorLogoPNG_1759310317971.png" group-title="Canada",More Pluto TV Comedy
@@ -284,8 +276,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/nactv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nash-bridges.m3u8
 #EXTINF:-1 tvg-id="Nashville.us@CA" tvg-logo="https://images.pluto.tv/channels/65cf8d7428730900087c5907/colorLogoPNG.png" group-title="Canada",Nashville CA
 https://echo-tv.mehmetbahar196842.workers.dev/nashville-ca.m3u8
-#EXTINF:-1 tvg-id="NBATVCanada.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png" group-title="Canada",NBA TV Canada (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/nba-tv-canada.m3u8
 #EXTINF:-1 tvg-id="NCIS.us@CA" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" group-title="Canada",NCIS CA
 https://echo-tv.mehmetbahar196842.workers.dev/ncis-ca.m3u8
 #EXTINF:-1 tvg-id="NCISLosAngeles.us@CA" tvg-logo="https://images.pluto.tv/channels/66a106c8a79dea0008aa5ef3/colorLogoPNG.png" group-title="Canada",NCIS: Los Angeles
@@ -306,8 +296,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/ntv-canada-cjon-dt.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ntv-2.m3u8
 #EXTINF:-1 tvg-id="OnePiece.us@CA" tvg-logo="https://i.imgur.com/XsvbAWR.png" group-title="Canada",One Piece CA
 https://echo-tv.mehmetbahar196842.workers.dev/one-piece-ca.m3u8
-#EXTINF:-1 tvg-id="OntarioParliamentaryNetwork.ca@SD" tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="Canada",Ontario Parliamentary Network (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ontario-parliamentary-network.m3u8
 #EXTINF:-1 tvg-id="OutdoorChannel.us@HD" tvg-logo="https://i.imgur.com/Kh4MWaY.png" group-title="Canada",Outdoor Channel HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/outdoor-channel-hd.m3u8
 #EXTINF:-1 tvg-id="PamirTV.ca@SD" tvg-logo="https://i.imgur.com/sCBbBOj.png" group-title="Canada",Pamir TV (1080p) [Not 24/7]
@@ -487,9 +475,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/svbc.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tag-tv.m3u8
 #EXTINF:-1 tvg-id="TamilVisionTV.ca@SD" tvg-logo="https://i.imgur.com/DodsLuW.png" group-title="Canada",TamilVision-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tamilvision-tv.m3u8
-#EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Canada",TCM (United States) (720p)
+#EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Canada",TCM (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tcm-united-states.m3u8
-#EXTINF:-1 tvg-id="TCM.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Canada",TCM (United States) West (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TCM.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Canada",TCM West (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tcm-united-states-west.m3u8
 #EXTINF:-1 tvg-id="TheAndyGriffithShow.us@CA" tvg-logo="https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoPNG.png" group-title="Canada",The Andy Griffith Show CA
 https://echo-tv.mehmetbahar196842.workers.dev/the-andy-griffith-show-ca.m3u8
@@ -513,8 +501,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/the-price-is-right-ca.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/the-weather-network.m3u8
 #EXTINF:-1 tvg-id="ThreesCompany.us@CA" tvg-logo="https://images.pluto.tv/channels/64ca723a2bc49300081a8966/colorLogoPNG.png" group-title="Canada",Three's Company CA (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/three-s-company-ca.m3u8
-#EXTINF:-1 tvg-id="TLC.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Canada",TLC (United States) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tlc-united-states.m3u8
 #EXTINF:-1 tvg-id="Toronto360TV.ca@SD" tvg-logo="https://i.imgur.com/YJYdHKO.png" group-title="Canada",Toronto 360 TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/toronto-360-tv.m3u8
 #EXTINF:-1 tvg-id="TortuesNinjaTV.us@CA" tvg-logo="https://images.pluto.tv/channels/62e9566e27ce19000732ec85/colorLogoPNG.png" group-title="Canada",Tortues Ninja TV (720p)

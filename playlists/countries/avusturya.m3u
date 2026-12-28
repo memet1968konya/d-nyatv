@@ -151,7 +151,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/rtv-austria.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sabrina-total-verhext.m3u8
 #EXTINF:-1 tvg-id="SchladmingDachsteinTV.at@SD" tvg-logo="https://i.ibb.co/VjnzhMM/Logo-Schl-Dachstein-TV-HP-JPG.jpg" group-title="Austria",Schladming-Dachstein TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/schladming-dachstein-tv.m3u8
-#EXTINF:-1 tvg-id="ServusTV.at@SD" tvg-logo="https://i.imgur.com/6W637Gn.png" group-title="Austria",ServusTV (576p)
+#EXTINF:-1 tvg-id="ServusTV.at@SD" tvg-logo="https://i.imgur.com/6W637Gn.png" group-title="Austria",ServusTV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/servustv.m3u8
 #EXTINF:-1 tvg-id="SouthParkButtersCollection.de@DACH" tvg-logo="https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png" group-title="Austria",South Park: Butters Collection (Germany)
 https://echo-tv.mehmetbahar196842.workers.dev/south-park-butters-collection-germany.m3u8

@@ -49,7 +49,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/bejoy-kids.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bergamo-tv.m3u8
 #EXTINF:-1 tvg-id="BikeChannel.it@HD" tvg-logo="https://i.imgur.com/WrNxg2k.png" group-title="Italy",Bike Channel HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bike-channel-hd.m3u8
-#EXTINF:-1 tvg-id="Boing.it@HD" tvg-logo="https://i.imgur.com/rabKj9i.png" group-title="Italy",Boing (Italy) HD (1080p)
+#EXTINF:-1 tvg-id="Boing.it@HD" tvg-logo="https://i.imgur.com/rabKj9i.png" group-title="Italy",Boing HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/boing-italy-hd.m3u8
 #EXTINF:-1 tvg-id="BoingPlus.it@SD" tvg-logo="https://i.imgur.com/STbfHwE.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Boing Plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -68,7 +68,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/calabria-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/camera-dei-deputati.m3u8
 #EXTINF:-1 tvg-id="Canale2Altamura.it@SD" tvg-logo="https://i.imgur.com/7XXdN5T.png" group-title="Italy",Canale 2 Altamura (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/canale-2-altamura.m3u8
-#EXTINF:-1 tvg-id="Canale5.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png" group-title="Italy",Canale 5 (1080p)
+#EXTINF:-1 tvg-id="Canale5.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png" group-title="Italy",Canale 5 [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/canale-5.m3u8
 #EXTINF:-1 tvg-id="Canale5.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png" group-title="Italy",Canale 5 HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/canale-5-hd.m3u8
@@ -189,17 +189,19 @@ https://echo-tv.mehmetbahar196842.workers.dev/icaro-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/il-banco-dei-pugni.m3u8
 #EXTINF:-1 tvg-id="IlTestimone.de@IT" tvg-logo="https://images.pluto.tv/channels/61fbd3f0733df400076c9a2d/colorLogoPNG.png" group-title="Italy",Il Testimone
 https://echo-tv.mehmetbahar196842.workers.dev/il-testimone.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="Italy",Imam Hussein TV 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-3.m3u8
 #EXTINF:-1 tvg-id="InterTV.it@SD" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Italy",Inter TV (Italy) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/inter-tv-italy.m3u8
 #EXTINF:-1 tvg-id="Iris.it@SD" tvg-logo="https://i.imgur.com/ZLnSLh4.png" group-title="Italy",Iris [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/iris.m3u8
 #EXTINF:-1 tvg-id="Iris.it@HD" tvg-logo="https://i.imgur.com/ZLnSLh4.png" group-title="Italy",Iris HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/iris-hd.m3u8
-#EXTINF:-1 tvg-id="Italia1.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" group-title="Italy",Italia 1 (1080p)
+#EXTINF:-1 tvg-id="Italia1.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" group-title="Italy",Italia 1 [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/italia-1.m3u8
 #EXTINF:-1 tvg-id="Italia1.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" group-title="Italy",Italia 1 HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/italia-1-hd.m3u8
-#EXTINF:-1 tvg-id="Italia2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png" group-title="Italy",Italia 2 (1080p)
+#EXTINF:-1 tvg-id="Italia2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png" group-title="Italy",Italia 2 (480p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/italia-2.m3u8
 #EXTINF:-1 tvg-id="Italia2TV.it@SD" tvg-logo="https://i.imgur.com/TDSgG28.png" group-title="Italy",Italia2TV (480p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/italia2tv.m3u8
@@ -214,8 +216,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/italiana.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/iunior-tv.m3u8
 #EXTINF:-1 tvg-id="Juwelo.it@SD" tvg-logo="https://i.imgur.com/T3r1khc.png" group-title="Italy",Juwelo (Italy) (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/juwelo-italy.m3u8
-#EXTINF:-1 tvg-id="K2.it@SD" tvg-logo="https://i.imgur.com/T1E8rFF.png" group-title="Italy",K2 (Italy) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/k2-italy.m3u8
 #EXTINF:-1 tvg-id="KissKissNapoliTV.it@SD" tvg-logo="https://i.imgur.com/RsGiBwE.png" group-title="Italy",Kiss Kiss Napoli TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/kiss-kiss-napoli-tv.m3u8
 #EXTINF:-1 tvg-id="KissKissTV.it@SD" tvg-logo="https://i.imgur.com/ja6c2YZ.png" group-title="Italy",Kiss Kiss TV (1080p)
@@ -281,7 +281,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/mtv-italy.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nautical-channel.m3u8
 #EXTINF:-1 tvg-id="NickJr.it@SD" tvg-logo="https://i.imgur.com/6p3eFgf.png" group-title="Italy",Nick Jr. (Italy) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-italy.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.it@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Italy",Nickelodeon (Italy) (720p)
+#EXTINF:-1 tvg-id="Nickelodeon.it@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Nickelodeon (Italy)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-italy.m3u8
 #EXTINF:-1 tvg-id="Nove.it@SD" tvg-logo="https://i.imgur.com/rTjIkGO.png" group-title="Italy",Nove (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nove.m3u8
@@ -384,8 +385,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/promovideo-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/quarto-canale-flegreo.m3u8
 #EXTINF:-1 tvg-id="QVC.it@SD" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="Italy",QVC (Italy) (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/qvc-italy.m3u8
-#EXTINF:-1 tvg-id="R101TV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/R101_-_Logo_2015.svg/500px-R101_-_Logo_2015.svg.png" group-title="Italy",R101 TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/r101-tv.m3u8
 #EXTINF:-1 tvg-id="Radio51TV.it@SD" tvg-logo="https://i.imgur.com/UupkBt6.png" group-title="Italy",Radio 51 TV (480p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/radio-51-tv.m3u8
 #EXTINF:-1 tvg-id="RadioBirikinaTV.it@SD" tvg-logo="https://i.imgur.com/CFAx6m5.png" group-title="Italy",Radio Birikina TV (720p) [Not 24/7]
@@ -429,7 +428,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/radiofreccia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rai-1.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" group-title="Italy",Rai 1 HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-1-hd.m3u8
-#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" group-title="Italy",Rai 2 (1080p)
+#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Italy",Rai 2 (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/rai-2.m3u8
 #EXTINF:-1 tvg-id="Rai2.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" group-title="Italy",Rai 2 HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-2-hd.m3u8
@@ -447,30 +447,27 @@ https://echo-tv.mehmetbahar196842.workers.dev/rai-3-trentino-alto-adige-trento.m
 https://echo-tv.mehmetbahar196842.workers.dev/rai-4.m3u8
 #EXTINF:-1 tvg-id="Rai4.it@HD" tvg-logo="https://i.imgur.com/sEY21rg.png" group-title="Italy",Rai 4 HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-4-hd.m3u8
-#EXTINF:-1 tvg-id="Rai5.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png" group-title="Italy",Rai 5 (1080p)
+#EXTINF:-1 tvg-id="Rai5.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png" group-title="Italy",Rai 5 (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-5.m3u8
 #EXTINF:-1 tvg-id="RaiGulp.it@SD" tvg-logo="https://i.imgur.com/irAhPJM.png" group-title="Italy",Rai Gulp (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-gulp.m3u8
-#EXTINF:-1 tvg-id="RaiMovie.it@SD" tvg-logo="https://i.imgur.com/0FjxXU9.png" group-title="Italy",Rai Movie (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/rai-movie.m3u8
 #EXTINF:-1 tvg-id="RaiMovie.it@HD" tvg-logo="https://i.imgur.com/0FjxXU9.png" group-title="Italy",Rai Movie HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-movie-hd.m3u8
-#EXTINF:-1 tvg-id="RaiNews24.it@SD" tvg-logo="https://i.imgur.com/n2u57y3.png" group-title="Italy",Rai News 24 (1080p)
+#EXTINF:-1 tvg-id="RaiNews24.it@SD" tvg-logo="https://i.imgur.com/n2u57y3.png" group-title="Italy",Rai News 24 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-news-24.m3u8
 #EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-logo="https://i.imgur.com/n2u57y3.png" group-title="Italy",Rai News 24 HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-news-24-hd.m3u8
-#EXTINF:-1 tvg-id="RaiPremium.it@SD" tvg-logo="https://i.imgur.com/40g5Urz.png" group-title="Italy",Rai Premium (1080p)
+#EXTINF:-1 tvg-id="RaiPremium.it@SD" tvg-logo="https://i.imgur.com/40g5Urz.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Rai Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/rai-premium.m3u8
 #EXTINF:-1 tvg-id="RaiScuola.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Rai_Scuola_-_Logo_2017.svg/960px-Rai_Scuola_-_Logo_2017.svg.png" group-title="Italy",Rai Scuola (576p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/rai-scuola.m3u8
-#EXTINF:-1 tvg-id="RaiSport.it@SD" tvg-logo="https://i.imgur.com/6PEevOM.png" group-title="Italy",Rai Sport (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/rai-sport.m3u8
 #EXTINF:-1 tvg-id="RaiStoria.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="Italy",Rai Storia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-storia.m3u8
 #EXTINF:-1 tvg-id="RaiSudtirol.it@SD" tvg-logo="https://i.imgur.com/Z3npd4M.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Italy",Rai Sudtirol (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/rai-sudtirol.m3u8
-#EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-logo="https://i.imgur.com/9gCxiDy.png" group-title="Italy",Rai Yoyo (1080p)
+#EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-logo="https://i.imgur.com/9gCxiDy.png" group-title="Italy",Rai Yoyo (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rai-yoyo.m3u8
 #EXTINF:-1 tvg-id="RDSSocialTV.it@SD" tvg-logo="https://i.imgur.com/bxGvE8C.png" group-title="Italy",RDS Social TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rds-social-tv.m3u8
@@ -532,18 +529,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/san-marino-rtv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/san-marino-rtv-sport.m3u8
 #EXTINF:-1 tvg-id="SenatoTV.it@SD" tvg-logo="https://i.imgur.com/h4NyN5d.png" group-title="Italy",Senato TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/senato-tv.m3u8
-#EXTINF:-1 tvg-id="SkyArte.it@HD" tvg-logo="https://i.imgur.com/IK4Hlwt.png" group-title="Italy",Sky Arte (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-arte.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaAction.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Action
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-action.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaCollection.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Collection
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-collection.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg" group-title="Italy",Sky Cinema Comedy (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-comedy.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg" group-title="Italy",Sky Cinema Drama (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-drama.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaDue.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Due
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-due.m3u8
@@ -556,36 +547,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-suspense.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaUno.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Sky_Cinema_Uno_-_Logo_2021.svg/960px-Sky_Cinema_Uno_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Italy",Sky Cinema Uno
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/sky-cinema-uno.m3u8
-#EXTINF:-1 tvg-id="SkyCrime.it@HD" tvg-logo="https://i.imgur.com/GtzBChY.png" group-title="Italy",Sky Crime (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-crime.m3u8
-#EXTINF:-1 tvg-id="SkyDocumentaries.it@SD" tvg-logo="https://i.imgur.com/bCJZZo6.png" group-title="Italy",Sky Documentaries (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-documentaries.m3u8
-#EXTINF:-1 tvg-id="SkyInvestigation.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5b/Sky_Investigation_-_Logo_2021.svg" group-title="Italy",Sky Investigation (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/sky-investigation.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-1.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 2 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-2.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 4 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-4.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 5 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-5.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 10 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-10.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 16 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-16.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Italy",Sky Primafila 18 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-primafila-18.m3u8
-#EXTINF:-1 tvg-id="SkySerie.it@SD" tvg-logo="https://i.imgur.com/ofaaIKf.png" group-title="Italy",Sky Serie (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/sky-serie.m3u8
-#EXTINF:-1 tvg-id="SkySportMax.it@SD" tvg-logo="https://i.imgur.com/WS3JZ4F.png" group-title="Italy",Sky Sport Max (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-max.m3u8
-#EXTINF:-1 tvg-id="SkySportMotoGP.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="Italy",Sky Sport Moto GP (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-moto-gp.m3u8
-#EXTINF:-1 tvg-id="SkySportTennis.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="Italy",Sky Sport Tennis (Italy) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-tennis-italy.m3u8
-#EXTINF:-1 tvg-id="SkySportUno.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="Italy",Sky Sport Uno (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/sky-sport-uno.m3u8
 #EXTINF:-1 tvg-id="SophiaTV.it@SD" tvg-logo="https://i.imgur.com/RPXusvS.png" group-title="Italy",Sophia TV (Italy) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/sophia-tv-italy.m3u8
 #EXTINF:-1 tvg-id="Sportitalia24.it@SD" tvg-logo="https://i.imgur.com/RSwnoLn.png" group-title="Italy",Sportitalia 24 (720p) [Geo-blocked]
@@ -773,5 +734,3 @@ https://echo-tv.mehmetbahar196842.workers.dev/visual-radio.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/waterbear.m3u8
 #EXTINF:-1 tvg-id="WeddingTV.it@SD" tvg-logo="https://i.imgur.com/dFCrfbk.png" group-title="Italy",Wedding TV
 https://echo-tv.mehmetbahar196842.workers.dev/wedding-tv.m3u8
-#EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="Italy",Zona DAZN (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/zona-dazn.m3u8

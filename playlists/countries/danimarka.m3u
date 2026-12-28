@@ -17,7 +17,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/beavis-and-butt-head-dk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/becker-sweden-dk.m3u8
 #EXTINF:-1 tvg-id="BestofMTV.se@DK" tvg-logo="https://images.pluto.tv/channels/632aff5e44111b00076ad9b1/colorLogoPNG_1767773210944.png" group-title="Denmark",Best of MTV DK
 https://echo-tv.mehmetbahar196842.workers.dev/best-of-mtv-dk.m3u8
-#EXTINF:-1 tvg-id="BET.se@DK" tvg-logo="https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png" group-title="Denmark",BET (Sweden) DK
+#EXTINF:-1 tvg-id="BET.se@DK" tvg-logo="https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png" group-title="Denmark",BET DK
 https://echo-tv.mehmetbahar196842.workers.dev/bet-dk.m3u8
 #EXTINF:-1 tvg-id="Boligkobiblinde.se@DK" tvg-logo="https://images.pluto.tv/channels/63c6a27a4faf1c0007b48f7b/colorLogoPNG.png" group-title="Denmark",Boligkob i blinde
 https://echo-tv.mehmetbahar196842.workers.dev/boligkob-i-blinde.m3u8
@@ -45,8 +45,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/dallas-cowboys-cheerleaders-dk.m3u
 https://echo-tv.mehmetbahar196842.workers.dev/dating-naked-uk-dk.m3u8
 #EXTINF:-1 tvg-id="DengulesofamedAllanSindberg.se@DK" tvg-logo="https://images.pluto.tv/channels/66b22714d512590008c3d573/colorLogoPNG.png" group-title="Denmark",Den gule sofa med Allan Sindberg
 https://echo-tv.mehmetbahar196842.workers.dev/den-gule-sofa-med-allan-sindberg.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelScandinavia.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Denmark",Disney Channel Scandinavia (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-scandinavia.m3u8
 #EXTINF:-1 tvg-id="DR1.dk@SD" tvg-logo="https://i.imgur.com/OETzsOI.png" group-title="Denmark",DR1 (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/dr1.m3u8
 #EXTINF:-1 tvg-id="DR2.dk@SD" tvg-logo="https://i.imgur.com/7bYtukP.png" group-title="Denmark",DR2 (1080p) [Geo-blocked]

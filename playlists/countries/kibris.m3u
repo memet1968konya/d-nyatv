@@ -7,8 +7,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/alfa-sport.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ant1-cyprus.m3u8
 #EXTINF:-1 tvg-id="BRT1.cy@SD" tvg-logo="https://i.imgur.com/gOPAi2c.png" group-title="Cyprus",BRT 1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/brt-1.m3u8
-#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Cyprus",Cartoonito MENA (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/cartoonito-mena.m3u8
 #EXTINF:-1 tvg-id="CityChannel.cy@SD" tvg-logo="https://i.imgur.com/oo2fxta.png" group-title="Cyprus",City Channel (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/city-channel.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Cyprus",Disney Channel EMEA (576p)
