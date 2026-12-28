@@ -645,6 +645,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/627b62c15bbb230014bba44a/standard2_3_1779126481474.jpg?format=webp"
  },
  {
+  "name": "Das fliegende Teleskop",
+  "url": "https://pluto.tv/gsa/movies/5fdc83e76bf087000788d09e/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/5fdc83e76bf087000788d09e/poster_1784147963525.jpg?format=webp"
+ },
+ {
   "name": "Das Geheimnis der Inkas",
   "url": "https://pluto.tv/gsa/movies/6ab124b1f579448234a1fe94/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6ab124b1f579448234a1fe94/poster_1789994162323.jpg?format=webp"
@@ -758,11 +763,6 @@
   "name": "Der Abenteurer von Tortuga",
   "url": "https://pluto.tv/gsa/movies/68aec4df9889a990edcc284a/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68aec4df9889a990edcc284a/poster_1756402684234.jpg?format=webp"
- },
- {
-  "name": "Der Agentenschreck",
-  "url": "https://pluto.tv/gsa/movies/6255248128c6dd00132c1716/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6255248128c6dd00132c1716/poster_1767963961423.jpg?format=webp"
  },
  {
   "name": "Der arme Teufel und das Glück",
@@ -886,13 +886,13 @@
  },
  {
   "name": "Der Schrei der schwarzen Wölfe",
-  "url": "https://pluto.tv/gsa/movies/68adb848a64d66fd0b58964f/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68adb848a64d66fd0b58964f/poster_1778874527107.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/movies/63f4e91a494735001372ac6b/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/63f4e91a494735001372ac6b/poster.jpg?format=webp"
  },
  {
   "name": "Der Schrei der schwarzen Wölfe",
-  "url": "https://pluto.tv/gsa/movies/63f4e91a494735001372ac6b/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/63f4e91a494735001372ac6b/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/movies/68adb848a64d66fd0b58964f/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68adb848a64d66fd0b58964f/poster_1778874527107.jpg?format=webp"
  },
  {
   "name": "Der Sportpenner",
@@ -990,11 +990,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6899e2536cc84ff3eda4c2bc/poster_1767828245369.jpg?format=webp"
  },
  {
-  "name": "Die Jagd nach dem Schatz der Nibelungen",
-  "url": "https://pluto.tv/gsa/movies/68bee869ffda357d9d620c17/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68bee869ffda357d9d620c17/poster_1758827321675.jpg?format=webp"
- },
- {
   "name": "Die Jagd nach der Heiligen Lanze",
   "url": "https://pluto.tv/gsa/movies/68bee86bffda357d9d626e09/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68bee86bffda357d9d626e09/poster_1760369750413.jpg?format=webp"
@@ -1025,9 +1020,9 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/5d49b1c6d73e3f5c5d02e014/poster.jpg?format=webp"
  },
  {
-  "name": "Die Snackgiganten - Hinter den Kulissen der Süßwarenhersteller",
-  "url": "https://pluto.tv/gsa/movies/69e8c4ed24d9b7beb522174a/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/69e8c4ed24d9b7beb522174a/poster_1776862483977.jpg?format=webp"
+  "name": "Die Todesschlucht von Arizona",
+  "url": "https://pluto.tv/gsa/movies/68aef344df1220b535994f5e/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68aef344df1220b535994f5e/poster_1778874853079.jpg?format=webp"
  },
  {
   "name": "Donovan's Reef: die Hafenkneipe von Tahiti",
@@ -1165,11 +1160,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/5ee3235775082b001a88f3ff/poster.jpg?format=webp"
  },
  {
-  "name": "Frauen in Russlands Gefängnissen",
-  "url": "https://pluto.tv/gsa/movies/61e6de1242817b001a93c195/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/61e6de1242817b001a93c195/poster.jpg?format=webp"
- },
- {
   "name": "Golden Winter 2 – Die Katzen sind los",
   "url": "https://pluto.tv/gsa/movies/6accae3ef579448234ad267d/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6accae3ef579448234ad267d/poster_1791798852482.jpg?format=webp"
@@ -1260,9 +1250,14 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/61652b8a6b2c51001ae9f0ff/poster_1767839159733.jpg?format=webp"
  },
  {
-  "name": "Hitlers Tarnkappenbomber",
-  "url": "https://pluto.tv/gsa/movies/5cd18afa31abd359b4aa80c4/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/5cd18afa31abd359b4aa80c4/poster_1754950109714.jpg?format=webp"
+  "name": "Hitlers geheime Waffen",
+  "url": "https://pluto.tv/gsa/movies/5b338c3ef01682ad80e6b0c7/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/5b338c3ef01682ad80e6b0c7/poster.jpg?format=webp"
+ },
+ {
+  "name": "Hochwürden drückt ein Auge zu",
+  "url": "https://pluto.tv/gsa/movies/639afe31bc652100134d51d1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/639afe31bc652100134d51d1/poster_1767789321585.jpg?format=webp"
  },
  {
   "name": "Hope Ranch",
@@ -1528,11 +1523,6 @@
   "name": "Magische Weihnachten - A Very Nutty Christmas",
   "url": "https://pluto.tv/gsa/movies/66b9ec9957d82b0013c1bff7/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/66b9ec9957d82b0013c1bff7/poster_1767788402799.jpg?format=webp"
- },
- {
-  "name": "Mami küsst den Weihnachtsmann",
-  "url": "https://pluto.tv/gsa/movies/68751e4131b6562298586c43/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/68751e4131b6562298586c43/poster_1767905871658.jpg?format=webp"
  },
  {
   "name": "Manege frei für Pee Wee",
@@ -1990,6 +1980,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6904830171d0752d875e7552/poster_1761903364486.jpg?format=webp"
  },
  {
+  "name": "The Sound of Cologne",
+  "url": "https://pluto.tv/gsa/movies/6b17ba695d083fefb9498bc2/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6b17ba695d083fefb9498bc2/poster_1796717279455.jpg?format=webp"
+ },
+ {
   "name": "The Wedding (Un)planner - Heirate wer kann!",
   "url": "https://pluto.tv/gsa/movies/6980932cb06fa36c2beaf94a/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/6980932cb06fa36c2beaf94a/poster_1770033965074.jpg?format=webp"
@@ -2035,11 +2030,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/5dcd94a0ee33233f2ac2f967/poster.jpg?format=webp"
  },
  {
-  "name": "Troja - Schlachtfeld der Mythen",
-  "url": "https://pluto.tv/gsa/movies/646cd0ceeead4c001b4fced8/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/646cd0ceeead4c001b4fced8/poster.jpg?format=webp"
- },
- {
   "name": "Tödliche Angst",
   "url": "https://pluto.tv/gsa/movies/6b22b6fce118f90197b6df37/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b22b6fce118f90197b6df18/standard2_3_1797437180826.jpg?format=webp"
@@ -2063,11 +2053,6 @@
   "name": "Unser Doktor ist der Beste",
   "url": "https://pluto.tv/gsa/movies/63dbaccf8c7f8e001ab20a48/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/63dbaccf8c7f8e001ab20a48/poster_1767805202461.jpg?format=webp"
- },
- {
-  "name": "Unsere Pauker gehen in die Luft",
-  "url": "https://pluto.tv/gsa/movies/63f772d4c806d400148823c9/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/episodes/63f772d4c806d400148823c9/poster_1767798309576.jpg?format=webp"
  },
  {
   "name": "Unter Feinden - Walking with the Enemy",
