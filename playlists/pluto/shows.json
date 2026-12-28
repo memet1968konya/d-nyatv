@@ -526,13 +526,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -686,13 +686,13 @@
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
  },
  {
   "name": "Die Australien-Saga",
@@ -995,11 +995,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6af589ec40a5216f13500afe/standard2_3_1794476525127.jpg?format=webp"
  },
  {
-  "name": "Fury - Die Abenteuer eines Pferdes",
-  "url": "https://pluto.tv/gsa/shows/fury-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62b9c90d04ca30001333eeaa/poster_1767669383515.jpg?format=webp"
- },
- {
   "name": "Gamer By Heart",
   "url": "https://pluto.tv/gsa/shows/gamer-by-heart/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6aedbe71bb38bb9fe93d7bff/poster_1793965681952.jpg?format=webp"
@@ -1115,6 +1110,16 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b217852ae73cc0560c330d7/poster.jpg?format=webp"
  },
  {
+  "name": "Ihr Auftrag, Pater Castell",
+  "url": "https://pluto.tv/gsa/shows/ihr-auftrag-pater-castell/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/683da1bca21058b98f92cd09/poster_1767656527864.jpg?format=webp"
+ },
+ {
+  "name": "Imperien der Vergangenheit",
+  "url": "https://pluto.tv/gsa/shows/empire-games-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a759e90f672c3d2df4f8ab3/poster_1786093201844.jpg?format=webp"
+ },
+ {
   "name": "In kleiner Runde",
   "url": "https://pluto.tv/gsa/shows/in-kleiner-runde/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6af71efd5f66dc5a854436d0/poster_1794580258784.jpg?format=webp"
@@ -1195,6 +1200,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa8e37516100013eb1119/poster_1767386883822.jpg?format=webp"
  },
  {
+  "name": "Kiralık Aşk – Love for Rent",
+  "url": "https://pluto.tv/gsa/shows/kiralik-ask/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a2928feaac2f7c6ec1908a5/poster_1781776441638.jpg?format=webp"
+ },
+ {
   "name": "Klassischer Popeye",
   "url": "https://pluto.tv/gsa/shows/classic-popeye-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/665ffc13f868140013a0eb0a/poster.jpg?format=webp"
@@ -1208,11 +1218,6 @@
   "name": "Kommissar Rex",
   "url": "https://pluto.tv/gsa/shows/kommissar-rex/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a17f061114ca7fcbe50573d/poster_1787157362702.jpg?format=webp"
- },
- {
-  "name": "Kommissarin Lund - Das Verbrechen",
-  "url": "https://pluto.tv/gsa/shows/kommissarin-lund-das-verbrechen/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/681b64bcafe56ba72e017e60/poster_1767657139776.jpg?format=webp"
  },
  {
   "name": "Kräuterwelten",
@@ -1400,11 +1405,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf68284452050dd517ea5e/poster_1793026089769.jpg?format=webp"
  },
  {
-  "name": "Party, Bruder!",
-  "url": "https://pluto.tv/gsa/shows/party-bruder/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6ae097e1b60195e27ec76839/poster_1793103841925.jpg?format=webp"
- },
- {
   "name": "Pastewka",
   "url": "https://pluto.tv/gsa/shows/pastewka/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/689c8137cfeec4dc2cd631e5/standard2_3_1773855001383.jpg?format=webp"
@@ -1470,14 +1470,14 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
  },
  {
-  "name": "River Fighters 2020",
-  "url": "https://pluto.tv/gsa/shows/river-fighters-2020-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/61dc1212f72e7b001a6c9d12/poster.jpg?format=webp"
- },
- {
   "name": "Roast Battle",
   "url": "https://pluto.tv/gsa/shows/roast-battle-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f4803ea17dc86001a79e17e/standard2_3_1790722089402.jpg?format=webp"
+ },
+ {
+  "name": "Robocop – Die Serie",
+  "url": "https://pluto.tv/gsa/shows/robocop-the-series-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6617b3384da6e300139c0475/poster_1785881521733.jpg?format=webp"
  },
  {
   "name": "Room Raiders",
@@ -1543,11 +1543,6 @@
   "name": "SeaQuest",
   "url": "https://pluto.tv/gsa/shows/seaquest/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b183a805c442a5ee04fa6ef/standard2_3_1796749958872.jpg?format=webp"
- },
- {
-  "name": "Sex, Sünde und Schafott – Die Frauen von Heinrich VIII.",
-  "url": "https://pluto.tv/gsa/shows/the-six-queens-of-henry-viii-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6141a90c4b3ffb0014f4acb6/poster_1767648747588.jpg?format=webp"
  },
  {
   "name": "Shark Terror - Angriff des Weißen Hais",
@@ -1648,6 +1643,11 @@
   "name": "Stromberg",
   "url": "https://pluto.tv/gsa/shows/stromberg/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/68a318a306254fd0f6708ead/standard2_3_1773854281184.jpg?format=webp"
+ },
+ {
+  "name": "Strongman Champions League",
+  "url": "https://pluto.tv/gsa/shows/strongman-champions-league-1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5db71ca0d38336c389595f43/poster_1784263429662.jpg?format=webp"
  },
  {
   "name": "Städte am Meer",
@@ -1775,6 +1775,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/646e08eb13c2c2001a4581b2/standard2_3_1784722685304.jpg?format=webp"
  },
  {
+  "name": "The Yellow Couch Mit Patrick Owomoyela",
+  "url": "https://pluto.tv/gsa/shows/the-yellow-couch-mit-patrick-owomoyela/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a0430e828834670fb37d5ec/poster_1786008962143.jpg?format=webp"
+ },
+ {
   "name": "THRU",
   "url": "https://pluto.tv/gsa/shows/thru-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f19dddce7251400138919bf/poster_1767405601150.jpg?format=webp"
@@ -1858,6 +1863,11 @@
   "name": "Voll daneben, voll im Leben",
   "url": "https://pluto.tv/gsa/shows/freaks-and-geeks-series/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5ef24c16f44321001a7bf39f/standard2_3_1793003401281.jpg?format=webp"
+ },
+ {
+  "name": "Wettlauf zum Roten Planeten",
+  "url": "https://pluto.tv/gsa/shows/race-to-the-red-planet/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a721d65925ff998a6a1fec8/poster_1785863526682.jpg?format=webp"
  },
  {
   "name": "Wicked Tuna",
