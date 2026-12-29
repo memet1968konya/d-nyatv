@@ -88,6 +88,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/capital-21.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cartoonito-latin-america-mexico.m3u8
 #EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD" tvg-logo="https://i.imgur.com/oFeCIeD.png" group-title="Mexico",CB TV Michoacan (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cb-tv-michoacan.m3u8
+#EXTINF:-1 tvg-id="CineMexicano.mx@SD" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="Mexico",Cine Mexicano (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/cine-mexicano.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="Mexico",CineLatino (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cinelatino.m3u8
 #EXTINF:-1 tvg-id="ClaroCinema.mx@SD" tvg-logo="https://i.imgur.com/SOLGQxQ.jpg" group-title="Mexico",Claro Cinema (1080p)
@@ -197,6 +199,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/multimedios-monterrey.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/multimedios-puebla.m3u8
 #EXTINF:-1 tvg-id="MultimediosSaltillo.mx@SD" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="Mexico",Multimedios Saltillo (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/multimedios-saltillo.m3u8
+#EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="Mexico",MultiPremier (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/multipremier.m3u8
 #EXTINF:-1 tvg-id="MVSTV.mx@SD" tvg-logo="https://i.imgur.com/TcB37yV.png" group-title="Mexico",MVS TV [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/mvs-tv.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx@SD" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="Mexico",MyTime Movie Network (Mexico) (720p)
@@ -245,6 +249,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sky-sports-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sony-channel-mexico.m3u8
 #EXTINF:-1 tvg-id="SQCSCanal4.mx@SD" tvg-logo="https://i.imgur.com/qnx8nBP.png" group-title="Mexico",SQCS Canal 4 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sqcs-canal-4.m3u8
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Mexico",Studio Universal Latin America Mexico (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/studio-universal-latin-america-mexico.m3u8
 #EXTINF:-1 tvg-id="Super9TV.mx@SD" tvg-logo="https://i.imgur.com/TntqGmR.png" group-title="Mexico",Super9 TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/super9-tv.m3u8
 #EXTINF:-1 tvg-id="SuperChannel12.mx@SD" tvg-logo="https://i.imgur.com/dLHIvKz.png" group-title="Mexico",Super Channel 12 (1080p)

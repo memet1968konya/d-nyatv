@@ -321,7 +321,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/bloomberg-tv-asia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bloomberg-tv-asia-live-event.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@EMEALiveEvent" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="International",Bloomberg TV EMEA Live Event (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bloomberg-tv-emea-live-event.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us@Europe" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="International",Bloomberg TV Europe (720p)
+#EXTINF:-1 tvg-id="BloombergTV.us@Europe" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="International",Bloomberg TV Europe (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bloomberg-tv-europe.m3u8
 #EXTINF:-1 tvg-id="BobEsponjaPantalonesCuadrados.us@LatAm" tvg-logo="https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG_1781042617821.png" group-title="International",Bob Esponja Pantalones Cuadrados (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bob-esponja-pantalones-cuadrados.m3u8
@@ -408,6 +408,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cgtn-global-biz.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cgtn-russian.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-logo="https://i.imgur.com/Poz3xfi.png" group-title="International",CGTN Spanish (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cgtn-spanish.m3u8
+#EXTINF:-1 tvg-id="Challenge.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png" group-title="International",Challenge (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/challenge.m3u8
 #EXTINF:-1 tvg-id="Channel5International.ru@SD" tvg-logo="https://i.imgur.com/8VKc2Ya.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="International",Channel 5 International (576i)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/channel-5-international.m3u8
@@ -417,8 +419,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/channel-5-international.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/channel-8-international.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru@Europa" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="International",Channel One (Russia) Europa (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/channel-one-russia-europa.m3u8
-#EXTINF:-1 tvg-id="ChannelS.uk@SD" tvg-logo="https://i.imgur.com/hJxFLvF.png" group-title="International",Channel S (United Kingdom) (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/channel-s-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="ChinaenVivo.cn@SD" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="International",China en Vivo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/china-en-vivo.m3u8
 #EXTINF:-1 tvg-id="ChinaTravel.cn@SD" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="International",China Travel (1080p)
@@ -473,7 +473,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/classic-arts-showcase.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/close-up-china.m3u8
 #EXTINF:-1 tvg-id="CNA.dz@SD" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="International",CNA (Algeria) (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/cna-algeria.m3u8
-#EXTINF:-1 tvg-id="CNAInternational.sg@SD" tvg-logo="https://i.imgur.com/xWglicB.png" group-title="International",CNA International (1080p)
+#EXTINF:-1 tvg-id="CNAInternational.sg@SD" tvg-logo="https://i.imgur.com/xWglicB.png" group-title="International",CNA International (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/cna-international.m3u8
 #EXTINF:-1 tvg-id="CNAOriginals.sg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png" group-title="International",CNA Originals (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cna-originals.m3u8
@@ -615,7 +615,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/dmax-italy-hd.m3u8
 #EXTINF:-1 tvg-id="DMAX.es@SD" tvg-logo="https://i.imgur.com/En2sLlW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="International",DMAX (Spain)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-spain.m3u8
-#EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="International",DMAX (United Kingdom) (576p)
+#EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="International",DMAX (United Kingdom) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl@SD" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="International",DocuBox
 https://echo-tv.mehmetbahar196842.workers.dev/docubox.m3u8
@@ -1237,13 +1237,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/movify-kino.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mr-bean-animated.m3u8
 #EXTINF:-1 tvg-id="MSNOW.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/MS_NOW_logo.svg/960px-MS_NOW_logo.svg.png" group-title="International",MS NOW (432p)
 https://echo-tv.mehmetbahar196842.workers.dev/ms-now.m3u8
-#EXTINF:-1 tvg-id="MTV00s.uk@SD" tvg-logo="https://i.imgur.com/l5wBRfF.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36" group-title="International",MTV 00s (576i)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/mtv-00s.m3u8
-#EXTINF:-1 tvg-id="MTV80s.uk@SD" tvg-logo="https://i.imgur.com/N9e5hv5.png" group-title="International",MTV 80s (576i)
-https://echo-tv.mehmetbahar196842.workers.dev/mtv-80s.m3u8
-#EXTINF:-1 tvg-id="MTV90s.uk@SD" tvg-logo="https://i.imgur.com/au5zhwP.png" group-title="International",MTV 90s (576i)
-https://echo-tv.mehmetbahar196842.workers.dev/mtv-90s.m3u8
 #EXTINF:-1 tvg-id="MTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="International",MTV (France) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-france.m3u8
 #EXTINF:-1 tvg-id="MTV.in@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="International",MTV (India) (396p)
@@ -1368,8 +1361,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-arabia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-clasico.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassics.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f3eb800a1beb98767ca748/colorLogoPNG_1749200817646.png" group-title="International",Nickelodeon Classics (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-classics.m3u8
-#EXTINF:-1 tvg-id="NickelodeonGlobal.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="International",Nickelodeon Global (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-global.m3u8
 #EXTINF:-1 tvg-id="NickelodeonJunior.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png" group-title="International",Nickelodeon Junior (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-junior.m3u8
 #EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="International",Nickelodeon Latin America (1080p)
@@ -1791,6 +1782,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/shalom-world-europe.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/shalom-world-prayer.m3u8
 #EXTINF:-1 tvg-id="Shinchan.us@SD" tvg-logo="https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png" group-title="International",Shin-chan (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/shin-chan.m3u8
+#EXTINF:-1 tvg-id="SkyArts.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png" group-title="International",Sky Arts (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-arts.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae@HD" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="International",Sky News Arabia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sky-news-arabia.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae@SD" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="International",Sky News Arabia SD (1080p) [Not 24/7]
