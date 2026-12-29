@@ -686,13 +686,13 @@
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
  },
  {
   "name": "Die Australien-Saga",
@@ -1000,11 +1000,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6af589ec40a5216f13500afe/standard2_3_1794476525127.jpg?format=webp"
  },
  {
-  "name": "Fury - Die Abenteuer eines Pferdes",
-  "url": "https://pluto.tv/gsa/shows/fury-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62b9c90d04ca30001333eeaa/poster_1767669383515.jpg?format=webp"
- },
- {
   "name": "Gamer By Heart",
   "url": "https://pluto.tv/gsa/shows/gamer-by-heart/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6aedbe71bb38bb9fe93d7bff/poster_1793965681952.jpg?format=webp"
@@ -1013,11 +1008,6 @@
   "name": "Garagengold - Oldies but Goldies",
   "url": "https://pluto.tv/gsa/shows/oldies-but-goldies-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a9d5cdcb0324001350335f/poster_1767653250374.jpg?format=webp"
- },
- {
-  "name": "Geheimakte Drittes Reich",
-  "url": "https://pluto.tv/gsa/shows/nazi-secret-files-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/612ddb7b86e1e00016732317/poster_1767398764047.jpg?format=webp"
  },
  {
   "name": "Genuss Weltweit",
@@ -1095,11 +1085,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60e5513902e10300136081f1/poster.jpg?format=webp"
  },
  {
-  "name": "Howards End",
-  "url": "https://pluto.tv/gsa/shows/howards-end/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66c4622561ac5000149fc028/standard2_3_1778291641937.jpg?format=webp"
- },
- {
   "name": "Humans",
   "url": "https://pluto.tv/gsa/shows/humans-ptv3/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66defdf8f98f520013853a97/poster_1767638521271.jpg?format=webp"
@@ -1158,6 +1143,11 @@
   "name": "Jane the Virgin (Original version)",
   "url": "https://pluto.tv/gsa/shows/jane-the-virgin-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf85e67a5624e68d6c7063/standard2_3_1793033702956.jpg?format=webp"
+ },
+ {
+  "name": "Julia – Wege zum Glück",
+  "url": "https://pluto.tv/gsa/shows/julia-wege-zum-gluck/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a211190a87694f9962c6b90/poster_1780553161764.jpg?format=webp"
  },
  {
   "name": "Karagül – Black Rose",
@@ -1405,6 +1395,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf68284452050dd517ea5e/poster_1793026089769.jpg?format=webp"
  },
  {
+  "name": "Party, Bruder!",
+  "url": "https://pluto.tv/gsa/shows/party-bruder/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6ae097e1b60195e27ec76839/poster_1793103841925.jpg?format=webp"
+ },
+ {
   "name": "Pastewka",
   "url": "https://pluto.tv/gsa/shows/pastewka/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/689c8137cfeec4dc2cd631e5/standard2_3_1773855001383.jpg?format=webp"
@@ -1473,11 +1468,6 @@
   "name": "Rick Azas",
   "url": "https://pluto.tv/gsa/shows/rick-azas/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
- },
- {
-  "name": "Roast Battle",
-  "url": "https://pluto.tv/gsa/shows/roast-battle-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f4803ea17dc86001a79e17e/standard2_3_1790722089402.jpg?format=webp"
  },
  {
   "name": "Room Raiders",
@@ -1593,11 +1583,6 @@
   "name": "South Park",
   "url": "https://pluto.tv/gsa/shows/south-park-ov-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64d9f2b0445a8a0013032dfc/standard2_3_1790592841352.jpg?format=webp"
- },
- {
-  "name": "South Park Armageddon",
-  "url": "https://pluto.tv/gsa/shows/south-park-armageddon-ptv3/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6842d76da35e91f48177f436/poster_1790593648463.jpg?format=webp"
  },
  {
   "name": "Spacetime",
@@ -1735,9 +1720,9 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60d483547d70330014d4e4ce/poster.jpg?format=webp"
  },
  {
-  "name": "The Challenge: Champs Vs. Stars 2",
-  "url": "https://pluto.tv/gsa/shows/the-challenge-champs-vs-stars-2-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6076d8108119a5001a73f2de/poster.jpg?format=webp"
+  "name": "The Dresden Files",
+  "url": "https://pluto.tv/gsa/shows/the-dresden-files-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6182683d84bc46001a3a12fa/standard2_3_1790721726105.jpg?format=webp"
  },
  {
   "name": "The FBI Files",
@@ -1853,6 +1838,11 @@
   "name": "Unheimliche Begegnungen",
   "url": "https://pluto.tv/gsa/shows/close-encounters-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf6c58bbd3ac7fc59340ec/poster_1793027161467.jpg?format=webp"
+ },
+ {
+  "name": "Venus Club",
+  "url": "https://pluto.tv/gsa/shows/venus-club/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6afeee9de94c65a6a1c8eba5/poster_1795092126524.jpg?format=webp"
  },
  {
   "name": "Verbrechen unterm Mikroskop",
