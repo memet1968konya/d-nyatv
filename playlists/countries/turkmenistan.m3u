@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AlZahraTVTurkish.tr@SD" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="Turkmenistan",Al Zahra TV Turkish (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/al-zahra-tv-turkish.m3u8
 #EXTINF:-1 tvg-id="AltynAsyr.tm@SD" tvg-logo="https://i.imgur.com/D7RBtZ2.png" group-title="Turkmenistan",Altyn Asyr (406p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/altyn-asyr.m3u8
 #EXTINF:-1 tvg-id="ArkadagTV.tm@SD" tvg-logo="https://i.imgur.com/JdEb4Ug.png" group-title="Turkmenistan",Arkadag TV (406p) [Not 24/7]

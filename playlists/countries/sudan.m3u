@@ -5,5 +5,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/al-alamiya-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/alzarga-tv.m3u8
 #EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-logo="https://i.imgur.com/BH1N6TA.png" group-title="Sudan",Dabanga TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dabanga-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Sudan",Imam Hussein TV2 Arabic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
 #EXTINF:-1 tvg-id="SudanTV.sd@SD" tvg-logo="https://i.imgur.com/XUPAYAA.png" group-title="Sudan",Sudan TV (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/sudan-tv.m3u8

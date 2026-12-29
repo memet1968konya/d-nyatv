@@ -171,8 +171,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/televisora-de-oriente.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tlc-latin-america.m3u8
 #EXTINF:-1 tvg-id="TNORadio.ve@SD" tvg-logo="https://i.ibb.co/0rYsbRk/Logo-TNO-2021-white.png" group-title="Venezuela",TNO Radio (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tno-radio.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Venezuela",TNT Latin America (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tnt-latin-america.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Venezuela",Tooncast (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tooncast.m3u8
 #EXTINF:-1 tvg-id="TorococoTV.ve@SD" tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png" group-title="Venezuela",Torococo TV (720p) [Not 24/7]

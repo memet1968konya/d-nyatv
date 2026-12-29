@@ -3,6 +3,8 @@
 https://echo-tv.mehmetbahar196842.workers.dev/arlaadi-tv.m3u8
 #EXTINF:-1 tvg-id="HirshabelleTV.so@SD" tvg-logo="https://i.imgur.com/Kk0A2o7.png" group-title="Somalia",Hirshabelle TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/hirshabelle-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Somalia",Imam Hussein TV2 Arabic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
 #EXTINF:-1 tvg-id="JubbalandTV.so@SD" tvg-logo="https://i.imgur.com/SEgEYjV.png" group-title="Somalia",Jubbaland TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/jubbaland-tv.m3u8
 #EXTINF:-1 tvg-id="PuntlandTV.so@SD" tvg-logo="https://i.imgur.com/C8EvQUo.png" group-title="Somalia",Puntland TV (720p)

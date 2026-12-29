@@ -60,6 +60,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/emantv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/farmodatv.m3u8
 #EXTINF:-1 tvg-id="INews.iq@SD" tvg-logo="https://i.imgur.com/9lOuzHQ.png" group-title="Iraq",I News (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/i-news.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Iraq",Imam Hussein TV2 Arabic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV5.iq@SD" tvg-logo="https://i.imgur.com/Oq2Ve7C.png" group-title="Iraq",Imam Hussein TV 5 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv-5.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV6.iq@SD" tvg-logo="https://i.imgur.com/lqhU0PY.png" group-title="Iraq",Imam Hussein TV 6 (1080p)

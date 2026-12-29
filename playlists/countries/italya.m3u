@@ -189,6 +189,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/icaro-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/il-banco-dei-pugni.m3u8
 #EXTINF:-1 tvg-id="IlTestimone.de@IT" tvg-logo="https://images.pluto.tv/channels/61fbd3f0733df400076c9a2d/colorLogoPNG.png" group-title="Italy",Il Testimone
 https://echo-tv.mehmetbahar196842.workers.dev/il-testimone.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3English.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="Italy",Imam Hussein TV3 English (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv3-english.m3u8
 #EXTINF:-1 tvg-id="InterTV.it@SD" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-title="Italy",Inter TV (Italy) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/inter-tv-italy.m3u8
 #EXTINF:-1 tvg-id="Iris.it@SD" tvg-logo="https://i.imgur.com/ZLnSLh4.png" group-title="Italy",Iris [Geo-blocked]

@@ -7,6 +7,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/alhaqeqa-aldawlia.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/altaghier-tv.m3u8
 #EXTINF:-1 tvg-id="AmmanTV.jo@SD" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="Jordan",Amman TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/amman-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Jordan",Imam Hussein TV2 Arabic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
 #EXTINF:-1 tvg-id="JordanArchive.jo@SD" tvg-logo="https://i.imgur.com/8UrCl4k.png" group-title="Jordan",Jordan Archive (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/jordan-archive.m3u8
 #EXTINF:-1 tvg-id="JordanComedy.jo@SD" tvg-logo="https://i.imgur.com/DuwwoO2.png" group-title="Jordan",Jordan Comedy (1080p)

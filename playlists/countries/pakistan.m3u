@@ -9,6 +9,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/24-news-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/92-news-hd.m3u8
 #EXTINF:-1 tvg-id="365News.pk@SD" tvg-logo="https://i.imgur.com/8I6PWof.png" group-title="Pakistan",365 News
 https://echo-tv.mehmetbahar196842.workers.dev/365-news.m3u8
+#EXTINF:-1 tvg-id="ASports.pk@SD" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Pakistan",A Sports (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/a-sports.m3u8
 #EXTINF:-1 tvg-id="APlusTV.pk@SD" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="Pakistan",A-Plus TV
 https://echo-tv.mehmetbahar196842.workers.dev/a-plus-tv.m3u8
 #EXTINF:-1 tvg-id="AajEntertainment.pk@SD" tvg-logo="https://i.imgur.com/WK5Cqap.png" group-title="Pakistan",Aaj Entertainment (1080p)
@@ -22,10 +24,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/aik-news-sd.m3u8
 #EXTINF:-1 tvg-id="ARYMusik.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bb/ARY_Musik_logo.png" http-referrer="https://live.arydigital.tv/" group-title="Pakistan",ARY Musik (1080p)
 #EXTVLCOPT:http-referrer=https://live.arydigital.tv/
 https://echo-tv.mehmetbahar196842.workers.dev/ary-musik.m3u8
-#EXTINF:-1 tvg-id="ARYNews.pk@SD" tvg-logo="https://i.imgur.com/R4KtTbJ.jpg" group-title="Pakistan",ARY News
+#EXTINF:-1 tvg-id="ARYNews.pk@SD" tvg-logo="https://i.imgur.com/R4KtTbJ.jpg" group-title="Pakistan",ARY News (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/ary-news.m3u8
 #EXTINF:-1 tvg-id="aurLifeHD.pk@SD" tvg-logo="https://i.imgur.com/GfWLn3O.jpg" group-title="Pakistan",aurLife HD (614p)
 https://echo-tv.mehmetbahar196842.workers.dev/aurlife-hd.m3u8
+#EXTINF:-1 tvg-id="AVTKhyber.pk@SD" tvg-logo="https://i.imgur.com/FqkABWT.png" group-title="Pakistan",AVT Khyber (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/avt-khyber.m3u8
 #EXTINF:-1 tvg-id="BolEntertainment.pk@HD" tvg-logo="https://i.imgur.com/eajSRFo.png" group-title="Pakistan",Bol Entertainment HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bol-entertainment-hd.m3u8
 #EXTINF:-1 tvg-id="BSFilm.pk@SD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3953-640x360-FFFFFF.jpg" group-title="Pakistan",BS Film (576p)
@@ -42,7 +46,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-pakistan.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/city-41.m3u8
 #EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" group-title="Pakistan",Discover Pakistan (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/discover-pakistan.m3u8
-#EXTINF:-1 tvg-id="DunyaNews.pk@SD" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="Pakistan",Dunya News (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="DunyaNews.pk@SD" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="Pakistan",Dunya News (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/dunya-news.m3u8
 #EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD" tvg-logo="https://i.imgur.com/rgHbb8W.png" group-title="Pakistan",Express Entertainment (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/express-entertainment.m3u8
@@ -52,6 +56,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/falak-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/fazal-tv.m3u8
 #EXTINF:-1 tvg-id="Filmax.pk@SD" tvg-logo="https://i.imgur.com/eLmdZ6k.png" group-title="Pakistan",Filmax (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/filmax.m3u8
+#EXTINF:-1 tvg-id="GeoNews.pk@SD" tvg-logo="https://i.imgur.com/Op4EsaB.png" group-title="Pakistan",Geo News (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/geo-news.m3u8
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@English" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV
 https://echo-tv.mehmetbahar196842.workers.dev/god-stands-kids-club-tv.m3u8
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@Arabic" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Arabic
@@ -80,8 +86,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/god-stands-tv-urdu.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/grace-network.m3u8
 #EXTINF:-1 tvg-id="HarPalGeo.pk@SD" tvg-logo="https://i.imgur.com/NX3vvAX.png" group-title="Pakistan",HarPal Geo (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/harpal-geo.m3u8
+#EXTINF:-1 tvg-id="HumSitaray.pk@SD" tvg-logo="https://i.imgur.com/D0A0eUJ.png" group-title="Pakistan",Hum Sitaray (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/hum-sitaray.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk@HD" tvg-logo="https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png" group-title="Pakistan",Hum TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/hum-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV4Urdu.iq@SD" tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="Pakistan",Imam Hussein TV4 Urdu (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv4-urdu.m3u8
 #EXTINF:-1 tvg-id="IsaacTV.pk@SD" tvg-logo="https://i.imgur.com/RHDbsiO.png" group-title="Pakistan",Isaac TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/isaac-tv.m3u8
 #EXTINF:-1 tvg-id="JalwaTV.pk@SD" tvg-logo="https://i.imgur.com/HWb5Iat.png" group-title="Pakistan",Jalwa TV
@@ -92,6 +102,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/jeremiah-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/joomusic.m3u8
 #EXTINF:-1 tvg-id="JoshuaTV.pk@SD" tvg-logo="https://i.imgur.com/x9xPR2h.png" group-title="Pakistan",Joshua TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/joshua-tv.m3u8
+#EXTINF:-1 tvg-id="Kay2HD.pk@SD" tvg-logo="https://i.imgur.com/CRKk0iP.png" group-title="Pakistan",Kay2 HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/kay2-hd.m3u8
 #EXTINF:-1 tvg-id="KingTV.pk@SD" tvg-logo="https://i.imgur.com/dujrwRE.png" group-title="Pakistan",King TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/king-tv.m3u8
 #EXTINF:-1 tvg-id="KTNNews.pk@SD" tvg-logo="https://i.imgur.com/RtEzpPQ.png" group-title="Pakistan",KTN News (360p)
@@ -130,8 +142,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/pk-sports.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pmi-tv.m3u8
 #EXTINF:-1 tvg-id="PraiseTV.pk@SD" tvg-logo="https://i.imgur.com/T9fIdLs.png" group-title="Pakistan",Praise TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/praise-tv.m3u8
-#EXTINF:-1 tvg-id="PTVHome.pk@SD" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="Pakistan",PTV Home
+#EXTINF:-1 tvg-id="PTVGlobal.pk@SD" tvg-logo="https://i.imgur.com/CWFI3wg.png" group-title="Pakistan",PTV Global (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ptv-global.m3u8
+#EXTINF:-1 tvg-id="PTVHome.pk@SD" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="Pakistan",PTV Home (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ptv-home.m3u8
+#EXTINF:-1 tvg-id="PTVNews.pk@SD" tvg-logo="https://i.imgur.com/Fpn8VU7.png" group-title="Pakistan",PTV News (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ptv-news.m3u8
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Pakistan",PTV Sports (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/ptv-sports.m3u8
 #EXTINF:-1 tvg-id="SABTV.pk@SD" tvg-logo="https://i.imgur.com/hC7Sidr.png" group-title="Pakistan",SAB TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sab-tv.m3u8
 #EXTINF:-1 tvg-id="SamaaTV.pk@SD" tvg-logo="https://i.imgur.com/r3U4A1P.png" group-title="Pakistan",Samaa TV (576p)
@@ -142,7 +160,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/shine-star-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sky-news-urdu.m3u8
 #EXTINF:-1 tvg-id="SuchTV.pk@SD" tvg-logo="https://i.imgur.com/yYMh3JJ.png" group-title="Pakistan",Such TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/such-tv.m3u8
-#EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Pakistan",Ten Sports Pakistan
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Pakistan",Ten Sports Pakistan (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/ten-sports-pakistan.m3u8
 #EXTINF:-1 tvg-id="ZindagiTV.pk@SD" tvg-logo="https://i.imgur.com/XBHvR5J.png" group-title="Pakistan",Zindagi TV (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/zindagi-tv.m3u8

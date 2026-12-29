@@ -7,6 +7,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/90210.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/adria-music-television.m3u8
 #EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="Germany",Adventure Earth (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/adventure-earth.m3u8
+#EXTINF:-1 tvg-id="AlZahraTVTurkish.tr@SD" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="Germany",Al Zahra TV Turkish (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/al-zahra-tv-turkish.m3u8
 #EXTINF:-1 tvg-id="AlexBerlin.de@SD" tvg-logo="https://i.imgur.com/eTmHk4e.png" group-title="Germany",Alex Berlin (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/alex-berlin.m3u8
 #EXTINF:-1 tvg-id="AllehassenChris.de@DACH" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" group-title="Germany",Alle hassen Chris
@@ -153,6 +155,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/hse-extra.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hse-trend.m3u8
 #EXTINF:-1 tvg-id="IcePilots.us@Germany" tvg-logo="https://i.imgur.com/F8GBYq3.png" group-title="Germany",Ice Pilots
 https://echo-tv.mehmetbahar196842.workers.dev/ice-pilots.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV1Farsi.ir@HD" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="Germany",Imam Hussein TV1 Farsi (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv1-farsi.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Germany",Imam Hussein TV2 Arabic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3English.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="Germany",Imam Hussein TV3 English (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv3-english.m3u8
 #EXTINF:-1 tvg-id="iSTUFF.de@SD" tvg-logo="https://i.imgur.com/1V3UXVb.jpg" group-title="Germany",iSTUFF (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/istuff.m3u8
 #EXTINF:-1 tvg-id="Juwelo.de@SD" tvg-logo="https://i.imgur.com/vmX8Qin.png" group-title="Germany",Juwelo (Germany) (720p)

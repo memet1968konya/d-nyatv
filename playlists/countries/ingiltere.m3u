@@ -21,6 +21,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/akaal-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/al-hiwar-tv.m3u8
 #EXTINF:-1 tvg-id="AlbUKTV.uk@SD" tvg-logo="https://i.imgur.com/TMg4Kxi.png" group-title="United Kingdom",Alb UK TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/alb-uk-tv.m3u8
+#EXTINF:-1 tvg-id="AMCEurope.uk@UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="United Kingdom",AMC Europe (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/amc-europe.m3u8
 #EXTINF:-1 tvg-id="AnandTV.uk@SD" tvg-logo="https://i.imgur.com/5VOPFzs.png" group-title="United Kingdom",Anand TV (United Kingdom) (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/anand-tv-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="Andromeda.us@UK" tvg-logo="https://i.imgur.com/6ot2lmd.png" group-title="United Kingdom",Andromeda UK
@@ -177,8 +179,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/cbbc.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cbbc-hd.m3u8
 #EXTINF:-1 tvg-id="CBeebies.uk@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png" group-title="United Kingdom",CBeebies (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbeebies-united-kingdom.m3u8
-#EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="United Kingdom",Channel 4 (United Kingdom) (576p)
+#EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="United Kingdom",Channel 4 (United Kingdom) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/channel-4-united-kingdom.m3u8
+#EXTINF:-1 tvg-id="Channel5.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png" group-title="United Kingdom",Channel 5 (United Kingdom) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/channel-5-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="ChannelS.uk@SD" tvg-logo="https://i.imgur.com/hJxFLvF.png" group-title="United Kingdom",Channel S (United Kingdom) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/channel-s-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="ClubbingTV.us@UK" tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="United Kingdom",Clubbing TV UK (720p)
@@ -207,6 +211,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/dog-whisperer.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/duck-dynasty.m3u8
 #EXTINF:-1 tvg-id="DunyaNewsUK.uk@SD" tvg-logo="https://i.imgur.com/dtrTfZC.png" group-title="United Kingdom",Dunya News UK (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/dunya-news-uk.m3u8
+#EXTINF:-1 tvg-id="E4.uk@SD" tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="United Kingdom",E4 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/e4.m3u8
 #EXTINF:-1 tvg-id="EnglishClubTV.uk@SD" tvg-logo="https://i.imgur.com/9FMvaRK.png" group-title="United Kingdom",English Club TV
 https://echo-tv.mehmetbahar196842.workers.dev/english-club-tv.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr@UK" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="United Kingdom",Eurosport 1 UK (720p)
@@ -267,6 +273,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/horse-country-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ibc-bakthi.m3u8
 #EXTINF:-1 tvg-id="IBCTamil.uk@SD" tvg-logo="https://i.imgur.com/uVt9vBa.png" group-title="United Kingdom",IBC Tamil (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ibc-tamil.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3English.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="United Kingdom",Imam Hussein TV3 English (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv3-english.m3u8
 #EXTINF:-1 tvg-id="InsideCrime.us@UK" tvg-logo="https://i.imgur.com/wvQYWsj.png" group-title="United Kingdom",Inside Crime (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/inside-crime.m3u8
 #EXTINF:-1 tvg-id="IranInternational.uk@SD" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="United Kingdom",Iran International (1080p)
@@ -431,6 +439,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/qvc-extra.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/qvc-style-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr@SD" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="United Kingdom",Qwest TV Jazz & Beyond (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/qwest-tv-jazz-beyond.m3u8
+#EXTINF:-1 tvg-id="Really.uk@SD" tvg-logo="https://i.imgur.com/lY5sFgo.png" group-title="United Kingdom",Really (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/really.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@UK" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="United Kingdom",Red Bull TV UK (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/red-bull-tv-uk.m3u8
 #EXTINF:-1 tvg-id="RevelationTV.uk@SD" tvg-logo="https://i.imgur.com/j5VwGmL.png" group-title="United Kingdom",Revelation TV (720p)
@@ -449,6 +459,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sangat-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sanskar-uk.m3u8
 #EXTINF:-1 tvg-id="SensingMurder.us@UK" tvg-logo="https://i.imgur.com/HYEABSt.png" group-title="United Kingdom",Sensing Murder
 https://echo-tv.mehmetbahar196842.workers.dev/sensing-murder.m3u8
+#EXTINF:-1 tvg-id="SkyMix.uk@SD" tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="United Kingdom",Sky Mix (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-mix.m3u8
 #EXTINF:-1 tvg-id="SoReal.us@UK" tvg-logo="https://i.imgur.com/wZ2uj9d.png" group-title="United Kingdom",So... Real UK (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/so-real-uk.m3u8
 #EXTINF:-1 tvg-id="SparkTV.uk@SD" tvg-logo="https://i.imgur.com/svc98Kg.png" group-title="United Kingdom",Spark TV (United Kingdom) (1080p)

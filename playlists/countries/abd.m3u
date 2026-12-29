@@ -1083,8 +1083,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/filamtv-network.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/filmrise-forensic-files.m3u8
 #EXTINF:-1 tvg-id="FINTECHTV.us@HD" tvg-logo="https://i.imgur.com/r4gzSAM.png" group-title="United States",FINTECH.TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fintech-tv.m3u8
-#EXTINF:-1 tvg-id="FITE247.us@SD" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="United States",FITE 24/7 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/fite-24-7.m3u8
+#EXTINF:-1 tvg-id="Fite.us@SD" tvg-logo="https://i.imgur.com/4w95NZQ.png" group-title="United States",Fite (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fite.m3u8
 #EXTINF:-1 tvg-id="FlicksofFury.us@SD" tvg-logo="https://i.imgur.com/rtL5L81.png" group-title="United States",Flicks of Fury
 https://echo-tv.mehmetbahar196842.workers.dev/flicks-of-fury.m3u8
 #EXTINF:-1 tvg-id="FlowersTVUSA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/ml/1/1c/Flowers-Onam.png" group-title="United States",Flowers TV USA (396p)
@@ -1399,6 +1399,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/icarly-sd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ifc.m3u8
 #EXTINF:-1 tvg-id="iHolyfieldTV.us@WHPSCD" tvg-logo="https://i.imgur.com/GBeBWNR.png" group-title="United States",iHolyfield TV WHPS-CD (614p)
 https://echo-tv.mehmetbahar196842.workers.dev/iholyfield-tv-whps-cd.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3English.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="United States",Imam Hussein TV3 English (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv3-english.m3u8
 #EXTINF:-1 tvg-id="ImanTV.us@SD" tvg-logo="https://i.imgur.com/Vo6cEYi.png" group-title="United States",Iman TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/iman-tv.m3u8
 #EXTINF:-1 tvg-id="ImpactNetwork.us@SD" tvg-logo="https://i.imgur.com/57NH9sS.png" group-title="United States",Impact Network (720p)
@@ -1827,7 +1829,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/natick-education-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/natick-government-channel.m3u8
 #EXTINF:-1 tvg-id="NatickPublicAccessChannel.us@SD" tvg-logo="https://i.imgur.com/G4a3gW0.png" group-title="United States",Natick Public Access Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/natick-public-access-channel.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="United States",National Geographic (United States) (720p)
+#EXTINF:-1 tvg-id="NationalGeographic.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="United States",National Geographic (United States) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-united-states.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="United States",National Geographic Wild (United States) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-wild-united-states.m3u8

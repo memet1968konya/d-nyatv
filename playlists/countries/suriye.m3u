@@ -9,6 +9,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/alikhbaria-syria.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/althania.m3u8
 #EXTINF:-1 tvg-id="HalabTodayTV.sy@SD" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="Syria",Halab Today TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/halab-today-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Syria",Imam Hussein TV2 Arabic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
 #EXTINF:-1 tvg-id="Prime.sy@HD" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="Syria",Prime (Syria) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/prime-syria.m3u8
 #EXTINF:-1 tvg-id="QudsunaTV.ps@HD" tvg-logo="https://i.imgur.com/rzRs0ed.png" group-title="Syria",Qudsuna TV (1080i)

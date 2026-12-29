@@ -21,6 +21,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cnn-news-18.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dubai-tv-international.m3u8
 #EXTINF:-1 tvg-id="FujairahTV.ae@SD" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="United Arab Emirates",Fujairah TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/fujairah-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="United Arab Emirates",Imam Hussein TV2 Arabic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
 #EXTINF:-1 tvg-id="M6International.fr@SD" tvg-logo="https://i.imgur.com/67KIo8a.png" group-title="United Arab Emirates",M6 International
 https://echo-tv.mehmetbahar196842.workers.dev/m6-international.m3u8
 #EXTINF:-1 tvg-id="MBCPersia.ae@SD" tvg-logo="https://i.imgur.com/4FXiyjn.png" group-title="United Arab Emirates",MBC Persia (1080p)

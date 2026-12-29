@@ -76,6 +76,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/fox-sports-news.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hope-channel-australia.m3u8
 #EXTINF:-1 tvg-id="HorseCountryTV.uk@SD" tvg-logo="https://i.imgur.com/1x6zYZr.png" group-title="Australia",Horse & Country TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/horse-country-tv.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV3English.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="Australia",Imam Hussein TV3 English (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv3-english.m3u8
 #EXTINF:-1 tvg-id="INTVAustralia.au@SD" tvg-logo="https://i.imgur.com/1nJl0Pv.png" group-title="Australia",INTV Australia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/intv-australia.m3u8
 #EXTINF:-1 tvg-id="JonmoBhumiTV.au@SD" tvg-logo="https://i.imgur.com/2snahLk.png" group-title="Australia",JonmoBhumi TV (720p)

@@ -184,6 +184,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/dagestan.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dancehits80.m3u8
 #EXTINF:-1 tvg-id="DetvoraPlus.ru@HD" tvg-logo="https://interra-cdn-europe1.b-cdn.net/logo-detvora.png" group-title="Russia",Detvora+ (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/detvora.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Russia",Discovery Channel (Russia) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-channel-russia.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru@SD" tvg-logo="https://i.imgur.com/VNirxxn.png" group-title="Russia",Doctor (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/doctor.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl@Russia" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="Russia",DocuBox Russia
@@ -738,6 +740,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/the-explorers.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tiji-russia.m3u8
 #EXTINF:-1 tvg-id="TKR.ru@SD" tvg-logo="https://i.imgur.com/VqtPB7L.png" group-title="Russia",TKR (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tkr.m3u8
+#EXTINF:-1 tvg-id="TLC.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Russia",TLC (Russia) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tlc-russia.m3u8
 #EXTINF:-1 tvg-id="TNT4.ru@SD" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="Russia",TNT4 (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/tnt4.m3u8
 #EXTINF:-1 tvg-id="TNT.ru@SD" tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="Russia",TNT (Russia) (576p)
