@@ -5,6 +5,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/4seven.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/5action.m3u8
 #EXTINF:-1 tvg-id="5Cops.us@UK" tvg-logo="https://i.imgur.com/QFPRaXK.png" group-title="United Kingdom",5 Cops
 https://echo-tv.mehmetbahar196842.workers.dev/5-cops.m3u8
+#EXTINF:-1 tvg-id="5Drama.uk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg" group-title="United Kingdom",5Drama (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/5drama.m3u8
 #EXTINF:-1 tvg-id="5STAR.uk@SD" tvg-logo="https://i.imgur.com/PI11s9s.png" group-title="United Kingdom",5STAR (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/5star.m3u8
 #EXTINF:-1 tvg-id="5USA.uk@SD" tvg-logo="https://i.imgur.com/Pi7so2l.png" group-title="United Kingdom",5USA (1080p)
@@ -23,7 +25,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/adventure-earth.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/afrobeat-tv-entertainment.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk@SD" tvg-logo="https://i.imgur.com/lNGJGjy.png" group-title="United Kingdom",Ahlulbayt TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ahlulbayt-tv.m3u8
-#EXTINF:-1 tvg-id="AkaalChannel.uk@SD" tvg-logo="https://i.imgur.com/K81vNbk.png" group-title="United Kingdom",Akaal Channel (396p) [Geo-blocked]
+#EXTINF:-1 tvg-id="AkaalChannel.uk@SD" tvg-logo="https://i.imgur.com/K81vNbk.png" group-title="United Kingdom",Akaal Channel (396p)
 https://echo-tv.mehmetbahar196842.workers.dev/akaal-channel.m3u8
 #EXTINF:-1 tvg-id="AlHiwarTV.uk@SD" tvg-logo="https://i.imgur.com/UjOxwdd.png" group-title="United Kingdom",Al Hiwar TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/al-hiwar-tv.m3u8
@@ -219,6 +221,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/duck-dynasty.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dunya-news-uk.m3u8
 #EXTINF:-1 tvg-id="E4.uk@SD" tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="United Kingdom",E4 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/e4.m3u8
+#EXTINF:-1 tvg-id="EDGEsport.uk@SD" tvg-logo="https://i.imgur.com/bgQ6kz7.png" group-title="United Kingdom",EDGEsport
+https://echo-tv.mehmetbahar196842.workers.dev/edgesport.m3u8
 #EXTINF:-1 tvg-id="EnglishClubTV.uk@SD" tvg-logo="https://i.imgur.com/9FMvaRK.png" group-title="United Kingdom",English Club TV
 https://echo-tv.mehmetbahar196842.workers.dev/english-club-tv.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr@UK" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="United Kingdom",Eurosport 1 UK (720p)
@@ -287,7 +291,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv3-english.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/inside-crime.m3u8
 #EXTINF:-1 tvg-id="IranInternational.uk@SD" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="United Kingdom",Iran International (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/iran-international.m3u8
-#EXTINF:-1 tvg-id="IslamChannel.uk@SD" tvg-logo="https://i.imgur.com/bJdFH7x.png" group-title="United Kingdom",Islam Channel (576p) [Not 24/7]
+#EXTINF:-1 tvg-id="IslamChannel.uk@SD" tvg-logo="https://i.imgur.com/bJdFH7x.png" group-title="United Kingdom",Islam Channel (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/islam-channel.m3u8
 #EXTINF:-1 tvg-id="ITV1.uk@London" tvg-logo="https://i.imgur.com/xwPekCF.png" group-title="United Kingdom",ITV1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/itv1.m3u8
@@ -473,6 +477,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sensing-murder.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sky-arts.m3u8
 #EXTINF:-1 tvg-id="SkyMix.uk@SD" tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="United Kingdom",Sky Mix (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sky-mix.m3u8
+#EXTINF:-1 tvg-id="SkySportsMainEvent.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="United Kingdom",Sky Sports Main Event (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sports-main-event.m3u8
 #EXTINF:-1 tvg-id="SoReal.us@UK" tvg-logo="https://i.imgur.com/wZ2uj9d.png" group-title="United Kingdom",So... Real UK (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/so-real-uk.m3u8
 #EXTINF:-1 tvg-id="SparkTV.uk@SD" tvg-logo="https://i.imgur.com/svc98Kg.png" group-title="United Kingdom",Spark TV (United Kingdom) (1080p)
@@ -543,8 +549,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/undercover-boss-global.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/unsolved-mysteries-uk.m3u8
 #EXTINF:-1 tvg-id="UtsavBharat.uk@SD" tvg-logo="https://i.imgur.com/IQ2n0WY.png" group-title="United Kingdom",Utsav Bharat (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/utsav-bharat.m3u8
-#EXTINF:-1 tvg-id="UtsavPlus.uk@SD" tvg-logo="https://i.imgur.com/TERVtWT.png" group-title="United Kingdom",Utsav Plus (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/utsav-plus.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee@UK" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="United Kingdom",Vantage Music UK (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/vantage-music-uk.m3u8
 #EXTINF:-1 tvg-id="WaterBear.ch@SD" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png" group-title="United Kingdom",WaterBear (1080p)

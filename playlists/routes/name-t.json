@@ -81,6 +81,7 @@
  "tc-television": "http://186.33.57.100:8000/play/a2bd/index.m3u8",
  "tcm-10-hd": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
  "tcm-latin-america": "http://181.78.14.26:4000/play/a04d/index.m3u8",
+ "tcm-latin-america-brazil": "https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8",
  "tcm-latin-america-chile": "https://streaming.onnethn.com/TCM_HD/playlist.m3u8",
  "tcm-latin-america-south": "http://45.171.64.30:6060/play/a014/index.m3u8",
  "tcm-united-states": "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8",

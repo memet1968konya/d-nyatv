@@ -607,8 +607,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/cbs-ktvq.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kwtv-dt.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KZTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/KZTV_logo%2C_introduced_in_2021.svg/960px-KZTV_logo%2C_introduced_in_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="United States",CBS KZTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kztv.m3u8
-#EXTINF:-1 tvg-id="CBS.us@WANF" tvg-logo="https://i.imgur.com/1yYlLZg.png" group-title="United States",CBS WANF (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/cbs-wanf.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WCBITV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/WCBITVDT.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="United States",CBS WCBI-TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-wcbi-tv.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WDBJ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS WDBJ (1080p) [Geo-blocked]
@@ -1309,8 +1307,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/happy-days.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/happykids.m3u8
 #EXTINF:-1 tvg-id="HarmonyGospelMusicTV.us@SD" tvg-logo="https://i.imgur.com/iDiGBE3.png" group-title="United States",Harmony Gospel Music TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/harmony-gospel-music-tv.m3u8
-#EXTINF:-1 tvg-id="HarPalGeo.pk@SD" tvg-logo="https://i.imgur.com/NX3vvAX.png" group-title="United States",HarPal Geo (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/harpal-geo.m3u8
 #EXTINF:-1 tvg-id="HarvestUSA.in@SD" tvg-logo="" group-title="United States",Harvest USA (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/harvest-usa.m3u8
 #EXTINF:-1 tvg-id="HasbroLegends.us@SD" tvg-logo="https://i.imgur.com/JDM9rEV.png" group-title="United States",Hasbro Legends (1080p) [Geo-blocked]
@@ -2861,8 +2857,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/unidentified.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-central.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@KFTRDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas KFTR-DT (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-kftr-dt.m3u8
-#EXTINF:-1 tvg-id="UniMas.us@KUVNDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas KUVN-DT (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/unimas-kuvn-dt.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@Mountain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas Mountain (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-mountain.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" http-referrer="https://tv.univision.com" group-title="United States",UniMas West (1080p) [Geo-blocked]
@@ -2870,8 +2864,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/unimas-mountain.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-west.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@WFUTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/WFUT-DT_(2021).svg/960px-WFUT-DT_(2021).svg.png" group-title="United States",UniMas WFUT-DT (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-wfut-dt.m3u8
-#EXTINF:-1 tvg-id="UniMas.us@WXTVDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas WXTV-DT (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/unimas-wxtv-dt.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="United States",Universal Cinema (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/universal-cinema.m3u8
 #EXTINF:-1 tvg-id="UniversalComedy.us@SD" tvg-logo="https://i.imgur.com/avBL8pQ.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="United States",Universal Comedy (1080p)
@@ -2884,6 +2876,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/universal-crime.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/univision.m3u8
 #EXTINF:-1 tvg-id="Univision.us@KMEXDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="United States",Univision KMEX-DT (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/univision-kmex-dt.m3u8
+#EXTINF:-1 tvg-id="Univision.us@KUVNDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="United States",Univision KUVN-DT (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/univision-kuvn-dt.m3u8
 #EXTINF:-1 tvg-id="Univision.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="United States",Univision West (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/univision-west.m3u8
 #EXTINF:-1 tvg-id="Univision.us@WGBODT" tvg-logo="https://i.imgur.com/5RIEi99.png" http-referrer="http://tv.univision.com/player/channel/univision-chicago" group-title="United States",Univision WGBO-DT (2160p)
@@ -2891,6 +2885,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/univision-west.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/univision-wgbo-dt.m3u8
 #EXTINF:-1 tvg-id="Univision.us@WLTVDT" tvg-logo="https://i.imgur.com/Sr3EoK5.png" group-title="United States",Univision WLTV-DT (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/univision-wltv-dt.m3u8
+#EXTINF:-1 tvg-id="Univision.us@WXTVDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="United States",Univision WXTV-DT (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/univision-wxtv-dt.m3u8
 #EXTINF:-1 tvg-id="UnivisionTlnovelas.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Univision_tlnovelas_%282019%29.svg/960px-Univision_tlnovelas_%282019%29.svg.png" group-title="United States",Univision Tlnovelas (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/univision-tlnovelas.m3u8
 #EXTINF:-1 tvg-id="UnsolvedMysteries.us@US" tvg-logo="https://i.imgur.com/De3khrX.png" group-title="United States",Unsolved Mysteries (720p)
@@ -2961,6 +2957,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/w14dk-d-14-1.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/w14dk-d-14-2.m3u8
 #EXTINF:-1 tvg-id="WACX551.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/WACX_logo_2021.png/960px-WACX_logo_2021.png" group-title="United States",WACX 55.1 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/wacx-55-1.m3u8
+#EXTINF:-1 tvg-id="WANF461.us@HD" tvg-logo="" group-title="United States",WANF 46.1 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/wanf-46-1.m3u8
 #EXTINF:-1 tvg-id="WATCDT571.us@HD" tvg-logo="https://i.imgur.com/FhIRe7O.png" group-title="United States",WATC-DT 57.1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/watc-dt-57-1.m3u8
 #EXTINF:-1 tvg-id="WATCDT572.us@HD" tvg-logo="https://i.imgur.com/RAfuLul.png" group-title="United States",WATC-DT 57.2 (720p)

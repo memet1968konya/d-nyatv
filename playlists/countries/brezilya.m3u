@@ -510,6 +510,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/stz-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tastemade-brasil.m3u8
 #EXTINF:-1 tvg-id="TCM10HD.br@SD" tvg-logo="https://i.imgur.com/aMuMVvB.png" group-title="Brazil",TCM 10 HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tcm-10-hd.m3u8
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Brazil",TCM Latin America Brazil (1306p)
+https://echo-tv.mehmetbahar196842.workers.dev/tcm-latin-america-brazil.m3u8
 #EXTINF:-1 tvg-id="TELE6.bo@SD" tvg-logo="https://i.imgur.com/p7tt72X.png" group-title="Brazil",TELE 6 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tele-6.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-logo="https://i.imgur.com/BHYWG0h.png" group-title="Brazil",Telecine Action (1080p)

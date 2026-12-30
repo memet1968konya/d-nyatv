@@ -13,7 +13,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/anshun-comprehensive-news-channel.
 https://echo-tv.mehmetbahar196842.workers.dev/baicheng-tv.m3u8
 #EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@SD" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="China",Beijing Satellite TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/beijing-satellite-tv.m3u8
-#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="China",Beijing Satellite TV HD (1080p)
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="China",Beijing Satellite TV HD (2160p)
 https://echo-tv.mehmetbahar196842.workers.dev/beijing-satellite-tv-hd.m3u8
 #EXTINF:-1 tvg-id="BingtuanSatelliteTV.cn@SD" tvg-logo="https://i.imgur.com/Y4qxDqz.png" group-title="China",Bingtuan Satellite TV (540p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/bingtuan-satellite-tv.m3u8

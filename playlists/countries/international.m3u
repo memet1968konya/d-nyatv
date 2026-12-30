@@ -29,6 +29,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/a-e-latin-america.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/aaj-tak.m3u8
 #EXTINF:-1 tvg-id="AasthaInternational.in@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png" group-title="International",Aastha International (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/aastha-international.m3u8
+#EXTINF:-1 tvg-id="ABCAustralia.au@SD" tvg-logo="https://i.imgur.com/qQ33TVM.png" group-title="International",ABC Australia
+https://echo-tv.mehmetbahar196842.workers.dev/abc-australia.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="International",ABC News Live (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-news-live.m3u8
 #EXTINF:-1 tvg-id="AbejalesTV.ve@HD" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800" group-title="International",AbejalesTV (720p)
@@ -911,8 +913,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/gusto-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/haha-tv.m3u8
 #EXTINF:-1 tvg-id="HamdardTV.ca@SD" tvg-logo="https://i.ibb.co/JcD2xck/logo-hamda.png" group-title="International",Hamdard TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/hamdard-tv.m3u8
-#EXTINF:-1 tvg-id="HarPalGeo.pk@SD" tvg-logo="https://i.imgur.com/NX3vvAX.png" group-title="International",HarPal Geo (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/harpal-geo.m3u8
 #EXTINF:-1 tvg-id="HarvestUSA.in@SD" tvg-logo="" group-title="International",Harvest USA (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/harvest-usa.m3u8
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-logo="https://i.imgur.com/JiWBsLQ.png" group-title="International",HBO 2 Central Europe HD (1080p) [Geo-blocked]
@@ -925,7 +925,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/hbo-2-latin-america-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hbo-3-central-europe-hd.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="International",HBO Asia HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/hbo-asia-hd.m3u8
-#EXTINF:-1 tvg-id="HBOAsia.sg@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="International",HBO Asia SD (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="HBOAsia.sg@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="International",HBO Asia SD
 https://echo-tv.mehmetbahar196842.workers.dev/hbo-asia-sd.m3u8
 #EXTINF:-1 tvg-id="HBOCentralEurope.hu@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="International",HBO Central Europe HD (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/hbo-central-europe-hd.m3u8
@@ -1641,6 +1641,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/pmc.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pmc-royale.m3u8
 #EXTINF:-1 tvg-id="ProbashiTVNews.ca@SD" tvg-logo="https://i.imgur.com/7oTsfQ4.png" group-title="International",Probashi TV News (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/probashi-tv-news.m3u8
+#EXTINF:-1 tvg-id="PTVWorld.pk@SD" tvg-logo="https://i.imgur.com/eeDFRgN.png" group-title="International",PTV World (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/ptv-world.m3u8
 #EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca@SD" tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="International",Qello Concerts by Stingray (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/qello-concerts-by-stingray.m3u8
 #EXTINF:-1 tvg-id="QudsunaTV.ps@HD" tvg-logo="https://i.imgur.com/rzRs0ed.png" group-title="International",Qudsuna TV (1080i)
@@ -1792,6 +1794,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sky-news-arabia-sd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sky-news-arabia-vertical.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae@SD" tvg-logo="https://i.imgur.com/FjtzQQs.png" group-title="International",Sky News Arabia Vertical SD (1280p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/sky-news-arabia-vertical-sd.m3u8
+#EXTINF:-1 tvg-id="SkySportsMainEvent.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="International",Sky Sports Main Event (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sports-main-event.m3u8
 #EXTINF:-1 tvg-id="SlagerMuzika.cz@SD" tvg-logo="https://i.imgur.com/hKdXwrW.png" group-title="International",Slager Muzika
 https://echo-tv.mehmetbahar196842.workers.dev/slager-muzika.m3u8
 #EXTINF:-1 tvg-id="SlagerOriginal.cz@SD" tvg-logo="https://i.imgur.com/0YjeWcq.png" group-title="International",Slager Original

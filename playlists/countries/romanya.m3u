@@ -78,9 +78,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/beauty-on.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bihor-tv.m3u8
 #EXTINF:-1 tvg-id="BollywoodClassic.ro@Romania" tvg-logo="https://i.imgur.com/ugPo6ca.png" group-title="Romania",Bollywood Classic Romania (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/bollywood-classic-romania.m3u8
-#EXTINF:-1 tvg-id="BoomTV.ro@HD" tvg-logo="https://live.radioboom.ro/live-tv/poster.jpg" http-referrer="https://tvboom.ro/" group-title="Romania",Boom TV (1080p)
-#EXTVLCOPT:http-referrer=https://tvboom.ro/
-https://echo-tv.mehmetbahar196842.workers.dev/boom-tv.m3u8
 #EXTINF:-1 tvg-id="BucovinaTV.ro@SD" tvg-logo="https://i.imgur.com/6klhXxp.png" group-title="Romania",Bucovina TV (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/bucovina-tv.m3u8
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Romania" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="Romania",Cartoonito CEE Romania (576i)
@@ -327,8 +324,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/prima-sport-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/prima-sport-3.m3u8
 #EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="Romania",Prima Sport 4 (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/prima-sport-4.m3u8
-#EXTINF:-1 tvg-id="PrimaTV.ro@SD" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="Romania",Prima TV (Romania)
-https://echo-tv.mehmetbahar196842.workers.dev/prima-tv-romania.m3u8
 #EXTINF:-1 tvg-id="ProArena.ro@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/PRO_Arena_Logo_%282022-present%29.svg/960px-PRO_Arena_Logo_%282022-present%29.svg.png" group-title="Romania",Pro Arena HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pro-arena-hd.m3u8
 #EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="Romania",Pro Cinema (576i)

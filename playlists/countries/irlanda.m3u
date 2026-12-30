@@ -95,6 +95,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-sitcoms-gb.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-space-germany-gb.m3u8
 #EXTINF:-1 tvg-id="PlutoTVToughJobs.de@GB" tvg-logo="https://images.pluto.tv/channels/600acaff5f2d6e000745effb/colorLogoPNG.png" group-title="Ireland",Pluto TV Tough Jobs
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-tough-jobs.m3u8
+#EXTINF:-1 tvg-id="PremierSports1.ie@SD" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Ireland",Premier Sports 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/premier-sports-1.m3u8
 #EXTINF:-1 tvg-id="RTEjr.ie@SD" tvg-logo="https://i.imgur.com/E3jxqu9.png" http-referrer="https://www.rte.ie/" http-user-agent="Win64" group-title="Ireland",RTEjr [Not 24/7]
 #EXTVLCOPT:http-referrer=https://www.rte.ie/
 #EXTVLCOPT:http-user-agent=Win64
@@ -105,6 +107,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sabrina-the-teenage-witch.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sky-arts.m3u8
 #EXTINF:-1 tvg-id="SkyNews.ie@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" group-title="Ireland",Sky News
 https://echo-tv.mehmetbahar196842.workers.dev/sky-news.m3u8
+#EXTINF:-1 tvg-id="SkySportsMainEvent.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="Ireland",Sky Sports Main Event (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-sports-main-event.m3u8
 #EXTINF:-1 tvg-id="TG4.ie@SD" tvg-logo="https://i.imgur.com/XiAKb4E.png" group-title="Ireland",TG4 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tg4.m3u8
 #EXTINF:-1 tvg-id="Trailers.es@UK" tvg-logo="https://i.imgur.com/RwZ1hCN.png" group-title="Ireland",Trailers UK (1080p)

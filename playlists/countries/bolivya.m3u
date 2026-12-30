@@ -27,8 +27,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/bolivia-punto-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bolivia-tv.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo@LaPaz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png" group-title="Bolivia",Bolivision (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bolivision.m3u8
-#EXTINF:-1 tvg-id="Bolivision.bo@SantaCruz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png" group-title="Bolivia",Bolivision Santa Cruz (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/bolivision-santa-cruz.m3u8
 #EXTINF:-1 tvg-id="CadenaA.bo@LaPaz" tvg-logo="https://i.imgur.com/BxQPPAA.png" group-title="Bolivia",Cadena A (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/cadena-a.m3u8
 #EXTINF:-1 tvg-id="Canal14ValleAltoTelevision.bo@SD" tvg-logo="https://i.imgur.com/I1eVjLs.jpeg" group-title="Bolivia",Canal 14 Valle Alto Television (720p)

@@ -142,7 +142,6 @@
  "mas23-tv": "https://movil.ejeserver.com/live/mas23tv.m3u8",
  "masala-tv": "https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8",
  "mashariki-tv": "https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8",
- "mashriq-tv": "https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8",
  "masmusica-fm": "https://movil.ejeserver.com/live/masmusica.m3u8",
  "master-chefs-academy-tv": "https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8",
  "master-s-tv": "https://mn-nl.mncdn.com/commectv_live/masterstv/index.m3u8",
@@ -155,6 +154,7 @@
  "match-arena": "http://31.148.48.15/Match_Arena_HD/index.m3u8",
  "match-boets": "http://31.148.48.15/Match_Boec/index.m3u8",
  "match-igra": "http://31.148.48.15/Match_Igra_HD/index.m3u8",
+ "match-music": "https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8",
  "match-premier": "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8",
  "match-strana": "http://31.148.48.15/Match_Strana/index.m3u8",
  "match-ultra": "http://45.132.87.69:8080/match/index.m3u8",
@@ -699,5 +699,6 @@
  "mytime-movie-network-mexico": "https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8",
  "mytime-movie-network-spain": "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8",
  "mytime-movie-network-united-kingdom": "https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8",
+ "myx": "https://tinyurl.com/MYXTVPH",
  "myzen-tv": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8"
 }
