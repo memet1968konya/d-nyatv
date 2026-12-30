@@ -9,6 +9,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/24-7-canal-de-noticias.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/a24.m3u8
 #EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-logo="https://i.imgur.com/l4TSfDr.png" group-title="Argentina",ABTV Bariloche
 https://echo-tv.mehmetbahar196842.workers.dev/abtv-bariloche.m3u8
+#EXTINF:-1 tvg-id="AdultSwimLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="Argentina",Adult Swim Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/adult-swim-latin-america.m3u8
 #EXTINF:-1 tvg-id="AiredeSantaFe.ar@SD" tvg-logo="https://files.catbox.moe/9tm8wx.png" group-title="Argentina",Aire de Santa Fe (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/aire-de-santa-fe.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar@SD" tvg-logo="https://tv.alterna.ar/alternatv.png" group-title="Argentina",AlternaTV (720p) [Not 24/7]

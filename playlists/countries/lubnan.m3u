@@ -23,7 +23,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/charity-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/future-tv.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Lebanon",Imam Hussein TV2 Arabic (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
-#EXTINF:-1 tvg-id="LanaTV.lb@SD" tvg-logo="https://i.imgur.com/xPoycVY.png" group-title="Lebanon",Lana TV (576p)
+#EXTINF:-1 tvg-id="LanaTV.lb@SD" tvg-logo="https://i.imgur.com/xPoycVY.png" group-title="Lebanon",Lana TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/lana-tv.m3u8
 #EXTINF:-1 tvg-id="mfm.lb@HD" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg" group-title="Lebanon",mfm (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mfm.m3u8
@@ -31,6 +31,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/mfm.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-lebanon.m3u8
 #EXTINF:-1 tvg-id="NabaaTV.lb@SD" tvg-logo="https://i.imgur.com/p8eRgSs.png" group-title="Lebanon",Nabaa TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/nabaa-tv.m3u8
+#EXTINF:-1 tvg-id="NBN.lb@SD" tvg-logo="https://i.imgur.com/EefFcIk.png" group-title="Lebanon",NBN (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/nbn.m3u8
 #EXTINF:-1 tvg-id="NourAlKoddass.lb@SD" tvg-logo="https://i.imgur.com/dF4Mvts.png" group-title="Lebanon",Nour Al Koddass (406p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/nour-al-koddass.m3u8
 #EXTINF:-1 tvg-id="NourAlSharq.lb@SD" tvg-logo="https://i.imgur.com/EEy2dUr.png" group-title="Lebanon",Nour Al Sharq (576p)

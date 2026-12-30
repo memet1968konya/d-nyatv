@@ -51,6 +51,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/acapulco-shore.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/adrenalina-pura-tv.m3u8
 #EXTINF:-1 tvg-id="AdriaMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/QoDpnKg.png" group-title="International",Adria Music Television
 https://echo-tv.mehmetbahar196842.workers.dev/adria-music-television.m3u8
+#EXTINF:-1 tvg-id="AdultSwimLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="International",Adult Swim Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/adult-swim-latin-america.m3u8
 #EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="International",Adventure Earth (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/adventure-earth.m3u8
 #EXTINF:-1 tvg-id="AfghanNobelMovies.ca@SD" tvg-logo="https://i.ibb.co/zfdbVSm/logo-1.png" group-title="International",Afghan Nobel Movies (720p)
@@ -277,6 +279,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/axn-white-united-states.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ayaz-tv.m3u8
 #EXTINF:-1 tvg-id="AzCinema.mx@SD" tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="International",Az Cinema (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/az-cinema.m3u8
+#EXTINF:-1 tvg-id="AzClic.mx@SD" tvg-logo="https://i.imgur.com/ClqIQ4M.png" group-title="International",Az Clic (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/az-clic.m3u8
 #EXTINF:-1 tvg-id="AzCorazon.mx@SD" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="International",Az Corazon (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/az-corazon.m3u8
 #EXTINF:-1 tvg-id="AzMundo.mx@SD" tvg-logo="https://i.imgur.com/a7Ejid0.png" group-title="International",Az Mundo (1080p)
@@ -550,6 +554,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/deshi-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dg-radio.m3u8
 #EXTINF:-1 tvg-id="DGTV.au@HD" tvg-logo="https://dg.church/tile-dgtv.jpg" group-title="International",DG:TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dg-tv.m3u8
+#EXTINF:-1 tvg-id="DHE.co@SD" tvg-logo="https://i.imgur.com/nsttoEa.png" group-title="International",DHE (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/dhe.m3u8
 #EXTINF:-1 tvg-id="DiasporaTV.pe@SD" tvg-logo="https://i.imgur.com/lppmyxD.png" group-title="International",Diaspora TV
 https://echo-tv.mehmetbahar196842.workers.dev/diaspora-tv.m3u8
 #EXTINF:-1 tvg-id="DieNeueZeitTV.ch@SD" tvg-logo="https://i.imgur.com/K3lvrog.png" group-title="International",Die Neue Zeit TV (576p)
@@ -1038,6 +1044,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/itvn-europe.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ivc-panregional.m3u8
 #EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="International",JimJam Europe (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/jimjam-europe.m3u8
+#EXTINF:-1 tvg-id="JimJamMEA.uk@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="International",JimJam MEA
+https://echo-tv.mehmetbahar196842.workers.dev/jimjam-mea.m3u8
 #EXTINF:-1 tvg-id="JudgeJudy.de@GB" tvg-logo="https://images.pluto.tv/channels/622f498d119b4c000719c0b7/colorLogoPNG.png" group-title="International",Judge Judy (Germany)
 https://echo-tv.mehmetbahar196842.workers.dev/judge-judy-germany.m3u8
 #EXTINF:-1 tvg-id="JuiceTV.nz@SD" tvg-logo="https://i.imgur.com/WaaaW0w.png" group-title="International",Juice TV (1080p)
@@ -1854,6 +1862,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sport-kyrgyzstan.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-international.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="International",Star Channel Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@CentralAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="International",Star Channel Latin America Central America
+https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-central-america.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="International",Star Channel Latin America South
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-south.m3u8
 #EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="International",Star Jalsha HD (720p)

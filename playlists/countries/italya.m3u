@@ -375,7 +375,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-viaggi.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-it.m3u8
 #EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" group-title="Italy",Prima Free (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/prima-free.m3u8
-#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-logo="https://i.imgur.com/HE9c8Sk.png" group-title="Italy",Prima TV (720p)
+#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-logo="https://i.imgur.com/HE9c8Sk.png" group-title="Italy",Prima TV (Italy) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/prima-tv-italy.m3u8
 #EXTINF:-1 tvg-id="PrimAntennaTV.it@SD" tvg-logo="https://i.imgur.com/4Bx2321.png" group-title="Italy",PrimAntenna TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/primantenna-tv.m3u8

@@ -262,6 +262,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/naruto-brazil.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/naturetime-br.m3u8
 #EXTINF:-1 tvg-id="NCIS.us@BR" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" group-title="Brazil",NCIS
 https://echo-tv.mehmetbahar196842.workers.dev/ncis.m3u8
+#EXTINF:-1 tvg-id="NERYTV.br@SD" tvg-logo="https://nerytv.pages.dev/logo.png" group-title="Brazil",NERY TV (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/nery-tv.m3u8
 #EXTINF:-1 tvg-id="NickJrClub.us@BR" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png" group-title="Brazil",Nick Jr. Club (United States) BR (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-club-united-states-br.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.br@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Brazil",Nickelodeon (Brazil) (480p)

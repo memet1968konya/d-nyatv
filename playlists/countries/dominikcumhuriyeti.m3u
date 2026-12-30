@@ -347,6 +347,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/siembra-tv-dominican-republic.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/simavision-canal-18.m3u8
 #EXTINF:-1 tvg-id="SiTV.do@SD" tvg-logo="https://i.imgur.com/f8bDccF.png" group-title="Dominican Republic",SiTV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/sitv.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@CentralAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Dominican Republic",Star Channel Latin America Central America
+https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-central-america.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Dominican Republic",Studio Universal Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/studio-universal-latin-america.m3u8
 #EXTINF:-1 tvg-id="Super7FM.do@SD" tvg-logo="https://i.imgur.com/TJEqwZo.png" group-title="Dominican Republic",Super7FM

@@ -97,6 +97,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-space-germany-gb.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-tough-jobs.m3u8
 #EXTINF:-1 tvg-id="PremierSports1.ie@SD" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Ireland",Premier Sports 1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/premier-sports-1.m3u8
+#EXTINF:-1 tvg-id="RTENews.ie@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/78/Updated_RT%C3%89_News_and_Current_Affairs_Logo.png/960px-Updated_RT%C3%89_News_and_Current_Affairs_Logo.png" http-referrer="live.rte.ie" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Ireland",RTE News (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=live.rte.ie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/rte-news.m3u8
 #EXTINF:-1 tvg-id="RTEjr.ie@SD" tvg-logo="https://i.imgur.com/E3jxqu9.png" http-referrer="https://www.rte.ie/" http-user-agent="Win64" group-title="Ireland",RTEjr [Not 24/7]
 #EXTVLCOPT:http-referrer=https://www.rte.ie/
 #EXTVLCOPT:http-user-agent=Win64
@@ -111,6 +115,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/sky-news.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sky-sports-main-event.m3u8
 #EXTINF:-1 tvg-id="TG4.ie@SD" tvg-logo="https://i.imgur.com/XiAKb4E.png" group-title="Ireland",TG4 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tg4.m3u8
+#EXTINF:-1 tvg-id="TG4.ie@HD" tvg-logo="https://i.imgur.com/XiAKb4E.png" http-referrer="fastly.live.brightcove.com" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="Ireland",TG4 HD (720p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=fastly.live.brightcove.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://echo-tv.mehmetbahar196842.workers.dev/tg4-hd.m3u8
 #EXTINF:-1 tvg-id="Trailers.es@UK" tvg-logo="https://i.imgur.com/RwZ1hCN.png" group-title="Ireland",Trailers UK (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/trailers-uk.m3u8
 #EXTINF:-1 tvg-id="TrueCrime.uk@SD" tvg-logo="https://i.imgur.com/LK2NFst.png" group-title="Ireland",True Crime (1080p)

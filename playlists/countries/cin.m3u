@@ -99,6 +99,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cetv-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cetv-3.m3u8
 #EXTINF:-1 tvg-id="ChangshaNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" group-title="China",Changsha News Channel
 https://echo-tv.mehmetbahar196842.workers.dev/changsha-news-channel.m3u8
+#EXTINF:-1 tvg-id="ChaozhouComprehensiveChannel.cn@SD" tvg-logo="https://i.imgur.com/S7GlCi4.png" group-title="China",Chaozhou Comprehensive Channel
+https://echo-tv.mehmetbahar196842.workers.dev/chaozhou-comprehensive-channel.m3u8
 #EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="China",Chaozhou Public Channel
 https://echo-tv.mehmetbahar196842.workers.dev/chaozhou-public-channel.m3u8
 #EXTINF:-1 tvg-id="CHCAction.cn@SD" tvg-logo="https://i.imgur.com/AuiVcyh.png" group-title="China",CHC Action (1080p)
@@ -137,6 +139,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/fujian-children-s-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/fujian-comprehensive-channel.m3u8
 #EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="China",Fujian Straits TV
 https://echo-tv.mehmetbahar196842.workers.dev/fujian-straits-tv.m3u8
+#EXTINF:-1 tvg-id="GlobalTravelChannel.cn@SD" tvg-logo="https://i.imgur.com/7qpMDZx.png" group-title="China",Global Travel Channel
+https://echo-tv.mehmetbahar196842.workers.dev/global-travel-channel.m3u8
 #EXTINF:-1 tvg-id="GoldenEagleCartoon.cn@SD" tvg-logo="https://i.imgur.com/xfVHrKQ.png" group-title="China",Golden Eagle Cartoon (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/golden-eagle-cartoon.m3u8
 #EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="China",Guangdong Satellite TV [Not 24/7]

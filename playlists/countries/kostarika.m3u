@@ -41,10 +41,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/cristo-vision-canal-31.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/enlace.m3u8
 #EXTINF:-1 tvg-id="EnlaceJuvenil.cr@SD" tvg-logo="https://i.imgur.com/GfpPQ5D.png" group-title="Costa Rica",Enlace Juvenil (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/enlace-juvenil.m3u8
+#EXTINF:-1 tvg-id="ExtraTV42.cr@SD" tvg-logo="https://i.imgur.com/jjTodXj.png" group-title="Costa Rica",Extra TV 42 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/extra-tv-42.m3u8
 #EXTINF:-1 tvg-id="ExtremaKidsTV.cr@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" group-title="Costa Rica",Extrema Kids TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/extrema-kids-tv.m3u8
 #EXTINF:-1 tvg-id="ExtremaTV.cr@SD" tvg-logo="https://i.imgur.com/E9AuhOU.png" group-title="Costa Rica",Extrema TV (Costa Rica) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/extrema-tv-costa-rica.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@Costa" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Costa Rica",FOX Central (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/fox-central-2.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="Costa Rica",FUTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/futv.m3u8
 #EXTINF:-1 tvg-id="GAMTVcr.cr@SD" tvg-logo="https://i.ibb.co/xFCS7wM/GAMTVCR.png" group-title="Costa Rica",GAMTV.cr (720p)
@@ -92,8 +96,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/san-vito-television.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sarapiqui-tv.m3u8
 #EXTINF:-1 tvg-id="SOYPlanchaTV.cr@SD" tvg-logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg" group-title="Costa Rica",SOY Plancha TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/soy-plancha-tv.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@CentralAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Costa Rica",Star Channel Latin America Central America
+https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-central-america.m3u8
 #EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-logo="https://i.imgur.com/KYtJp8F.png" group-title="Costa Rica",Super Cable
 https://echo-tv.mehmetbahar196842.workers.dev/super-cable.m3u8
+#EXTINF:-1 tvg-id="TDMas2.cr@SD" tvg-logo="https://i.imgur.com/zIYrbeX.png" group-title="Costa Rica",TD Mas 2
+https://echo-tv.mehmetbahar196842.workers.dev/td-mas-2.m3u8
 #EXTINF:-1 tvg-id="TDtv.cr@SD" tvg-logo="https://i.imgur.com/OFSOvpd.jpg" group-title="Costa Rica",TDtv (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tdtv.m3u8
 #EXTINF:-1 tvg-id="TeleUno.cr@SD" tvg-logo="https://i.imgur.com/eRwYxc2.png" group-title="Costa Rica",Tele Uno (720p) [Not 24/7]
@@ -107,8 +115,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/telemas.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/telered-television.m3u8
 #EXTINF:-1 tvg-id="TeleSURCostaRica.cr@SD" tvg-logo="https://i.imgur.com/KUpgeOf.png" group-title="Costa Rica",TeleSUR Costa Rica (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/telesur-costa-rica.m3u8
+#EXTINF:-1 tvg-id="Teletica7.cr@SD" tvg-logo="https://i.imgur.com/ctnvE3c.png" group-title="Costa Rica",Teletica 7
+https://echo-tv.mehmetbahar196842.workers.dev/teletica-7.m3u8
 #EXTINF:-1 tvg-id="TicaVision.cr@SD" tvg-logo="https://i.imgur.com/mev90pC.jpg" group-title="Costa Rica",TicaVision (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ticavision.m3u8
+#EXTINF:-1 tvg-id="TreceCostaRicaTelevision.cr@SD" tvg-logo="https://i.imgur.com/bgkNkLj.png" group-title="Costa Rica",Trece Costa Rica Television (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/trece-costa-rica-television.m3u8
 #EXTINF:-1 tvg-id="Trivision36.cr@SD" tvg-logo="https://i.imgur.com/aadWnIx.jpg" http-referrer="https://player.instantvideocloud.net/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Costa Rica",Trivision 36 (720p)
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160

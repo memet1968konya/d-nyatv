@@ -50,7 +50,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/germany-shore.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hitradio-o3.m3u8
 #EXTINF:-1 tvg-id="K19.at@SD" tvg-logo="https://i.imgur.com/l4atkvs.png" group-title="Austria",K19
 https://echo-tv.mehmetbahar196842.workers.dev/k19.m3u8
-#EXTINF:-1 tvg-id="KTV.at@SD" tvg-logo="https://i.imgur.com/RYbR4Sf.png" group-title="Austria",K-TV (720p)
+#EXTINF:-1 tvg-id="KTV.at@SD" tvg-logo="https://i.imgur.com/RYbR4Sf.png" group-title="Austria",K-TV (Austria) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/k-tv.m3u8
 #EXTINF:-1 tvg-id="KITTV.at@SD" tvg-logo="https://i.imgur.com/5rDo1Za.png" group-title="Austria",KIT-TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/kit-tv.m3u8

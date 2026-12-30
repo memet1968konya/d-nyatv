@@ -7,6 +7,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/5dias-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/a24-paraguay.m3u8
 #EXTINF:-1 tvg-id="ABCTVParaguay.py@SD" tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="Paraguay",ABC-TV Paraguay
 https://echo-tv.mehmetbahar196842.workers.dev/abc-tv-paraguay.m3u8
+#EXTINF:-1 tvg-id="AdultSwimLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="Paraguay",Adult Swim Latin America (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/adult-swim-latin-america.m3u8
 #EXTINF:-1 tvg-id="AGRFMTV.py@SD" tvg-logo="https://i.imgur.com/tg6EjTU.png" group-title="Paraguay",AGR FM TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/agr-fm-tv.m3u8
 #EXTINF:-1 tvg-id="AlcanceFMPLAYTV.py@SD" tvg-logo="https://i.imgur.com/ymcWecA.png" group-title="Paraguay",Alcance FM PLAY TV

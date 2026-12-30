@@ -119,6 +119,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/rsv-honduras.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/san-ignacio-tv.m3u8
 #EXTINF:-1 tvg-id="SercanoTV.hn@SD" tvg-logo="https://pbs.twimg.com/profile_images/972873782972076032/6cacahDX_400x400.jpg" group-title="Honduras",Sercano TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/sercano-tv.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@CentralAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Honduras",Star Channel Latin America Central America
+https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-central-america.m3u8
 #EXTINF:-1 tvg-id="STVETelebasica.hn@SD" tvg-logo="https://i.imgur.com/nUsq67m.png" group-title="Honduras",STVE Telebasica (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/stve-telebasica.m3u8
 #EXTINF:-1 tvg-id="SulaTV.hn@SD" tvg-logo="https://i.imgur.com/v90r5jS.png" http-referrer="https://multicablemas.com/" group-title="Honduras",Sula TV (1080p)

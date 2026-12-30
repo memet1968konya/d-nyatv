@@ -29,6 +29,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/now-baogu-movies.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/now-baogu-superstars.m3u8
 #EXTINF:-1 tvg-id="nowChineseDramaChannel.hk@SD" tvg-logo="https://i.imgur.com/yNPdhWu.png" group-title="Hong Kong",now Chinese Drama Channel
 https://echo-tv.mehmetbahar196842.workers.dev/now-chinese-drama-channel.m3u8
+#EXTINF:-1 tvg-id="Pearl.hk@SD" tvg-logo="https://i.imgur.com/UPdcMkW.png" group-title="Hong Kong",Pearl
+https://echo-tv.mehmetbahar196842.workers.dev/pearl.m3u8
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="Hong Kong",Pet Club TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pet-club-tv.m3u8
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk@SD" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Phoenix1.png" group-title="Hong Kong",Phoenix Chinese Channel (720p)

@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Canal4.ni@SD" tvg-logo="https://i.imgur.com/nhgtZdt.png" group-title="Nicaragua",Canal 4 (Nicaragua)
+https://echo-tv.mehmetbahar196842.workers.dev/canal-4-nicaragua.m3u8
 #EXTINF:-1 tvg-id="Canal6.ni@SD" tvg-logo="https://i.imgur.com/6BWAZdq.png" group-title="Nicaragua",Canal 6 (Nicaragua) (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/canal-6-nicaragua.m3u8
 #EXTINF:-1 tvg-id="Canal7Boaco.ni@SD" tvg-logo="https://i.imgur.com/chXNX9k.jpeg" group-title="Nicaragua",Canal 7 Boaco (1080p) [Not 24/7]
@@ -25,6 +27,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/mtv-chontales.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/olam-metro-tv.m3u8
 #EXTINF:-1 tvg-id="RadioVisiondeDiosStereo.ni@SD" tvg-logo="https://i.imgur.com/ckY8DRW.jpg" group-title="Nicaragua",Radio Vision de Dios Stereo (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/radio-vision-de-dios-stereo.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@CentralAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Nicaragua",Star Channel Latin America Central America
+https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-central-america.m3u8
 #EXTINF:-1 tvg-id="TN8.ni@SD" tvg-logo="https://i.imgur.com/m0Zdxiz.png" group-title="Nicaragua",TN8 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tn8.m3u8
 #EXTINF:-1 tvg-id="TV45.ni@SD" tvg-logo="https://i.imgur.com/sI0msrn.png" group-title="Nicaragua",TV 45 (720p) [Not 24/7]
