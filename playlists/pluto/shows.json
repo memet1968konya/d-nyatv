@@ -531,13 +531,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Cook out - draußen auf´kocht!",
@@ -691,13 +691,13 @@
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
  },
  {
   "name": "Die Alpen von oben",
-  "url": "https://pluto.tv/gsa/shows/die-alpen-von-oben/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62a309e865c30400136933f8/poster_1767643202509.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/the-majestic-alps-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b0f6a8fdd8620013369bdb/poster.jpg?format=webp"
  },
  {
   "name": "Die Australien-Saga",
@@ -908,6 +908,11 @@
   "name": "Fariña - Cocaine Coast",
   "url": "https://pluto.tv/gsa/shows/farina/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/68ee45180a7c328ed51d56ed/poster_1760445816525.jpg?format=webp"
+ },
+ {
+  "name": "Farscape - Verschollen im All",
+  "url": "https://pluto.tv/gsa/shows/farscape-ptv7/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b34e9d095f12c4d51b55028/poster_1798629890144.jpg?format=webp"
  },
  {
   "name": "Fast Lap",
@@ -1140,11 +1145,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf85e67a5624e68d6c7063/standard2_3_1793033702956.jpg?format=webp"
  },
  {
-  "name": "Julia – Wege zum Glück",
-  "url": "https://pluto.tv/gsa/shows/julia-wege-zum-gluck/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a211190a87694f9962c6b90/poster_1780553161764.jpg?format=webp"
- },
- {
   "name": "Karagül – Black Rose",
   "url": "https://pluto.tv/gsa/shows/karagul/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a5e03e8099657513d3fc2fc/poster_1784620801948.jpg?format=webp"
@@ -1163,11 +1163,6 @@
   "name": "Kickin' It",
   "url": "https://pluto.tv/gsa/shows/kickin-it-ptv4/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65a6714f53180b00130f4259/poster.jpg?format=webp"
- },
- {
-  "name": "Killer on the Line",
-  "url": "https://pluto.tv/gsa/shows/999-killer-on-the-line-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/655735682f9f5b0013c1b88b/poster_1767655802941.jpg?format=webp"
  },
  {
   "name": "Kinabatangan – Der Amazonas des Ostens",
@@ -1340,9 +1335,9 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa8c37516100013eb0f17/poster_1767386882976.jpg?format=webp"
  },
  {
-  "name": "MTV Cribs",
-  "url": "https://pluto.tv/gsa/shows/mtv-cribs-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5de7cfbfd69c46b0f6a6a2bb/standard2_3_1790722442409.jpg?format=webp"
+  "name": "Mutant X",
+  "url": "https://pluto.tv/gsa/shows/mutant-x-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60eeecb56525fb00134118fc/poster_1767404286847.jpg?format=webp"
  },
  {
   "name": "My Hero Academia",
@@ -1590,11 +1585,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6970e22351ef20e55565c17b/standard2_3_1773855765118.jpg?format=webp"
  },
  {
-  "name": "Star Trek: Short Treks",
-  "url": "https://pluto.tv/gsa/shows/star-trek-short-treks-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65ae3556debc810013c6aa8a/standard2_3_1790722443794.jpg?format=webp"
- },
- {
   "name": "Star Trek: The Next Generation",
   "url": "https://pluto.tv/gsa/shows/star-trek-the-next-generation-ptv5/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/697a0850cd24a9501e1b3b61/standard2_3_1785359161578.jpg?format=webp"
@@ -1765,6 +1755,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2a5b0024194aa6a570d640/poster_1797937969711.jpg?format=webp"
  },
  {
+  "name": "Tiere vor der Kamera",
+  "url": "https://pluto.tv/gsa/shows/tiere-vor-der-kamera-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6245a640a1dc45001336499b/poster_1767642466835.jpg?format=webp"
+ },
+ {
   "name": "Tiere, die Geschichte schrieben",
   "url": "https://pluto.tv/gsa/shows/animals-that-changed-history-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/615ef05b59682f001a6753b3/poster_1767636362466.jpg?format=webp"
@@ -1783,6 +1778,11 @@
   "name": "Tops Tops Tops - der Darts-Podcast",
   "url": "https://pluto.tv/gsa/shows/tops-tops-tops-der-darts-podcast/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6811ec349f0436e1abb90f72/poster_1746005045210.jpg?format=webp"
+ },
+ {
+  "name": "Tops Tops Tops - Specials",
+  "url": "https://pluto.tv/gsa/shows/tops-tops-tops-specials/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/688a1b6c035d6ef9c3bcebc3/poster_1753881562812.jpg?format=webp"
  },
  {
   "name": "Total Wipeout UK",
@@ -1813,11 +1813,6 @@
   "name": "Täterjagd",
   "url": "https://pluto.tv/gsa/shows/indices-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6435586c8cd0fd001a29571a/standard2_3_1784886481278.jpg?format=webp"
- },
- {
-  "name": "Unentdeckt – Mörder unter uns",
-  "url": "https://pluto.tv/gsa/shows/killer-in-plain-sight-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65095230c564500013aa4798/poster.jpg?format=webp"
  },
  {
   "name": "Unheimliche Begegnungen",
@@ -1913,6 +1908,11 @@
   "name": "Wüsten im Vormarsch",
   "url": "https://pluto.tv/gsa/shows/wusten-im-vormarsch-1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b51bfdf5bffd6cc0d6a4a13/poster.jpg?format=webp"
+ },
+ {
+  "name": "Yo! MTV Raps Classic DE",
+  "url": "https://pluto.tv/gsa/shows/yo-mtv-raps-classic-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b53b53a165990013d987c2/standard2_3_1785862802015.jpg?format=webp"
  },
  {
   "name": "Yu-Gi-Oh!",
