@@ -489,5 +489,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/walker-texas-ranger.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/y-a-que-la-verite-qui-compte.m3u8
 #EXTINF:-1 tvg-id="ZeeOne.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="France",Zee One French (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/zee-one-french.m3u8
-#EXTINF:-1 tvg-id="zenith.fr@HD" tvg-logo="https://znth.tv/images/logo.png" group-title="France",zenith (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/zenith.m3u8
+#EXTINF:-1 tvg-id="ZikaTV.fr@HD" tvg-logo="https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg" group-title="France",ZikaTV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/zikatv.m3u8

@@ -22,6 +22,18 @@ https://echo-tv.mehmetbahar196842.workers.dev/ballcasterz.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/barrandov-krimi.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="Czech Republic",BBC Earth Czechia
 https://echo-tv.mehmetbahar196842.workers.dev/bbc-earth-czechia.m3u8
+#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="Czech Republic",Canal+ Action Europe Czechia
+https://echo-tv.mehmetbahar196842.workers.dev/canal-action-europe-czechia.m3u8
+#EXTINF:-1 tvg-id="CanalPlusCesko.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/Canal%2B_logo.svg/revision/latest?cb=20161116153721" group-title="Czech Republic",Canal+ Cesko
+https://echo-tv.mehmetbahar196842.workers.dev/canal-cesko.m3u8
+#EXTINF:-1 tvg-id="CanalPlusClassics.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/Canal%2B_Classics_2026.svg/revision/latest?cb=20261022162713" group-title="Czech Republic",Canal+ Classics
+https://echo-tv.mehmetbahar196842.workers.dev/canal-classics.m3u8
+#EXTINF:-1 tvg-id="CanalPlusDramaCzechia.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/Canal%2B_Drama_2026.svg/revision/latest?cb=20261022161753" group-title="Czech Republic",Canal+ Drama Czechia
+https://echo-tv.mehmetbahar196842.workers.dev/canal-drama-czechia.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport1.cz@SD" tvg-logo="https://i.imgur.com/Q3WjH1Q.png" group-title="Czech Republic",Canal+ Sport 1
+https://echo-tv.mehmetbahar196842.workers.dev/canal-sport-1.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport2.cz@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Canal%2B_Sport_2_PL.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Czech Republic",Canal+ Sport 2
+https://echo-tv.mehmetbahar196842.workers.dev/canal-sport-2.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@CzechRepublic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Czech Republic",Cartoon Network CEE Czech Republic
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-cee-czech-republic.m3u8
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Czechia" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="Czech Republic",Cartoonito CEE Czechia
@@ -241,6 +253,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/viasat-history-czech-republic.m3u8
 #EXTINF:-1 tvg-id="ViasatNature.cz@SD" tvg-logo="https://i.imgur.com/ousRqqD.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Czech Republic",Viasat Nature (Czech Republic)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/viasat-nature-czech-republic.m3u8
+#EXTINF:-1 tvg-id="ViasatTrueCrime.pl@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Viasat_True_Crime_%2820.05.2026%29.png" group-title="Czech Republic",Viasat True Crime Czechia
+https://echo-tv.mehmetbahar196842.workers.dev/viasat-true-crime-czechia.m3u8
 #EXTINF:-1 tvg-id="VychodoceskaTV.cz@SD" tvg-logo="https://i.imgur.com/4Wwptd3.png" group-title="Czech Republic",Vychodoceska TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/vychodoceska-tv.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" group-title="Czech Republic",Warner TV (Czech Republic)

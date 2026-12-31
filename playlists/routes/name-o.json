@@ -137,7 +137,7 @@
  "one-planet": "http://dtv.vol.net.ua/OnePlanet/index.m3u8",
  "one-tv": "https://core.live-apc.eu:5443/LiveApp/streams/backup.m3u8",
  "one-tv-e-school-cambodia": "http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8",
- "one-tv-lebanon": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8",
+ "one-tv-lebanon": "https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8",
  "onefm": "https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8",
  "onkar-news": "https://stream.ottlive.co.in/onkarnews/index.m3u8",
  "online-tv-nusantara": "https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8",

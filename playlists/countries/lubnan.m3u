@@ -45,7 +45,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/nour-mariam.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/noursat.m3u8
 #EXTINF:-1 tvg-id="NoursatEnglish.lb@SD" tvg-logo="https://i.imgur.com/RC5Kw82.png" group-title="Lebanon",Noursat English (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/noursat-english.m3u8
-#EXTINF:-1 tvg-id="OneTV.lb@SD" tvg-logo="https://i.imgur.com/O4DuR9G.png" group-title="Lebanon",One TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="OneTV.lb@SD" tvg-logo="https://i.imgur.com/O4DuR9G.png" group-title="Lebanon",One TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/one-tv-lebanon.m3u8
 #EXTINF:-1 tvg-id="OneFM.lb@SD" tvg-logo="https://i.ibb.co/Vp2G9wTz/onefmlb.png" group-title="Lebanon",OneFM (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/onefm.m3u8

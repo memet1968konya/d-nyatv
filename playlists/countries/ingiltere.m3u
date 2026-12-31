@@ -209,6 +209,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/deadly-women.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/deen-tv.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" group-title="United Kingdom",Discovery Channel (United Kingdom) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/discovery-channel-united-kingdom.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScienceEurope.uk@UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png" group-title="United Kingdom",Discovery Science Europe UK (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-science-europe-uk.m3u8
 #EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="United Kingdom",DMAX (United Kingdom) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/dmax-united-kingdom.m3u8
 #EXTINF:-1 tvg-id="DogtheBountyHunter.us@UK" tvg-logo="https://i.imgur.com/lMICupK.png" group-title="United Kingdom",Dog the Bounty Hunter UK (1080p)
@@ -481,6 +483,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/sanskar-uk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sensing-murder.m3u8
 #EXTINF:-1 tvg-id="SkyArts.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png" group-title="United Kingdom",Sky Arts (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sky-arts.m3u8
+#EXTINF:-1 tvg-id="SkyKids.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png" group-title="United Kingdom",Sky Kids (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/sky-kids.m3u8
 #EXTINF:-1 tvg-id="SkyMix.uk@SD" tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="United Kingdom",Sky Mix (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sky-mix.m3u8
 #EXTINF:-1 tvg-id="SkySportsMainEvent.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="United Kingdom",Sky Sports Main Event (1080p)

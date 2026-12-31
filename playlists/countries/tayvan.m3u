@@ -39,6 +39,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/good-tv-taiwan.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hakka-tv.m3u8
 #EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="Taiwan",Indigenous TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/indigenous-tv.m3u8
+#EXTINF:-1 tvg-id="MTV.tw@SD" tvg-logo="https://i.imgur.com/b9rvTjr.png" group-title="Taiwan",MTV (Taiwan)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-taiwan.m3u8
 #EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="Taiwan",NTD TV Asia-Pacific
 https://echo-tv.mehmetbahar196842.workers.dev/ntd-tv-asia-pacific.m3u8
 #EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="Taiwan",PTS 3

@@ -137,6 +137,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/detetives-medicos.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/diff-rent-strokes-arnold.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Brazil",Discovery Kids Latin America Brazil (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/discovery-kids-latin-america-brazil.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us@Brazil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Brazil",Discovery Science Latin America Brazil (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-science-latin-america-brazil.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="Brazil",Discovery Turbo Latin America Brazil (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-turbo-latin-america-brazil.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@Brazil" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Brazil",Discovery World Brazil (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/discovery-world-brazil.m3u8
 #EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/mZnH8ep.png" group-title="Brazil",DreamWorks Channel Latin America Brazil (720p)

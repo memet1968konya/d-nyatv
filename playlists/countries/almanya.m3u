@@ -43,6 +43,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/augsburg-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/autentic-history.m3u8
 #EXTINF:-1 tvg-id="AutenticTravel.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="Germany",Autentic Travel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/autentic-travel.m3u8
+#EXTINF:-1 tvg-id="automotorundsportchannel.de@HD" tvg-logo="https://i.imgur.com/o8wOvJ7.png" group-title="Germany",auto motor und sport channel HD
+https://echo-tv.mehmetbahar196842.workers.dev/auto-motor-und-sport-channel-hd.m3u8
 #EXTINF:-1 tvg-id="Awkward.de@DACH" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="Germany",Awkward (Germany)
 https://echo-tv.mehmetbahar196842.workers.dev/awkward-germany.m3u8
 #EXTINF:-1 tvg-id="AXNBlack.de@SD" tvg-logo="https://i.imgur.com/Peo1QiZ.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Germany",AXN Black (Germany)
@@ -185,6 +187,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/labor14.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/lausitzwelle.m3u8
 #EXTINF:-1 tvg-id="LightChannel.de@SD" tvg-logo="https://i.imgur.com/0OmBlfE.png" group-title="Germany",Light Channel (Germany) (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/light-channel-germany.m3u8
+#EXTINF:-1 tvg-id="LooLooKidsTV.ro@SD" tvg-logo="https://tv.loolookids.com/assets/identity/logo.png" group-title="Germany",LooLoo Kids TV
+https://echo-tv.mehmetbahar196842.workers.dev/looloo-kids-tv.m3u8
 #EXTINF:-1 tvg-id="LoveThePlanet.es@DE" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Germany",Love The Planet DE (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/love-the-planet-de.m3u8
 #EXTINF:-1 tvg-id="MagentaMusik360.de@SD" tvg-logo="https://i.imgur.com/R74gG7U.png" group-title="Germany",MagentaMusik 360 (1080p)

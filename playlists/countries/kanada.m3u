@@ -105,8 +105,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/cnn.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cnn-hd.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.us@CA" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png" group-title="Canada",Comedy Central (United States) CA
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-united-states-ca.m3u8
-#EXTINF:-1 tvg-id="CP24.ca@SD" tvg-logo="https://i.imgur.com/YzjZUEl.png" group-title="Canada",CP24 (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/cp24.m3u8
 #EXTINF:-1 tvg-id="CPACEnglish.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2016_CPAC_logo.svg/960px-2016_CPAC_logo.svg.png" group-title="Canada",CPAC English (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cpac-english.m3u8
 #EXTINF:-1 tvg-id="CTV2Atlantic.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/CTV_2_2018.svg/960px-CTV_2_2018.svg.png" group-title="Canada",CTV 2 Atlantic (720p)
