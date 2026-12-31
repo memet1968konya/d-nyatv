@@ -1175,6 +1175,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65a6714f53180b00130f4259/poster.jpg?format=webp"
  },
  {
+  "name": "Killer on the Line",
+  "url": "https://pluto.tv/gsa/shows/999-killer-on-the-line-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/655735682f9f5b0013c1b88b/poster_1767655802941.jpg?format=webp"
+ },
+ {
   "name": "Kinabatangan – Der Amazonas des Ostens",
   "url": "https://pluto.tv/gsa/shows/kinabatangan-der-amazonas-des-ostens-1-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b51c1d334f220ce7e84274a/poster.jpg?format=webp"
@@ -1340,9 +1345,9 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f1aa8c37516100013eb0f17/poster_1767386882976.jpg?format=webp"
  },
  {
-  "name": "MTV Cribs",
-  "url": "https://pluto.tv/gsa/shows/mtv-cribs-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5de7cfbfd69c46b0f6a6a2bb/standard2_3_1790722442409.jpg?format=webp"
+  "name": "Mutant X",
+  "url": "https://pluto.tv/gsa/shows/mutant-x-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60eeecb56525fb00134118fc/poster_1767404286847.jpg?format=webp"
  },
  {
   "name": "My Hero Academia",
@@ -1390,6 +1395,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf68284452050dd517ea5e/poster_1793026089769.jpg?format=webp"
  },
  {
+  "name": "Party, Bruder!",
+  "url": "https://pluto.tv/gsa/shows/party-bruder/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6ae097e1b60195e27ec76839/poster_1793103841925.jpg?format=webp"
+ },
+ {
   "name": "Pastewka",
   "url": "https://pluto.tv/gsa/shows/pastewka/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/689c8137cfeec4dc2cd631e5/standard2_3_1773855001383.jpg?format=webp"
@@ -1425,11 +1435,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/698321a6cd24a9501ef2b664/poster_1770201512216.jpg?format=webp"
  },
  {
-  "name": "Profiling Paris",
-  "url": "https://pluto.tv/gsa/shows/profiling-paris-vod/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a799b170218a8f8ee4d4b20/poster_1786358201389.jpg?format=webp"
- },
- {
   "name": "Rachs 5€-Küche",
   "url": "https://pluto.tv/gsa/shows/rachs-5euro-kuche/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66d02d5446be43001396cb7d/poster.jpg?format=webp"
@@ -1458,11 +1463,6 @@
   "name": "Rick Azas",
   "url": "https://pluto.tv/gsa/shows/rick-azas/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
- },
- {
-  "name": "Roast Battle",
-  "url": "https://pluto.tv/gsa/shows/roast-battle-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f4803ea17dc86001a79e17e/standard2_3_1790722089402.jpg?format=webp"
  },
  {
   "name": "Room Raiders",
@@ -1700,11 +1700,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6528edc091ee7c001a9e8019/standard2_3_1787061961823.jpg?format=webp"
  },
  {
-  "name": "The Challenge: Champs Vs. Stars 2",
-  "url": "https://pluto.tv/gsa/shows/the-challenge-champs-vs-stars-2-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6076d8108119a5001a73f2de/poster.jpg?format=webp"
- },
- {
   "name": "The Dresden Files",
   "url": "https://pluto.tv/gsa/shows/the-dresden-files-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6182683d84bc46001a3a12fa/standard2_3_1790721726105.jpg?format=webp"
@@ -1765,11 +1760,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2a5b0024194aa6a570d640/poster_1797937969711.jpg?format=webp"
  },
  {
-  "name": "Tiere vor der Kamera",
-  "url": "https://pluto.tv/gsa/shows/tiere-vor-der-kamera-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6245a640a1dc45001336499b/poster_1767642466835.jpg?format=webp"
- },
- {
   "name": "Tiere, die Geschichte schrieben",
   "url": "https://pluto.tv/gsa/shows/animals-that-changed-history-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/615ef05b59682f001a6753b3/poster_1767636362466.jpg?format=webp"
@@ -1803,6 +1793,11 @@
   "name": "Trajectory: Meilenstiene in der Erkundungs des Weltraums",
   "url": "https://pluto.tv/gsa/shows/trajectory-milestones-in-space-exploration-ptv6/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/68d40158e466f791b59dbb76/poster_1790722442340.jpg?format=webp"
+ },
+ {
+  "name": "Trio mit vier Fäusten",
+  "url": "https://pluto.tv/gsa/shows/riptide-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66b3282e8dfe2a00133226eb/poster_1767661935476.jpg?format=webp"
  },
  {
   "name": "True Life Crime",
@@ -1880,11 +1875,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b16d0f8fe67523d97c968ee/standard2_3_1796657401708.jpg?format=webp"
  },
  {
-  "name": "Wipeout Canada",
-  "url": "https://pluto.tv/gsa/shows/wipeout-canada-ptv2/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf66/poster_1784613016851.jpg?format=webp"
- },
- {
   "name": "Women Behind Bars",
   "url": "https://pluto.tv/gsa/shows/women-behind-bars-1-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b574df31b5b82067e262599/poster.jpg?format=webp"
@@ -1903,11 +1893,6 @@
   "name": "Wüsten im Vormarsch",
   "url": "https://pluto.tv/gsa/shows/wusten-im-vormarsch-1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b51bfdf5bffd6cc0d6a4a13/poster.jpg?format=webp"
- },
- {
-  "name": "Yo! MTV Raps Classic DE",
-  "url": "https://pluto.tv/gsa/shows/yo-mtv-raps-classic-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64b53b53a165990013d987c2/standard2_3_1785862802015.jpg?format=webp"
  },
  {
   "name": "Yu-Gi-Oh!",

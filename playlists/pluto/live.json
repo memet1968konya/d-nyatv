@@ -690,12 +690,6 @@
   "play": "/pluto-5e7de99bc5200300072e971a.m3u8"
  },
  {
-  "name": "Saving Hope",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/666fe4768768aa0008c31ddf/solidLogoPNG_1768982344485.png?format=webp&trim=true",
-  "url": "https://pluto.tv/gsa/watch/live-tv/31374/",
-  "play": "/pluto-666fe4768768aa0008c31ddf.m3u8"
- },
- {
   "name": "Schlosshotel Orth",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69b01641a9b840a456a11c18/solidLogoPNG_1775134475322.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/31117/",
@@ -706,12 +700,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/69b968a58323ef2714d1aa36/solidLogoPNG_1773832058732.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/31119/",
   "play": "/pluto-69b968a58323ef2714d1aa36.m3u8"
- },
- {
-  "name": "Scorpion",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/66c6fb43489bab0008b6f7cd/solidLogoPNG.png?format=webp&trim=true",
-  "url": "https://pluto.tv/gsa/watch/live-tv/32685/",
-  "play": "/pluto-66c6fb43489bab0008b6f7cd.m3u8"
  },
  {
   "name": "South Park: Butters Collection",
@@ -874,12 +862,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/684ac14b5965a2fd49583311/solidLogoPNG_1757587714338.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/26904/",
   "play": "/pluto-684ac14b5965a2fd49583311.m3u8"
- },
- {
-  "name": "Wicked Tuna",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/65253d66c52b3600083d8dd2/solidLogoPNG.png?format=webp&trim=true",
-  "url": "https://pluto.tv/gsa/watch/live-tv/29100/",
-  "play": "/pluto-65253d66c52b3600083d8dd2.m3u8"
  },
  {
   "name": "Will&Grace",
