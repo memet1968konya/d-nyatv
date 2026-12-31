@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="BSFuji.jp@SD" tvg-logo="https://i.imgur.com/GzdCXAJ.png" group-title="Japan",BS Fuji (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/bs-fuji.m3u8
 #EXTINF:-1 tvg-id="CGNTVJapan.jp@SD" tvg-logo="https://i.imgur.com/5LNZeVq.png" http-referrer="http://japan.cgntv.net/HD_player_jp.html" group-title="Japan",CGNTV Japan (1080p)
 #EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
 https://echo-tv.mehmetbahar196842.workers.dev/cgntv-japan.m3u8
@@ -16,6 +18,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/gstv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mnb-world.m3u8
 #EXTINF:-1 tvg-id="MTV.jp@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Japan",MTV (Japan)
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-japan.m3u8
+#EXTINF:-1 tvg-id="NHKBS.jp@SD" tvg-logo="https://i.imgur.com/t0uZcSR.png" group-title="Japan",NHK BS (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/nhk-bs.m3u8
 #EXTINF:-1 tvg-id="NHKGeneralTV.jp@JOJGDTV" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="Japan",NHK General TV JOJG-DTV (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/nhk-general-tv-jojg-dtv.m3u8
 #EXTINF:-1 tvg-id="QVC.jp@SD" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="Japan",QVC (Japan) (1080p)

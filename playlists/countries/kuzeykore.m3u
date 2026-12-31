@@ -5,6 +5,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/korean-central-television.m3u8
 #EXTVLCOPT:http-referrer=https://kcnawatch.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/korean-central-television-sd.m3u8
+#EXTINF:-1 tvg-id="MansudaeTelevision.kp@HD" tvg-logo="https://i.imgur.com/7xowUs2.png" group-title="North Korea",Mansudae Television [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/mansudae-television.m3u8
 #EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD" tvg-logo="https://i.imgur.com/1BHJjY4.png" group-title="North Korea",Ryongnamsan Television (1080i) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ryongnamsan-television.m3u8
 #EXTINF:-1 tvg-id="SportsTelevision.kp@HD" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="North Korea",Sports Television (1080p) [Not 24/7]

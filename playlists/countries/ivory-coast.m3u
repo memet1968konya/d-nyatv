@@ -9,6 +9,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/afro-magic-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/afroculture-tv.m3u8
 #EXTINF:-1 tvg-id="BenieTV.ci@SD" tvg-logo="https://i.imgur.com/7FXi05e.jpeg" group-title="Ivory Coast",Benie TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/benie-tv.m3u8
+#EXTINF:-1 tvg-id="BSTV.ci@SD" tvg-logo="https://i.imgur.com/lnTvL1Z.png" group-title="Ivory Coast",BS TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/bs-tv.m3u8
 #EXTINF:-1 tvg-id="ChampionTV.ci@SD" tvg-logo="https://i.imgur.com/WjHSrHN.png" group-title="Ivory Coast",Champion TV
 https://echo-tv.mehmetbahar196842.workers.dev/champion-tv.m3u8
 #EXTINF:-1 tvg-id="ExploitsTV.ci@SD" tvg-logo="https://i.imgur.com/3wC7tSG.jpeg" group-title="Ivory Coast",Exploits TV
@@ -23,8 +25,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/lm-tv-french.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/miracle-tv.m3u8
 #EXTINF:-1 tvg-id="NovelaChannel.ci@SD" tvg-logo="https://i.ibb.co/V3pfjfB/novela-channel-telepack.jpg" group-title="Ivory Coast",Novela Channel (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/novela-channel.m3u8
-#EXTINF:-1 tvg-id="NTV.ci@SD" tvg-logo="https://i.imgur.com/qqLXdHz.png" group-title="Ivory Coast",NTV (Ivory Coast) (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/ntv-ivory-coast.m3u8
 #EXTINF:-1 tvg-id="RefletTV.ci@SD" tvg-logo="https://i.imgur.com/EauXR22.png" group-title="Ivory Coast",Reflet TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/reflet-tv.m3u8
 #EXTINF:-1 tvg-id="RTI1.ci@SD" tvg-logo="https://i.imgur.com/TybQZQS.png" group-title="Ivory Coast",RTI 1 (1080p)

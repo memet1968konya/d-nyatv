@@ -107,10 +107,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/cnn-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-central-united-states-ca.m3u8
 #EXTINF:-1 tvg-id="CPACEnglish.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2016_CPAC_logo.svg/960px-2016_CPAC_logo.svg.png" group-title="Canada",CPAC English (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cpac-english.m3u8
-#EXTINF:-1 tvg-id="CTV2Atlantic.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/CTV_2_2018.svg/960px-CTV_2_2018.svg.png" group-title="Canada",CTV 2 Atlantic (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ctv-2-atlantic.m3u8
-#EXTINF:-1 tvg-id="CTV.ca@CFTODT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/CTV_logo_2018.svg/960px-CTV_logo_2018.svg.png" group-title="Canada",CTV (Canada) CFTO-DT (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/ctv-canada-cfto-dt.m3u8
 #EXTINF:-1 tvg-id="DesheBidesheTV.ca@SD" tvg-logo="https://i.imgur.com/Ek1Ohj6.png" group-title="Canada",DesheBideshe TV
 https://echo-tv.mehmetbahar196842.workers.dev/deshebideshe-tv.m3u8
 #EXTINF:-1 tvg-id="DeshiTV.ca@SD" tvg-logo="https://i.imgur.com/PzqzgMm.png" group-title="Canada",Deshi TV (720p)

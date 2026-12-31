@@ -1,5 +1,4 @@
 {
- "00012bf138e80c2509bf": "https://freem3u.xyz/api/live/play.m3u8?vid=31",
  "0006b50d99963318aec2": "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8",
  "00084f6dd221b9cb393c": "https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8",
  "001480f59adaa3d59fbe": "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
@@ -227,6 +226,7 @@
  "048e389f852ee022a9c5": "https://stream.streaming4u.hu/GolyaTV/index.m3u8",
  "049845d0be58e3410ade": "https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8",
  "049db526574fa47f776d": "https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8",
+ "04a1076e243d4de4110d": "https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8",
  "04a497bea695eae34be9": "https://dpg-eventstreams.akamaized.net/hlnlivesrt-xmr/streamx/hlnlivesrt_720p.m3u8",
  "04a4cb142ce67df7a437": "https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8",
  "04a69d3ff54abd2a746f": "https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8",
@@ -480,7 +480,6 @@
  "0aaed91baa23c90630b9": "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8",
  "0ab546e169828731f2b8": "https://jmp2.uk/plu-619247c34a270700077c8415.m3u8",
  "0abb40aef75b589a8474": "https://amg01438-amg01438c45-vizio-us-9921.playouts.now.amagi.tv/playlist.m3u8",
- "0abe197fb9fe315055c7": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
  "0acf1377a56ad6bc6827": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
  "0ad2d6d0d56e65c6c7e6": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157",
  "0adc7668769661b54861": "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8",

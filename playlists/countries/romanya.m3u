@@ -100,6 +100,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cinemaraton-plus.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cinemax-2-romania.m3u8
 #EXTINF:-1 tvg-id="Cinemax.cz@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Romania",Cinemax (Czech Republic) Romania (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/cinemax-czech-republic-romania.m3u8
+#EXTINF:-1 tvg-id="Cinethronix.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dd/Cinethronix.svg/revision/latest?cb=20220925082736" group-title="Romania",Cinethronix
+https://echo-tv.mehmetbahar196842.workers.dev/cinethronix.m3u8
 #EXTINF:-1 tvg-id="CineWow.ro@SD" tvg-logo="https://cdn.gamma.app/tfnglu66dwji8hw/d36b2d5c45a544749b3739d46fb119cc/original/CineWow.png" group-title="Romania",CineWow (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/cinewow.m3u8
 #EXTINF:-1 tvg-id="ColumnaTV.ro@SD" tvg-logo="https://i.imgur.com/C5dIgsc.png" group-title="Romania",Columna TV (720p)
@@ -474,6 +476,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/telemoldova.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/telestar1.m3u8
 #EXTINF:-1 tvg-id="TequilaMusicTV.ro@SD" tvg-logo="https://tequilamusic.net/imagini/tv-logo.png" group-title="Romania",Tequila Music TV
 https://echo-tv.mehmetbahar196842.workers.dev/tequila-music-tv.m3u8
+#EXTINF:-1 tvg-id="TezaurTV.ro@SD" tvg-logo="https://i.imgur.com/t5eDZxU.png" group-title="Romania",Tezaur TV (Romania)
+https://echo-tv.mehmetbahar196842.workers.dev/tezaur-tv-romania.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@SD" tvg-logo="https://i.imgur.com/KcTTnUA.png" group-title="Romania",The Fishing & Hunting Channel
 https://echo-tv.mehmetbahar196842.workers.dev/the-fishing-hunting-channel.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@HD" tvg-logo="https://i.imgur.com/KcTTnUA.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Romania",The Fishing & Hunting Channel HD
