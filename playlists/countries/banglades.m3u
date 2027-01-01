@@ -64,7 +64,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/rajdhani-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rtv-bangladesh.m3u8
 #EXTINF:-1 tvg-id="RupashiBanglaTV.bd@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png" group-title="Bangladesh",Rupashi Bangla TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/rupashi-bangla-tv.m3u8
-#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="Bangladesh",Star Jalsha HD (720p)
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_JALSHA_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="Bangladesh",Star Jalsha HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/star-jalsha-hd.m3u8
 #EXTINF:-1 tvg-id="TSports.bd@SD" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="Bangladesh",T Sports (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/t-sports.m3u8

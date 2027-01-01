@@ -183,9 +183,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/svampbob-fyrkant.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/svenska-hollywoodfruar.m3u8
 #EXTINF:-1 tvg-id="SvenskaTruckers.se@SE" tvg-logo="https://images.pluto.tv/channels/61f128f68a1dfc00086470af/colorLogoPNG.png" group-title="Sweden",Svenska Truckers
 https://echo-tv.mehmetbahar196842.workers.dev/svenska-truckers.m3u8
-#EXTINF:-1 tvg-id="SVT1.se@HD" tvg-logo="https://i.imgur.com/j6KusQX.png" group-title="Sweden",SVT1 HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="SVT1.se@HD" tvg-logo="https://i.imgur.com/ci0wMnc.png" group-title="Sweden",SVT1 HD (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/svt1-hd.m3u8
-#EXTINF:-1 tvg-id="SVT2.se@HD" tvg-logo="https://i.imgur.com/pGWvCxp.png" group-title="Sweden",SVT2 HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="SVT2.se@HD" tvg-logo="https://i.imgur.com/qgZpqEx.png" group-title="Sweden",SVT2 HD (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/svt2-hd.m3u8
 #EXTINF:-1 tvg-id="SVTBarnSVT24.se@SD" tvg-logo="https://i.imgur.com/uMEwuTH.png" group-title="Sweden",SVT Barn/SVT24 (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/svt-barn-svt24.m3u8

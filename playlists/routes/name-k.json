@@ -251,6 +251,7 @@
  "kuraj-tv": "https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8",
  "kurd-channel": "https://kurdchhls.wns.live/hls/stream.m3u8",
  "kurdistan-24": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8",
+ "kurdistan-tv": "https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8",
  "kurdsat": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8",
  "kurdsat-news": "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8",
  "kuriakos-cine": "https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8",

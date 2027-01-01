@@ -220,7 +220,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/antenna-westerns.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/antenne-reunion.m3u8
 #EXTINF:-1 tvg-id="ArirangTV.kr@World" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="International",Arirang TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/arirang-tv-2.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr@UN" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="International",Arirang TV UN (1080p)
+#EXTINF:-1 tvg-id="ArirangTV.kr@UN" tvg-logo="https://i.imgur.com/Jdy3WNm.png" group-title="International",Arirang TV UN (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/arirang-tv-un.m3u8
 #EXTINF:-1 tvg-id="Armenia1.am@Sattelite" tvg-logo="https://i.imgur.com/HIwJ4lc.png" group-title="International",Armenia 1 Sattelite (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/armenia-1-sattelite.m3u8
@@ -319,7 +319,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/bigtime.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bilim-ilim.m3u8
 #EXTINF:-1 tvg-id="bitMeLatinAmerica.mx@SD" tvg-logo="https://i.imgur.com/JgXQz6c.png" group-title="International",bitMe Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/bitme-latin-america.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us@Plus" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="International",Bloomberg TV + (2160p)
+#EXTINF:-1 tvg-id="BloombergTV.us@Plus" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png" group-title="International",Bloomberg TV + (2160p)
 https://echo-tv.mehmetbahar196842.workers.dev/bloomberg-tv-2.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@Asia" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="International",Bloomberg TV Asia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bloomberg-tv-asia.m3u8
@@ -851,7 +851,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/fox-news-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/france-24.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="International",France 24 Arabic (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/france-24-arabic.m3u8
-#EXTINF:-1 tvg-id="France24.fr@English" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="International",France 24 English (1080p)
+#EXTINF:-1 tvg-id="France24.fr@English" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" group-title="International",France 24 English (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/france-24-english.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="International",France 24 Spanish (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/france-24-spanish.m3u8
@@ -1697,6 +1697,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/rai-italia-south-americas.m3u8
 #EXTINF:-1 tvg-id="RaiWorldPremium.it@SD" tvg-logo="https://i.imgur.com/tDuKkh3.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="International",Rai World Premium (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/rai-world-premium.m3u8
+#EXTINF:-1 tvg-id="RAINPORT.us@HD" tvg-logo="https://r7ai.xyz/rainport/tv/logo.png" group-title="International",RAINPORT (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/rainport.m3u8
 #EXTINF:-1 tvg-id="RAZ3International.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png" group-title="International",RAZ 3 International
 https://echo-tv.mehmetbahar196842.workers.dev/raz-3-international.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="International",RCN Mas (1080p)
@@ -1870,7 +1872,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-central-america.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="International",Star Channel Latin America South
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-south.m3u8
-#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="International",Star Jalsha HD (720p)
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_JALSHA_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="International",Star Jalsha HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/star-jalsha-hd.m3u8
 #EXTINF:-1 tvg-id="StarTrek.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" group-title="International",Star Trek LatAm
 https://echo-tv.mehmetbahar196842.workers.dev/star-trek-latam.m3u8
@@ -2026,7 +2028,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/totalmusic-80s.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/totalmusic-2000s.m3u8
 #EXTINF:-1 tvg-id="Totalmusic.uk@HD" tvg-logo="https://static.elektamedia.com/ch/tmc_main.png" group-title="International",Totalmusic (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/totalmusic.m3u8
-#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="International",Trace Brazuca HD (1080p)
+#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG" group-title="International",Trace Brazuca HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/trace-brazuca-hd.m3u8
 #EXTINF:-1 tvg-id="TraceChristmas.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="International",Trace Christmas (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus

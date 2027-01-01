@@ -11,7 +11,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/catv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cdm-internacional.m3u8
 #EXTINF:-1 tvg-id="DeFianceMedia.pr@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698943bac4421ebc533695/images/logo_20231219_193005_68.png" group-title="Puerto Rico",DeFiance Media (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/defiance-media.m3u8
-#EXTINF:-1 tvg-id="EBNTelevision.pr@WIDP" tvg-logo="https://i.imgur.com/4OCptwT.png" group-title="Puerto Rico",EBN Television WIDP (1080p)
+#EXTINF:-1 tvg-id="EBNTelevision.pr@WIDP" tvg-logo="https://i.ytimg.com/vi/-O-nINVghbE/hqdefault.jpg" group-title="Puerto Rico",EBN Television WIDP (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ebn-television-widp.m3u8
 #EXTINF:-1 tvg-id="FarodeSantidadTV.pr@SD" tvg-logo="https://i.imgur.com/GoNBFzI.png" group-title="Puerto Rico",Faro de Santidad TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/faro-de-santidad-tv.m3u8

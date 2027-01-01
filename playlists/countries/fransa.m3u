@@ -319,7 +319,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-toons-fr.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/puissance-tv.m3u8
 #EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr@SD" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="France",Qwest TV Jazz & Beyond (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/qwest-tv-jazz-beyond.m3u8
-#EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="France",RMC Decouverte (1080p)
+#EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-logo="https://fr.themedialeader.com/wp-content/uploads/2026/01/RMCD-LOGO-BLANC-1LIGNE-COLOR-BG-2025-RVB.png" group-title="France",RMC Decouverte (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rmc-decouverte.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr@SD" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="France",RMC Life (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/rmc-life.m3u8
@@ -390,7 +390,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/trace-ayiti.m3u8
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/trace-brazuca.m3u8
-#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="France",Trace Brazuca HD (1080p)
+#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG" group-title="France",Trace Brazuca HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/trace-brazuca-hd.m3u8
 #EXTINF:-1 tvg-id="TraceCaribbean.fr@SD" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="France",Trace Caribbean (1080p)
 #EXTVLCOPT:http-referrer=https://trace.plus
@@ -488,5 +488,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/walker-texas-ranger.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/y-a-que-la-verite-qui-compte.m3u8
 #EXTINF:-1 tvg-id="ZeeOne.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="France",Zee One French (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/zee-one-french.m3u8
+#EXTINF:-1 tvg-id="Zenith.fr@HD" tvg-logo="https://znth.tv/images/logo.png" group-title="France",Zenith (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/zenith.m3u8
 #EXTINF:-1 tvg-id="ZikaTV.fr@HD" tvg-logo="https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg" group-title="France",ZikaTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/zikatv.m3u8

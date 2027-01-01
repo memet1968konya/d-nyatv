@@ -17,7 +17,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/amazonia-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/amazonica-tv.m3u8
 #EXTINF:-1 tvg-id="AmericaInternacional.pe@SD" tvg-logo="https://i.imgur.com/4ZTKAGd.png" group-title="Peru",America Internacional (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/america-internacional.m3u8
-#EXTINF:-1 tvg-id="AmericaTelevision.pe@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Peru",America Television (1080p)
+#EXTINF:-1 tvg-id="AmericaTelevision.pe@SD" tvg-logo="https://i.imgur.com/vr0g3u1.png" group-title="Peru",America Television (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/america-television.m3u8
 #EXTINF:-1 tvg-id="AndesTelevision.pe@SD" tvg-logo="https://i.imgur.com/CsW4Op8.png" group-title="Peru",Andes Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/andes-television.m3u8
@@ -50,7 +50,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/autentica-television.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/axn-latin-america-andes.m3u8
 #EXTINF:-1 tvg-id="BellaAbanquinaTV.pe@SD" tvg-logo="https://i.imgur.com/bORM4rt.png" group-title="Peru",Bella Abanquina TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bella-abanquina-tv.m3u8
-#EXTINF:-1 tvg-id="BethelTV.pe@SD" tvg-logo="https://i.imgur.com/zCVh765.png" group-title="Peru",Bethel TV (720p)
+#EXTINF:-1 tvg-id="BethelTV.pe@SD" tvg-logo="https://i.imgur.com/RYqyAaZ.jpeg" group-title="Peru",Bethel TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bethel-tv.m3u8
 #EXTINF:-1 tvg-id="BicolorPlus.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-title="Peru",Bicolor+ (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/bicolor.m3u8
@@ -190,7 +190,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/jne-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/juntos-tv-peru.m3u8
 #EXTINF:-1 tvg-id="JusticiaTV.pe@SD" tvg-logo="https://i.imgur.com/VOjLXJd.png" group-title="Peru",Justicia TV (Peru) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/justicia-tv-peru.m3u8
-#EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-logo="https://i.imgur.com/cgHjg1e.png" group-title="Peru",Karibena (720p)
+#EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-logo="https://i.imgur.com/mdpIRoW.png" group-title="Peru",Karibena (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/karibena.m3u8
 #EXTINF:-1 tvg-id="KoraTV.pe@SD" tvg-logo="https://i.imgur.com/ahBYv4x.png" group-title="Peru",Kora TV
 https://echo-tv.mehmetbahar196842.workers.dev/kora-tv.m3u8

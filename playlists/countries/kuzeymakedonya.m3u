@@ -49,7 +49,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/sky-folk-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/star-plus-televizija.m3u8
 #EXTINF:-1 tvg-id="SutelTV.mk@SD" tvg-logo="https://i.imgur.com/hk3lhuF.png" group-title="North Macedonia",Sutel TV [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/sutel-tv.m3u8
-#EXTINF:-1 tvg-id="TopEstradaTV.mk@SD" tvg-logo="https://i.imgur.com/0Dh1FJZ.png" group-title="North Macedonia",TopEstrada TV (720p)
+#EXTINF:-1 tvg-id="TopEstradaTV.mk@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu5Regf9pPTMfNnFdU23otlXsvGzUmjsuHxfYaTdrWwA&s" group-title="North Macedonia",TopEstrada TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/topestrada-tv.m3u8
 #EXTINF:-1 tvg-id="TV21.mk@SD" tvg-logo="https://i.imgur.com/IC1f4h3.png" group-title="North Macedonia",TV21 [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tv21.m3u8

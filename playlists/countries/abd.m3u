@@ -63,13 +63,11 @@ https://echo-tv.mehmetbahar196842.workers.dev/90s-kids-tv-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/90s-throwback.m3u8
 #EXTINF:-1 tvg-id="AasthaInternational.in@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png" group-title="United States",Aastha International (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/aastha-international.m3u8
-#EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/abc.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KAAL" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KAAL (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kaal.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KATC" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KATC (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-katc.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KEROTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KERO-TV (1080p)
+#EXTINF:-1 tvg-id="ABC.us@KEROTV" tvg-logo="https://i.imgur.com/CMANZWk.png" group-title="United States",ABC KERO-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kero-tv.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KGTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KGTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kgtv.m3u8
@@ -77,9 +75,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/abc-kgtv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kgun-tv.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KITV" tvg-logo="https://i.imgur.com/pj0O5nu.png" group-title="United States",ABC KITV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kitv.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KIVITV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KIVI-TV (1080p)
+#EXTINF:-1 tvg-id="ABC.us@KIVITV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/KIVI-TV_Idaho_News_6_logo.png" group-title="United States",ABC KIVI-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kivi-tv.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KMGHTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KMGH-TV (720p)
+#EXTINF:-1 tvg-id="ABC.us@KMGHTV" tvg-logo="https://i.imgur.com/MWvoICD.png" group-title="United States",ABC KMGH-TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kmgh-tv.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KNXVTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KNXV-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-knxv-tv.m3u8
@@ -105,19 +103,19 @@ https://echo-tv.mehmetbahar196842.workers.dev/abc-wews-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wfts-tv.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WFTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC WFTV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wftv.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WMARTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC WMAR-TV (1080p)
+#EXTINF:-1 tvg-id="ABC.us@WMARTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/db/2_ABC_WMAR_Baltimore.png" group-title="United States",ABC WMAR-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wmar-tv.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WSBTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC WSB-TV (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="ABC.us@WSBTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/38/WSB-TV_2_logo.png" group-title="United States",ABC WSB-TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wsb-tv.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WSOCTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC WSOC-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wsoc-tv.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WTVQDT" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC WTVQ-DT (720p)
+#EXTINF:-1 tvg-id="ABC.us@WTVQDT" tvg-logo="https://i.imgur.com/XIoBeja.png" group-title="United States",ABC WTVQ-DT (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wtvq-dt.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WTXLTV" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC WTXL-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wtxl-tv.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WWAY" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC WWAY (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wway.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WWSB" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC WWSB (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="ABC.us@WWSB" tvg-logo="https://i.imgur.com/C6WKJwu.png" group-title="United States",ABC WWSB (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/abc-wwsb.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive1.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="United States",ABC News Live 1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-news-live-1.m3u8
@@ -593,13 +591,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/cbn-news.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kbzk.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KCTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS KCTV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kctv.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KIROTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS KIRO-TV (1080p)
+#EXTINF:-1 tvg-id="CBS.us@KIROTV" tvg-logo="https://i.imgur.com/suvT0TN.png" group-title="United States",CBS KIRO-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kiro-tv.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KMOV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/KMOV_(2023).svg/revision/latest/scale-to-width-down/512" group-title="United States",CBS KMOV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kmov.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KMTVTV" tvg-logo="https://i.imgur.com/E4PkyqN.png" group-title="United States",CBS KMTV-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kmtv-tv.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KOLDTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS KOLD-TV (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CBS.us@KOLDTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/KOLD-TV_logo.svg/1920px-KOLD-TV_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="United States",CBS KOLD-TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kold-tv.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KPAXTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/43/KPAX.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="United States",CBS KPAX-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kpax-tv.m3u8
@@ -609,7 +607,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/cbs-krtv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-ktvq.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KWCHDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS KWCH-DT (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kwch-dt.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KWTVDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS KWTV-DT (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="CBS.us@KWTVDT" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/KWTV_9_logo_2010.svg/960px-KWTV_9_logo_2010.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="United States",CBS KWTV-DT (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kwtv-dt.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KZTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/KZTV_logo%2C_introduced_in_2021.svg/960px-KZTV_logo%2C_introduced_in_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="United States",CBS KZTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-kztv.m3u8
@@ -617,13 +615,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/cbs-kztv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-wbtv.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WCBITV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/WCBITVDT.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="United States",CBS WCBI-TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-wcbi-tv.m3u8
-#EXTINF:-1 tvg-id="CBS.us@WDBJ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS WDBJ (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CBS.us@WDBJ" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/WDBJ_%282012%29.svg/1920px-WDBJ_%282012%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="United States",CBS WDBJ (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-wdbj.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WDEFTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS WDEF-TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-wdef-tv.m3u8
-#EXTINF:-1 tvg-id="CBS.us@WFSB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS WFSB (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CBS.us@WFSB" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/WFSB_3D_logo.svg/960px-WFSB_3D_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="United States",CBS WFSB (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-wfsb.m3u8
-#EXTINF:-1 tvg-id="CBS.us@WHIOTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="United States",CBS WHIO-TV (1080p)
+#EXTINF:-1 tvg-id="CBS.us@WHIOTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/WHIO_7_%282013%29.svg/1920px-WHIO_7_%282013%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="United States",CBS WHIO-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-whio-tv.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WJAXTV" tvg-logo="https://i.imgur.com/TBjVU9L.png" group-title="United States",CBS WJAX-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cbs-wjax-tv.m3u8
@@ -1130,11 +1128,11 @@ https://echo-tv.mehmetbahar196842.workers.dev/fox-kbsi.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/fox-kcpq.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KDFW" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox KDFW (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-kdfw.m3u8
-#EXTINF:-1 tvg-id="Fox.us@KMSPTV" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox KMSP-TV (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="Fox.us@KMSPTV" tvg-logo="https://i.imgur.com/HCfd9BV.png" group-title="United States",Fox KMSP-TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/fox-kmsp-tv.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KPTV" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox KPTV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/fox-kptv.m3u8
-#EXTINF:-1 tvg-id="Fox.us@KRIV" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox KRIV (1080p)
+#EXTINF:-1 tvg-id="Fox.us@KRIV" tvg-logo="https://i.imgur.com/AZ8MWRp.jpg" group-title="United States",Fox KRIV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-kriv.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KSAZTV" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox KSAZ-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-ksaz-tv.m3u8
@@ -1148,7 +1146,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/fox-kttv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/fox-ktvu.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KVVUTV" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox KVVU-TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/fox-kvvu-tv.m3u8
-#EXTINF:-1 tvg-id="Fox.us@WAGATV" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox WAGA-TV (1080p)
+#EXTINF:-1 tvg-id="Fox.us@WAGATV" tvg-logo="https://i.imgur.com/DcZoeGw.jpg" group-title="United States",Fox WAGA-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-waga-tv.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WALATV" tvg-logo="https://i.ibb.co/xtfQ8tG5/fox10news.png" group-title="United States",Fox WALA-TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/fox-wala-tv.m3u8
@@ -1170,11 +1168,11 @@ https://echo-tv.mehmetbahar196842.workers.dev/fox-whns.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/fox-witi.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WJBK" tvg-logo="https://i.imgur.com/EL9Bwtf.png" group-title="United States",Fox WJBK (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-wjbk.m3u8
-#EXTINF:-1 tvg-id="Fox.us@WNYW" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox WNYW (1080p)
+#EXTINF:-1 tvg-id="Fox.us@WNYW" tvg-logo="https://i.imgur.com/zZd9Tkt.png" group-title="United States",Fox WNYW (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-wnyw.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WOFL" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox WOFL (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-wofl.m3u8
-#EXTINF:-1 tvg-id="Fox.us@WTTG" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox WTTG (1080p)
+#EXTINF:-1 tvg-id="Fox.us@WTTG" tvg-logo="https://i.imgur.com/ktLKla7.png" group-title="United States",Fox WTTG (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-wttg.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WTVT" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="United States",Fox WTVT (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-wtvt.m3u8
@@ -1225,7 +1223,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/fun-roads.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/funny-af.m3u8
 #EXTINF:-1 tvg-id="Fuse.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Fuse_Black_Logo_2017.png" group-title="United States",Fuse (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fuse.m3u8
-#EXTINF:-1 tvg-id="FX.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="United States",FX (United States) (720p)
+#EXTINF:-1 tvg-id="FX.us@East" tvg-logo="https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9093579/138c80c6dc73af87744353ee32f2fd18/284x160-Q75_138c80c6dc73af87744353ee32f2fd18.png" group-title="United States",FX (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/fx-united-states.m3u8
 #EXTINF:-1 tvg-id="FXX.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png" group-title="United States",FXX (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/fxx.m3u8
@@ -1415,7 +1413,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/i-love-lucy.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/icarly-sd.m3u8
 #EXTINF:-1 tvg-id="IFC.us@East" tvg-logo="https://i.imgur.com/bQdkyF9.png" group-title="United States",IFC (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ifc.m3u8
-#EXTINF:-1 tvg-id="iHolyfieldTV.us@WHPSCD" tvg-logo="https://i.imgur.com/GBeBWNR.png" group-title="United States",iHolyfield TV WHPS-CD (614p)
+#EXTINF:-1 tvg-id="iHolyfieldTV.us@WHPSCD" tvg-logo="https://i.imgur.com/KW1iQ5W.png" group-title="United States",iHolyfield TV WHPS-CD (614p)
 https://echo-tv.mehmetbahar196842.workers.dev/iholyfield-tv-whps-cd.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV3English.iq@SD" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="United States",Imam Hussein TV3 English (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv3-english.m3u8
@@ -1871,17 +1869,17 @@ https://echo-tv.mehmetbahar196842.workers.dev/nbc-kshb-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-ktvh-dt.m3u8
 #EXTINF:-1 tvg-id="NBC.us@KXASTV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC KXAS-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-kxas-tv.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WBTSCD" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WBTS-CD (1080p)
+#EXTINF:-1 tvg-id="NBC.us@WBTSCD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/WBTS-LD_NBC_10_Boston_logo.png/960px-WBTS-LD_NBC_10_Boston_logo.png" group-title="United States",NBC WBTS-CD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wbts-cd.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WGBATV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WGBA-TV (1080p)
+#EXTINF:-1 tvg-id="NBC.us@WGBATV" tvg-logo="https://i.imgur.com/bzgfmRL.png" group-title="United States",NBC WGBA-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wgba-tv.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WHECTV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WHEC-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-whec-tv.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WJAR" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WJAR (1080p)
+#EXTINF:-1 tvg-id="NBC.us@WJAR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/WJAR_LOGO_NBC10_Solid_Calls_vert_blu.png/960px-WJAR_LOGO_NBC10_Solid_Calls_vert_blu.png" group-title="United States",NBC WJAR (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wjar.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WKYC" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WKYC (1080p)
+#EXTINF:-1 tvg-id="NBC.us@WKYC" tvg-logo="https://i.imgur.com/zsZrW2K.png" group-title="United States",NBC WKYC (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wkyc.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WMAQTV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WMAQ-TV (1080p)
+#EXTINF:-1 tvg-id="NBC.us@WMAQTV" tvg-logo="https://i.imgur.com/wblxisu.png" group-title="United States",NBC WMAQ-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wmaq-tv.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WMCTV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WMC-TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wmc-tv.m3u8
@@ -1893,15 +1891,15 @@ https://echo-tv.mehmetbahar196842.workers.dev/nbc-wnbc.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wnyt.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WPTVTV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WPTV-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wptv-tv.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WPXI" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WPXI (1080p)
+#EXTINF:-1 tvg-id="NBC.us@WPXI" tvg-logo="https://i.imgur.com/MNSBpDW.png" group-title="United States",NBC WPXI (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wpxi.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WSMVTV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WSMV-TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wsmv-tv.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WTMJTV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WTMJ-TV (1080p)
+#EXTINF:-1 tvg-id="NBC.us@WTMJTV" tvg-logo="https://i.imgur.com/HC85eBq.png" group-title="United States",NBC WTMJ-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wtmj-tv.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WTVJ" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WTVJ (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wtvj.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WVIT" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WVIT (1080p)
+#EXTINF:-1 tvg-id="NBC.us@WVIT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/WVIT_Logo_2017.svg/960px-WVIT_Logo_2017.svg.png" group-title="United States",NBC WVIT (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wvit.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WWBT" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="United States",NBC WWBT (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/nbc-wwbt.m3u8
@@ -2089,13 +2087,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/pbc-tv-channel-20.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pbr-ridepass.m3u8
 #EXTINF:-1 tvg-id="PBS.us@East" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/pbs.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KCET" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS KCET
+#EXTINF:-1 tvg-id="PBS.us@KCET" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/KCET_2021_logo.svg/960px-KCET_2021_logo.svg.png" group-title="United States",PBS KCET
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-kcet.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KETS" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS KETS [Geo-blocked]
+#EXTINF:-1 tvg-id="PBS.us@KETS" tvg-logo="https://i.imgur.com/dNBZLtD.png" group-title="United States",PBS KETS [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-kets.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KHET" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS KHET (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="PBS.us@KHET" tvg-logo="https://i.imgur.com/O5uOeQh.png" group-title="United States",PBS KHET (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-khet.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KMOSTV" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS KMOS-TV (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="PBS.us@KMOSTV" tvg-logo="https://i.imgur.com/2W1XVCO.png" group-title="United States",PBS KMOS-TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-kmos-tv.m3u8
 #EXTINF:-1 tvg-id="PBS.us@KQED" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS KQED (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-kqed.m3u8
@@ -2103,9 +2101,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/pbs-kqed.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-kuon-tv.m3u8
 #EXTINF:-1 tvg-id="PBS.us@KVIE" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS KVIE (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-kvie.m3u8
-#EXTINF:-1 tvg-id="PBS.us@WEDQ" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS WEDQ (1080p)
+#EXTINF:-1 tvg-id="PBS.us@WEDQ" tvg-logo="https://i.imgur.com/FfEebzW.png" group-title="United States",PBS WEDQ (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-wedq.m3u8
-#EXTINF:-1 tvg-id="PBS.us@WJXT" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS WJXT (720p)
+#EXTINF:-1 tvg-id="PBS.us@WJXT" tvg-logo="https://i.imgur.com/mrWo0P1.png" group-title="United States",PBS WJXT (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-wjxt.m3u8
 #EXTINF:-1 tvg-id="PBS.us@WNJT" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="United States",PBS WNJT (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-wnjt.m3u8
@@ -2743,7 +2741,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/tln-media-chicago.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tln-media-san-francisco.m3u8
 #EXTINF:-1 tvg-id="TMZ.us@SD" tvg-logo="https://i.imgur.com/eLIe7Va.png" group-title="United States",TMZ (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tmz.m3u8
-#EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="United States",TNT (United States) (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="United States",TNT (United States) (480i)
 https://echo-tv.mehmetbahar196842.workers.dev/tnt-united-states.m3u8
 #EXTINF:-1 tvg-id="TNT.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="United States",TNT (United States) West (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tnt-united-states-west.m3u8
@@ -2885,7 +2883,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/uncion-tv-united-states.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/unidentified.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@Central" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas Central (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-central.m3u8
-#EXTINF:-1 tvg-id="UniMas.us@KFTRDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas KFTR-DT (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="UniMas.us@KFTRDT" tvg-logo="https://i.imgur.com/e3Z2wzG.png" group-title="United States",UniMas KFTR-DT (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-kftr-dt.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@Mountain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="United States",UniMas Mountain (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/unimas-mountain.m3u8
@@ -2908,7 +2906,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/universal-premiere.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/universal-reality.m3u8
 #EXTINF:-1 tvg-id="Univision.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="United States",Univision (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/univision.m3u8
-#EXTINF:-1 tvg-id="Univision.us@KMEXDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="United States",Univision KMEX-DT (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="Univision.us@KMEXDT" tvg-logo="https://i.imgur.com/D65iNay.png" group-title="United States",Univision KMEX-DT (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/univision-kmex-dt.m3u8
 #EXTINF:-1 tvg-id="Univision.us@KUVNDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="United States",Univision KUVN-DT (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/univision-kuvn-dt.m3u8
@@ -3039,8 +3037,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/whoh-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/wild-n-out.m3u8
 #EXTINF:-1 tvg-id="WillametteFallsMediaCenter.us@SD" tvg-logo="https://i.imgur.com/KwlFyem.png" group-title="United States",Willamette Falls Media Center (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/willamette-falls-media-center.m3u8
-#EXTINF:-1 tvg-id="Willow.us@SD" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png" group-title="United States",Willow (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/willow.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="United States",Willow Sports (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/willow-sports.m3u8
 #EXTINF:-1 tvg-id="WindowTV.us@SD" tvg-logo="https://whiplash.cc/assets/img/channels/windowtv.png" group-title="United States",Window TV (720p)

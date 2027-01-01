@@ -3,7 +3,7 @@
 https://echo-tv.mehmetbahar196842.workers.dev/an-giang-tv-1.m3u8
 #EXTINF:-1 tvg-id="AnNinhTV.vn@HD" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" group-title="Vietnam",An Ninh TV HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/an-ninh-tv-hd.m3u8
-#EXTINF:-1 tvg-id="AXNAsia.sg@Vietnam" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Vietnam",AXN Asia Vietnam (720p)
+#EXTINF:-1 tvg-id="AXNAsia.sg@Vietnam" tvg-logo="https://freem3u.xyz/static/images/global/axn.png" group-title="Vietnam",AXN Asia Vietnam (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/axn-asia-vietnam.m3u8
 #EXTINF:-1 tvg-id="BinhThuanTV.vn@SD" tvg-logo="" group-title="Vietnam",Binh Thuan TV (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/binh-thuan-tv.m3u8
@@ -70,7 +70,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/mnb-world.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nghe-an-tv.m3u8
 #EXTINF:-1 tvg-id="ONBiBi.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png" group-title="Vietnam",ON BiBi (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/on-bibi.m3u8
-#EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png" group-title="Vietnam",ON Sports HD (720p)
+#EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports%20HD.png" group-title="Vietnam",ON Sports HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/on-sports-hd.m3u8
 #EXTINF:-1 tvg-id="ONSportsPlus.vn@SD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png" group-title="Vietnam",ON Sports+ (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/on-sports.m3u8

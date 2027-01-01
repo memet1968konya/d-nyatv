@@ -49,7 +49,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/extrema-kids-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/extrema-tv-costa-rica.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@Costa" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Costa Rica",FOX Central (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fox-central-2.m3u8
-#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="Costa Rica",FUTV (720p)
+#EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-logo="https://premium.futvcr.com/assets/img/logo-premium.png" group-title="Costa Rica",FUTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/futv.m3u8
 #EXTINF:-1 tvg-id="GAMTVcr.cr@SD" tvg-logo="https://i.ibb.co/xFCS7wM/GAMTVCR.png" group-title="Costa Rica",GAMTV.cr (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/gamtv-cr.m3u8
@@ -98,7 +98,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/sarapiqui-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/soy-plancha-tv.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@CentralAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Costa Rica",Star Channel Latin America Central America
 https://echo-tv.mehmetbahar196842.workers.dev/star-channel-latin-america-central-america.m3u8
-#EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-logo="https://i.imgur.com/KYtJp8F.png" group-title="Costa Rica",Super Cable
+#EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-logo="https://i.postimg.cc/PJ46GHTH/SC.jpg" group-title="Costa Rica",Super Cable
 https://echo-tv.mehmetbahar196842.workers.dev/super-cable.m3u8
 #EXTINF:-1 tvg-id="TDMas2.cr@SD" tvg-logo="https://i.imgur.com/zIYrbeX.png" group-title="Costa Rica",TD Mas 2
 https://echo-tv.mehmetbahar196842.workers.dev/td-mas-2.m3u8

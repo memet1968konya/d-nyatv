@@ -166,11 +166,11 @@ https://echo-tv.mehmetbahar196842.workers.dev/hln.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/hyder-tv.m3u8
 #EXTINF:-1 tvg-id="ILoveLucy.us@CA" tvg-logo="https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoPNG.png" group-title="Canada",I Love Lucy CA
 https://echo-tv.mehmetbahar196842.workers.dev/i-love-lucy-ca.m3u8
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Canada",Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/960px-ICI_Acadie_logo_2018.svg.png" group-title="Canada",Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cbaft-dt.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBFTDT" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="Canada",Ici Radio-Canada Tele CBFT-DT (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cbft-dt.m3u8
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Canada",Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ICI_Saskatchewan_logo_2018.svg/960px-ICI_Saskatchewan_logo_2018.svg.png" group-title="Canada",Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cbkft-dt.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBLFTDT" tvg-logo="https://i.imgur.com/1f798e8.png" group-title="Canada",Ici Radio-Canada Tele CBLFT-DT [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cblft-dt.m3u8
@@ -180,7 +180,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cboft-dt.m3u
 https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cbuft-dt.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBVTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Canada",Ici Radio-Canada Tele CBVT-DT [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cbvt-dt.m3u8
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Canada",Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ICI_Manitoba_logo_2018.svg/960px-ICI_Manitoba_logo_2018.svg.png" group-title="Canada",Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cbwft-dt.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBXFTDT" tvg-logo="https://i.imgur.com/xN4Valg.png" group-title="Canada",Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/ici-radio-canada-tele-cbxft-dt.m3u8
@@ -286,7 +286,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/nicktoons-united-states-ca.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/ntd-tv-canada.m3u8
 #EXTINF:-1 tvg-id="NTDTVCanada.us@West" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="Canada",NTD TV Canada West
 https://echo-tv.mehmetbahar196842.workers.dev/ntd-tv-canada-west.m3u8
-#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-logo="https://i.imgur.com/KQtQg5y.png" group-title="Canada",NTV (Canada) (480p)
+#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG" group-title="Canada",NTV (Canada) (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/ntv-canada-cjon-dt.m3u8
 #EXTINF:-1 tvg-id="NTVPlus.ca@SD" tvg-logo="https://i.imgur.com/YEUhPBv.png" group-title="Canada",NTV+
 https://echo-tv.mehmetbahar196842.workers.dev/ntv-2.m3u8
