@@ -1125,11 +1125,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf85e67a5624e68d6c7063/standard2_3_1793033702956.jpg?format=webp"
  },
  {
-  "name": "Just Tattoo Of Us USA",
-  "url": "https://pluto.tv/gsa/shows/just-tattoo-of-us-usa-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/61518ab1c79f030013e5a003/standard2_3_1786973762257.jpg?format=webp"
- },
- {
   "name": "Karagül – Black Rose",
   "url": "https://pluto.tv/gsa/shows/karagul/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a5e03e8099657513d3fc2fc/poster_1784620801948.jpg?format=webp"
@@ -1435,14 +1430,14 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b55c27072836037a528f5c5/poster_1784266727856.jpg?format=webp"
  },
  {
+  "name": "Rezepte vom Land",
+  "url": "https://pluto.tv/gsa/shows/rezepte-vom-land/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66bcbb3d7e51670013379da2/poster.jpg?format=webp"
+ },
+ {
   "name": "Rick Azas",
   "url": "https://pluto.tv/gsa/shows/rick-azas/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
- },
- {
-  "name": "Roast Battle",
-  "url": "https://pluto.tv/gsa/shows/roast-battle-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f4803ea17dc86001a79e17e/standard2_3_1790722089402.jpg?format=webp"
  },
  {
   "name": "Rookie Blue",
@@ -1483,11 +1478,6 @@
   "name": "Saving Hope",
   "url": "https://pluto.tv/gsa/shows/saving-hope/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/69a9acbb390140d1aa3c8739/poster_1772727483931.jpg?format=webp"
- },
- {
-  "name": "Schlosshotel Orth",
-  "url": "https://pluto.tv/gsa/shows/schlosshotel-orth/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6985fc50794825e3ae2b5936/poster_1770388560970.jpg?format=webp"
  },
  {
   "name": "Schnell Ermittelt",
@@ -1638,6 +1628,11 @@
   "name": "Tausend Meilen Staub",
   "url": "https://pluto.tv/gsa/shows/rawhide-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64804891f2a541001bffa769/standard2_3_1790722442408.jpg?format=webp"
+ },
+ {
+  "name": "Taxi",
+  "url": "https://pluto.tv/gsa/shows/taxi-ptv9/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2bc8a5622a48cc3ff47a2a/standard2_3_1798031526104.jpg?format=webp"
  },
  {
   "name": "Teen Mom: Young & Pregnant",
