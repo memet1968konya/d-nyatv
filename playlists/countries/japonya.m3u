@@ -4,8 +4,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/bs-fuji.m3u8
 #EXTINF:-1 tvg-id="CGNTVJapan.jp@SD" tvg-logo="https://i.imgur.com/5LNZeVq.png" http-referrer="http://japan.cgntv.net/HD_player_jp.html" group-title="Japan",CGNTV Japan (1080p)
 #EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
 https://echo-tv.mehmetbahar196842.workers.dev/cgntv-japan.m3u8
-#EXTINF:-1 tvg-id="CNNj.jp@SD" tvg-logo="https://i.imgur.com/Ft6wEdO.png" group-title="Japan",CNNj (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/cnnj.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.jp@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Japan",Disney Channel (Japan)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-japan.m3u8
 #EXTINF:-1 tvg-id="FujiTV.jp@JOCXDTV" tvg-logo="https://i.imgur.com/sEWDmMD.png" http-referrer="https://mov3.co/" group-title="Japan",Fuji TV [Not 24/7]
@@ -16,8 +14,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/gstv.m3u8
 #EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Japan",MNB World (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/mnb-world.m3u8
-#EXTINF:-1 tvg-id="MTV.jp@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Japan",MTV (Japan)
-https://echo-tv.mehmetbahar196842.workers.dev/mtv-japan.m3u8
 #EXTINF:-1 tvg-id="NHKBS.jp@SD" tvg-logo="https://i.imgur.com/t0uZcSR.png" group-title="Japan",NHK BS (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nhk-bs.m3u8
 #EXTINF:-1 tvg-id="NHKGeneralTV.jp@JOJGDTV" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="Japan",NHK General TV JOJG-DTV (1080i)

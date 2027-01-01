@@ -33,8 +33,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/den-haag-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dit-is-helmond.m3u8
 #EXTINF:-1 tvg-id="FeelGoodTV.nl@SD" tvg-logo="https://i.imgur.com/qvs1BKr.png" group-title="Netherlands",Feel Good TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/feel-good-tv.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Nederland" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png" group-title="Netherlands",FILMBOX+ One Nederland
-https://echo-tv.mehmetbahar196842.workers.dev/filmbox-one-nederland.m3u8
 #EXTINF:-1 tvg-id="FomixTV.nl@HD" tvg-logo="https://i.imgur.com/7SLYEMG.png" http-referrer="https://www.fomix.nl" group-title="Netherlands",FomixTV (1080p)
 #EXTVLCOPT:http-referrer=https://www.fomix.nl
 https://echo-tv.mehmetbahar196842.workers.dev/fomixtv.m3u8
@@ -95,8 +93,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/ml5-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-netherlands-hd.m3u8
 #EXTINF:-1 tvg-id="NH.nl@SD" tvg-logo="https://i.imgur.com/SPkK4md.png" group-title="Netherlands",NH (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/nh.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.nl@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Netherlands",Nickelodeon (Netherlands) HD (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-netherlands-hd.m3u8
 #EXTINF:-1 tvg-id="NOOSTV.nl@SD" tvg-logo="https://i.imgur.com/X8xLcpT.png" group-title="Netherlands",NOOS TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/noos-tv.m3u8
 #EXTINF:-1 tvg-id="NPO1.nl@HD" tvg-logo="https://i.imgur.com/HEtJEBa.png" group-title="Netherlands",NPO 1 HD (720p) [Geo-blocked]

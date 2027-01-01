@@ -63,7 +63,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/90s-kids-tv-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/90s-throwback.m3u8
 #EXTINF:-1 tvg-id="AasthaInternational.in@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png" group-title="United States",Aastha International (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/aastha-international.m3u8
-#EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC (720p)
+#EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/abc.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KAAL" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KAAL (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kaal.m3u8
@@ -1335,6 +1335,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/hasbro-legends.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/haunttv.m3u8
 #EXTINF:-1 tvg-id="HBCUGOSports.us@SD" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="United States",HBCU-GO Sports (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/hbcu-go-sports.m3u8
+#EXTINF:-1 tvg-id="HBO.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="United States",HBO (United States) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/hbo-united-states.m3u8
 #EXTINF:-1 tvg-id="HBTV.us@SD" tvg-logo="https://i.imgur.com/xADoSqE.png" group-title="United States",HBTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/hbtv.m3u8
 #EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us@SD" tvg-logo="https://i.imgur.com/bVbpgiD.png" group-title="United States",HCTV Educational Access Channel
@@ -2065,6 +2067,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/paramount-movie-channel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/paramount-network-united-states.m3u8
 #EXTINF:-1 tvg-id="ParamountPlusPicks.us@SD" tvg-logo="https://images.pluto.tv/channels/5ff8c708653d080007361b14/featuredImage.jpg" group-title="United States",Paramount+ Picks
 https://echo-tv.mehmetbahar196842.workers.dev/paramount-picks.m3u8
+#EXTINF:-1 tvg-id="ParamountPluswithShowtime.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png" group-title="United States",Paramount+ with Showtime (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/paramount-with-showtime.m3u8
 #EXTINF:-1 tvg-id="ParsTV.us@SD" tvg-logo="https://i.imgur.com/RQ5DzEE.png" group-title="United States",Pars TV
 https://echo-tv.mehmetbahar196842.workers.dev/pars-tv.m3u8
 #EXTINF:-1 tvg-id="PascoTV.us@SD" tvg-logo="https://i.imgur.com/CM91sME.png" group-title="United States",Pasco TV (480p)
@@ -2785,6 +2789,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/turismo-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tutv.m3u8
 #EXTINF:-1 tvg-id="TV4.us@SD" tvg-logo="https://i.imgur.com/CRvQ6sF.png" group-title="United States",TV4 (United States) (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv4-united-states.m3u8
+#EXTINF:-1 tvg-id="TVDaja.do@SD" tvg-logo="https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png" group-title="United States",TV Daja (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-daja.m3u8
 #EXTINF:-1 tvg-id="TVHispanic.us@SD" tvg-logo="https://i.imgur.com/eThe0io.png" group-title="United States",TV Hispanic [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tv-hispanic.m3u8
 #EXTINF:-1 tvg-id="TVLandDrama.us@SD" tvg-logo="https://i.imgur.com/y1rXIAS.png" group-title="United States",TV Land Drama

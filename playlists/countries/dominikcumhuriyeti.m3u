@@ -253,6 +253,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/manaclar-television.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/maniel-tv.m3u8
 #EXTINF:-1 tvg-id="MarkaTV.do@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3355-294x165-FFFFFF.jpg" group-title="Dominican Republic",Marka TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/marka-tv.m3u8
+#EXTINF:-1 tvg-id="MarlaVision.do@SD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg" group-title="Dominican Republic",Marla Vision (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/marla-vision.m3u8
 #EXTINF:-1 tvg-id="MegaCineTV.do@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg" group-title="Dominican Republic",Mega Cine TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mega-cine-tv.m3u8
 #EXTINF:-1 tvg-id="MegaVisionTV.do@SD" tvg-logo="https://i.imgur.com/u5ECnZd.png" group-title="Dominican Republic",MegaVision TV (480p)
@@ -317,6 +319,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/r-e-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/rdn.m3u8
 #EXTINF:-1 tvg-id="ReadyTVCanal6.do@SD" tvg-logo="https://i.imgur.com/ZONPQhR.png" group-title="Dominican Republic",Ready TV Canal 6 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/ready-tv-canal-6.m3u8
+#EXTINF:-1 tvg-id="RedSocialCodiTV.do@SD" tvg-logo="https://i.imgur.com/Yb4lhpG.png" group-title="Dominican Republic",Red Social Codi TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/red-social-codi-tv.m3u8
 #EXTINF:-1 tvg-id="ReporteroTV.do@HD" tvg-logo="https://dominicanchannels.com/wp-content/uploads/Reportero-100x75-1.png" group-title="Dominican Republic",Reportero TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/reportero-tv.m3u8
 #EXTINF:-1 tvg-id="RetrovisionTV.do@HD" tvg-logo="https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png" group-title="Dominican Republic",Retro vision TV (720p) [Not 24/7]
@@ -470,6 +474,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/tv-10-san-juan.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tv-canal-sur.m3u8
 #EXTINF:-1 tvg-id="TVCotuiCanal31.do@SD" tvg-logo="https://i.imgur.com/sMF7JDm.png" group-title="Dominican Republic",TV Cotui Canal 31 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tv-cotui-canal-31.m3u8
+#EXTINF:-1 tvg-id="TVDaja.do@SD" tvg-logo="https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png" group-title="Dominican Republic",TV Daja (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tv-daja.m3u8
 #EXTINF:-1 tvg-id="TVExitos.do@SD" tvg-logo="https://i.imgur.com/ahz7X7u.png" group-title="Dominican Republic",TV Exitos (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tv-exitos.m3u8
 #EXTINF:-1 tvg-id="TVHigueyDigital.do@SD" tvg-logo="https://i.imgur.com/ptQyOMi.png" group-title="Dominican Republic",TV Higuey Digital (720p) [Not 24/7]

@@ -39,6 +39,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/atv-turkiye.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/atv-alanya.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk@Turkiye" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Turkiye",BabyTV Turkiye [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/babytv-turkiye.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk@Turkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="Turkiye",BBC Earth Turkiye
+https://echo-tv.mehmetbahar196842.workers.dev/bbc-earth-turkiye.m3u8
 #EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Turkiye",BBC First Turkiye
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/bbc-first.m3u8
@@ -56,7 +58,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/bloomberg-ht.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/bric-ve-satranc-tv.m3u8
 #EXTINF:-1 tvg-id="BRTV.tr@SD" tvg-logo="https://i.imgur.com/U3qlEAp.png" group-title="Turkiye",BRTV (Turkiye) (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/brtv-turkiye.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Turkiye",Cartoon Network (Turkiye)
+#EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Turkiye",Cartoon Network (Turkiye) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-turkiye.m3u8
 #EXTINF:-1 tvg-id="CayTV.tr@SD" tvg-logo="https://i.imgur.com/ndupxwu.png" group-title="Turkiye",Cay TV (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cay-tv.m3u8

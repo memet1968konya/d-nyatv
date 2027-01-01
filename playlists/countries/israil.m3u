@@ -39,6 +39,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/channel-24-israel.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/comedy-channel.m3u8
 #EXTINF:-1 tvg-id="DailyDramaChannel.il@SD" tvg-logo="https://i.imgur.com/KwiMqHN.png" group-title="Israel",Daily Drama Channel
 https://echo-tv.mehmetbahar196842.workers.dev/daily-drama-channel.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.il@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/3840px-2022_Disney_Channel_logo.svg.png" group-title="Israel",Disney Channel (Israel)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-israel.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Israel",Disney Junior (Israel)
+https://echo-tv.mehmetbahar196842.workers.dev/disney-junior-israel.m3u8
 #EXTINF:-1 tvg-id="EconomyChannel.il@SD" tvg-logo="https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png" group-title="Israel",Economy Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/economy-channel.m3u8
 #EXTINF:-1 tvg-id="EretzNehederet.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png" group-title="Israel",Eretz Nehederet
@@ -113,6 +117,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/logi.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/makan-33.m3u8
 #EXTINF:-1 tvg-id="MusicIL.il@SD" tvg-logo="https://i.imgur.com/tTVOc31.png" group-title="Israel",Music IL (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/music-il.m3u8
+#EXTINF:-1 tvg-id="NickJr.il@SD" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Israel",Nick Jr. (Israel)
+https://echo-tv.mehmetbahar196842.workers.dev/nick-jr-israel.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.il@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Israel",Nickelodeon (Israel)
+https://echo-tv.mehmetbahar196842.workers.dev/nickelodeon-israel.m3u8
 #EXTINF:-1 tvg-id="Now14.il@SD" tvg-logo="https://i.imgur.com/Iq2Kb69.png" group-title="Israel",Now 14 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/now-14.m3u8
 #EXTINF:-1 tvg-id="One2.il@SD" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-title="Israel",One 2 (1080p)
@@ -136,6 +144,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/rtg-int.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/savri-maranan.m3u8
 #EXTINF:-1 tvg-id="ShelanuTV.il@SD" tvg-logo="https://i.imgur.com/UVz2Ojq.png" group-title="Israel",Shelanu.TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/shelanu-tv.m3u8
+#EXTINF:-1 tvg-id="TeenNick.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png" group-title="Israel",TeenNick
+https://echo-tv.mehmetbahar196842.workers.dev/teennick.m3u8
 #EXTINF:-1 tvg-id="TheIsraeliNetwork.il@SD" tvg-logo="https://i.imgur.com/wOsArb9.png" group-title="Israel",The Israeli Network (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/the-israeli-network.m3u8
 #EXTINF:-1 tvg-id="VacationChannel.il@SD" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" group-title="Israel",Vacation Channel

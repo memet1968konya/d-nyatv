@@ -412,6 +412,7 @@
  "8869094ee738544b3949": "https://cdn-dvr.ntv.ru/Balabol/index.m3u8",
  "8870c4489a9fdf2d0db2": "https://cdn.pishow.tv/ott/live/247/master.m3u8",
  "887b63e9a503ffae0078": "https://iptv.ixfo.com.ar:30443/live/sanpedrotv/playlist.m3u8",
+ "888add7787382154129d": "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8",
  "888ca55cc4339ac542d3": "http://23.237.104.106:8080/USA_VICETV/index.m3u8",
  "888f4d17eeeb90d4028b": "https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8",
  "889140eb84d350eddf73": "https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8",
@@ -721,7 +722,7 @@
  "8fd35d4a5364c867c136": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8",
  "8fd981545e360911c635": "https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8",
  "8fe73f36fd1c8df61553": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
- "8ff742f7b5b5be657990": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8",
+ "8ff742f7b5b5be657990": "http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
  "8ff9f8a37fdc9fe8606a": "https://jmp2.uk/plu-65e9781a2873090008b48d8a.m3u8",
  "8ffde95070864c0890d0": "https://cdn.pishow.tv/ott/live/35/master.m3u8"
 }

@@ -76,8 +76,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/karbala-documentary.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/kurd-channel.m3u8
 #EXTINF:-1 tvg-id="Kurdistan24.iq@SD" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="Iraq",Kurdistan 24 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/kurdistan-24.m3u8
-#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Iraq",Kurdistan TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/kurdistan-tv.m3u8
 #EXTINF:-1 tvg-id="Kurdsat.iq@SD" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="Iraq",Kurdsat (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/kurdsat.m3u8
 #EXTINF:-1 tvg-id="KurdsatNews.iq@SD" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="Iraq",Kurdsat News (1080p)
@@ -110,5 +108,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/shams-tv-iraq.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/utv-iraq.m3u8
 #EXTINF:-1 tvg-id="WaarTV.iq@SD" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="Iraq",Waar TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/waar-tv.m3u8
+#EXTINF:-1 tvg-id="Zagros24.iq@SD" tvg-logo="https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png" group-title="Iraq",Zagros 24 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/zagros-24.m3u8
 #EXTINF:-1 tvg-id="ZagrosTV.iq@SD" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="Iraq",Zagros TV (Iraq) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/zagros-tv-iraq.m3u8
