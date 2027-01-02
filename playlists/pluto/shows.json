@@ -481,13 +481,13 @@
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents",
-  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d677a5e87a4f48cdbd39c8c/poster.jpg?format=webp"
+  "url": "https://pluto.tv/gsa/shows/comedy-central-presents-de-ptv1/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5d6efb5c19e013cd1f6926f3/standard2_3_1773854281103.jpg?format=webp"
  },
  {
   "name": "Comedy Central Presents STANDUP 3000",
@@ -1080,11 +1080,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b217852ae73cc0560c330d7/poster.jpg?format=webp"
  },
  {
-  "name": "Ihr Auftrag, Pater Castell",
-  "url": "https://pluto.tv/gsa/shows/ihr-auftrag-pater-castell/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/683da1bca21058b98f92cd09/poster_1767656527864.jpg?format=webp"
- },
- {
   "name": "Imperien der Vergangenheit",
   "url": "https://pluto.tv/gsa/shows/empire-games-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a759e90f672c3d2df4f8ab3/poster_1786093201844.jpg?format=webp"
@@ -1123,6 +1118,11 @@
   "name": "Jane the Virgin (Original version)",
   "url": "https://pluto.tv/gsa/shows/jane-the-virgin-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6adf85e67a5624e68d6c7063/standard2_3_1793033702956.jpg?format=webp"
+ },
+ {
+  "name": "Julia – Wege zum Glück",
+  "url": "https://pluto.tv/gsa/shows/julia-wege-zum-gluck/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a211190a87694f9962c6b90/poster_1780553161764.jpg?format=webp"
  },
  {
   "name": "Karagül – Black Rose",
@@ -1375,11 +1375,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/64f981a4f439aa001301b5dc/standard2_3_1789458841370.jpg?format=webp"
  },
  {
-  "name": "Pimp my Ride",
-  "url": "https://pluto.tv/gsa/shows/pimp-my-ride-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5ce649f5268a0b08eedf94fa/standard2_3_1790722442626.jpg?format=webp"
- },
- {
   "name": "Polizeiruf 110",
   "url": "https://pluto.tv/gsa/shows/polizeiruf-110/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62c28ac587b6c600133acf2c/standard2_3_1790722091874.jpg?format=webp"
@@ -1393,11 +1388,6 @@
   "name": "Popeye: Die fortlaufenden Abenteuer",
   "url": "https://pluto.tv/gsa/shows/popeye-the-continuing-adventures-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6667f5f0fe060c00134efc3d/poster.jpg?format=webp"
- },
- {
-  "name": "Primetime",
-  "url": "https://pluto.tv/gsa/shows/primetime-ptv4/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/698321a6cd24a9501ef2b664/poster_1770201512216.jpg?format=webp"
  },
  {
   "name": "Profiling Paris",
@@ -1438,6 +1428,11 @@
   "name": "Rick Azas",
   "url": "https://pluto.tv/gsa/shows/rick-azas/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6a96d4c12d2178edd573a886/poster_1788269781226.jpg?format=webp"
+ },
+ {
+  "name": "Robocop – Die Serie",
+  "url": "https://pluto.tv/gsa/shows/robocop-the-series-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6617b3384da6e300139c0475/poster_1785881521733.jpg?format=webp"
  },
  {
   "name": "Rookie Blue",
@@ -1555,11 +1550,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5f6cbda5977f87001b7e4cad/standard2_3_1775116801108.jpg?format=webp"
  },
  {
-  "name": "Stadium Championship Series",
-  "url": "https://pluto.tv/gsa/shows/stadium-championship-series-ptv4/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6983464c2d86f87535f5f91a/poster_1770210893113.jpg?format=webp"
- },
- {
   "name": "Star Trek: Deep Space Nine",
   "url": "https://pluto.tv/gsa/shows/star-trek-deep-space-nine-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/65cf176892556900136d78ac/standard2_3_1773053280961.jpg?format=webp"
@@ -1670,11 +1660,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6528edc091ee7c001a9e8019/standard2_3_1787061961823.jpg?format=webp"
  },
  {
-  "name": "The Dresden Files",
-  "url": "https://pluto.tv/gsa/shows/the-dresden-files-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6182683d84bc46001a3a12fa/standard2_3_1790721726105.jpg?format=webp"
- },
- {
   "name": "The FBI Files",
   "url": "https://pluto.tv/gsa/shows/the-fbi-files-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/657ab3307295a60014ff39a2/standard2_3_1790722444815.jpg?format=webp"
@@ -1735,6 +1720,11 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b2a5b0024194aa6a570d640/poster_1797937969711.jpg?format=webp"
  },
  {
+  "name": "Tiere vor der Kamera",
+  "url": "https://pluto.tv/gsa/shows/tiere-vor-der-kamera-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6245a640a1dc45001336499b/poster_1767642466835.jpg?format=webp"
+ },
+ {
   "name": "Tiere, die Geschichte schrieben",
   "url": "https://pluto.tv/gsa/shows/animals-that-changed-history-de/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/615ef05b59682f001a6753b3/poster_1767636362466.jpg?format=webp"
@@ -1755,14 +1745,9 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6811ec349f0436e1abb90f72/poster_1746005045210.jpg?format=webp"
  },
  {
-  "name": "Total Wipeout UK",
-  "url": "https://pluto.tv/gsa/shows/total-wipeout-uk-ptv2/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf64/standard2_3_1797615022206.jpg?format=webp"
- },
- {
-  "name": "Trio mit vier Fäusten",
-  "url": "https://pluto.tv/gsa/shows/riptide-ptv1/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/66b3282e8dfe2a00133226eb/poster_1767661935476.jpg?format=webp"
+  "name": "Trackmasters",
+  "url": "https://pluto.tv/gsa/shows/trackmasters-de/",
+  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/60ace57267fa53001308ffec/poster.jpg?format=webp"
  },
  {
   "name": "True Life Crime",
@@ -1835,11 +1820,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/6b16d0f8fe67523d97c968ee/standard2_3_1796657401708.jpg?format=webp"
  },
  {
-  "name": "Wipeout Canada",
-  "url": "https://pluto.tv/gsa/shows/wipeout-canada-ptv2/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b585f623f77ef4cad2daf66/poster_1784613016851.jpg?format=webp"
- },
- {
   "name": "Women Behind Bars",
   "url": "https://pluto.tv/gsa/shows/women-behind-bars-1-ptv1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b574df31b5b82067e262599/poster.jpg?format=webp"
@@ -1863,11 +1843,6 @@
   "name": "Wüsten im Vormarsch",
   "url": "https://pluto.tv/gsa/shows/wusten-im-vormarsch-1/",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/5b51bfdf5bffd6cc0d6a4a13/poster.jpg?format=webp"
- },
- {
-  "name": "Yu-Gi-Oh!",
-  "url": "https://pluto.tv/gsa/shows/yu-gi-oh-de/",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w300-q80/pplcrn/ptvm/series/62304e58d0f36a0013dc7179/standard2_3_1775118601081.jpg?format=webp"
  },
  {
   "name": "Yu-Gi-Oh! ARC-V",

@@ -174,12 +174,6 @@
   "play": "/pluto-68aec817c9b5923e05e43bc5.m3u8"
  },
  {
-  "name": "Die Addams Family",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6a7066a121d112e4a8635f36/solidLogoPNG_1787660991761.png?format=webp&trim=true",
-  "url": "https://pluto.tv/gsa/watch/live-tv/32294/",
-  "play": "/pluto-6a7066a121d112e4a8635f36.m3u8"
- },
- {
   "name": "Die fliegenden Ärzte",
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/688734b9035d6ef9c34aac16/solidLogoPNG_1758284320479.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/29104/",
@@ -546,15 +540,9 @@
   "play": "/pluto-tv-haialarm.m3u8"
  },
  {
-  "name": "Pluto TV Horror",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/62f4f4b88157cf00075c22db/solidLogoPNG.png?format=webp&trim=true",
-  "url": "https://pluto.tv/gsa/watch/live-tv/29658/",
-  "play": "/pluto-62f4f4b88157cf00075c22db.m3u8"
- },
- {
   "name": "Pluto TV Horror-Serien",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/67ff7d9c7fc25e0e72451bc9/solidLogoPNG_1749796238419.png?format=webp&trim=true",
-  "url": "https://pluto.tv/gsa/watch/live-tv/30630/",
+  "logo": "https://images.pluto.tv/channels/67ff7d9c7fc25e0e72451bc9/colorLogoPNG_1749796239058.png",
+  "url": "https://pluto.tv/gsa/live-tv/67ff7d9c7fc25e0e72451bc9",
   "play": "/pluto-tv-horror-serien.m3u8"
  },
  {
@@ -592,12 +580,6 @@
   "logo": "https://images.pluto.tv/channels/5be1c3f9851dd5632e2c91b2/colorLogoPNG.png",
   "url": "https://pluto.tv/gsa/live-tv/5be1c3f9851dd5632e2c91b2",
   "play": "/pluto-tv-nature.m3u8"
- },
- {
-  "name": "Pluto TV Paranormal",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5f98487036af340008da1e37/solidLogoPNG.png?format=webp&trim=true",
-  "url": "https://pluto.tv/gsa/watch/live-tv/30052/",
-  "play": "/pluto-5f98487036af340008da1e37.m3u8"
  },
  {
   "name": "Pluto TV Polizeiserien",
@@ -874,12 +856,6 @@
   "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5ad9b7aae738977e2c312132/solidLogoPNG.png?format=webp&trim=true",
   "url": "https://pluto.tv/gsa/watch/live-tv/18928/",
   "play": "/pluto-5ad9b7aae738977e2c312132.m3u8"
- },
- {
-  "name": "X-Factor: Das Unfassbare",
-  "logo": "https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/642d7e029189ce0008958af5/solidLogoPNG.png?format=webp&trim=true",
-  "url": "https://pluto.tv/gsa/watch/live-tv/30118/",
-  "play": "/pluto-642d7e029189ce0008958af5.m3u8"
  },
  {
   "name": "Yu-Gi-Oh!",
