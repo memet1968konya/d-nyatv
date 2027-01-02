@@ -35,12 +35,16 @@ https://echo-tv.mehmetbahar196842.workers.dev/mbc-masr-drama.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mekameleen-tv.m3u8
 #EXTINF:-1 tvg-id="MixHollywood.eg@SD" tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="Egypt",Mix Hollywood (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mix-hollywood.m3u8
+#EXTINF:-1 tvg-id="NileCinema.eg@SD" tvg-logo="https://i.imgur.com/SCpizej.png" group-title="Egypt",Nile Cinema (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/nile-cinema.m3u8
 #EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-logo="https://i.imgur.com/FasJFMM.png" http-referrer="https://entv.dz/" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36" group-title="Egypt",Nile Drama (576p)
 #EXTVLCOPT:http-referrer=https://entv.dz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/nile-drama.m3u8
 #EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Egypt",NogoumFMTV (672p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/nogoumfmtv.m3u8
+#EXTINF:-1 tvg-id="PNCFood.eg@SD" tvg-logo="https://i.imgur.com/mN5wZlP.png" group-title="Egypt",PNC Food (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/pnc-food.m3u8
 #EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg@SD" tvg-logo="https://i.imgur.com/dGlKoLW.png" http-referrer="https://rotana.net/" group-title="Egypt",Rotana Cinema Egypt (1080p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://echo-tv.mehmetbahar196842.workers.dev/rotana-cinema-egypt.m3u8

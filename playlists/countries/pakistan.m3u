@@ -64,16 +64,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/filmax.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/geo-news.m3u8
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@English" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV
 https://echo-tv.mehmetbahar196842.workers.dev/god-stands-kids-club-tv.m3u8
-#EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@Arabic" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Arabic
-https://echo-tv.mehmetbahar196842.workers.dev/god-stands-kids-club-tv-arabic.m3u8
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@Chinese" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Chinese
 https://echo-tv.mehmetbahar196842.workers.dev/god-stands-kids-club-tv-chinese.m3u8
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@Urdu" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Pakistan",God Stands Kids Club TV Urdu
 https://echo-tv.mehmetbahar196842.workers.dev/god-stands-kids-club-tv-urdu.m3u8
 #EXTINF:-1 tvg-id="GodStandsTV.pk@Main" tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV
 https://echo-tv.mehmetbahar196842.workers.dev/god-stands-tv.m3u8
-#EXTINF:-1 tvg-id="GodStandsTV.pk@Arabic" tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Arabic
-https://echo-tv.mehmetbahar196842.workers.dev/god-stands-tv-arabic.m3u8
 #EXTINF:-1 tvg-id="GodStandsTV.pk@Chinese" tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV Chinese
 https://echo-tv.mehmetbahar196842.workers.dev/god-stands-tv-chinese.m3u8
 #EXTINF:-1 tvg-id="GodStandsTV.pk@English" tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="Pakistan",God Stands TV English

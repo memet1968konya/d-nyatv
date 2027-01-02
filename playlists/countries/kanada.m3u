@@ -228,8 +228,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/love-nature.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/love-nature-4k.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Canada",Love Nature HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/love-nature-hd.m3u8
-#EXTINF:-1 tvg-id="M6International.fr@SD" tvg-logo="https://i.imgur.com/67KIo8a.png" group-title="Canada",M6 International
-https://echo-tv.mehmetbahar196842.workers.dev/m6-international.m3u8
 #EXTINF:-1 tvg-id="MaawjTV.af@SD" tvg-logo="https://maawj.tv/wp-content/uploads/2025/03/favicon.png" group-title="Canada",Maawj TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/maawj-tv.m3u8
 #EXTINF:-1 tvg-id="Matlock.us@CA" tvg-logo="https://images.pluto.tv/channels/63da365f60bc8f0008a50f44/colorLogoPNG.png" group-title="Canada",Matlock CA
@@ -306,8 +304,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/pbc-tapesh-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pbs-travel.m3u8
 #EXTINF:-1 tvg-id="PerryMason.us@CA" tvg-logo="https://images.pluto.tv/channels/63e20bd160bc8f0008b4c949/colorLogoPNG.png" group-title="Canada",Perry Mason CA
 https://echo-tv.mehmetbahar196842.workers.dev/perry-mason-ca.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusCanada.ca@SD" tvg-logo="https://i.imgur.com/xmwKS1g.png" group-title="Canada",Planete+ Canada
-https://echo-tv.mehmetbahar196842.workers.dev/planete-canada.m3u8
 #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us@CA" tvg-logo="https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoPNG.png" group-title="Canada",Pluto Classic Movie Westerns
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-classic-movie-westerns.m3u8
 #EXTINF:-1 tvg-id="PlutoTVActionMovies.us@CA" tvg-logo="https://images.pluto.tv/channels/62ea3c2e4823db00072788ed/colorLogoPNG.png" group-title="Canada",Pluto TV Action Movies

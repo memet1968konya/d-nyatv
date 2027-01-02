@@ -7,8 +7,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/amou-yazid-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cna-algeria.m3u8
 #EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="Algeria",El-Heddaf TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/el-heddaf-tv.m3u8
-#EXTINF:-1 tvg-id="ElwataniaTV.dz@SD" tvg-logo="https://i.imgur.com/NKR8WFq.png" group-title="Algeria",Elwatania TV (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/elwatania-tv.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Algeria",Imam Hussein TV2 Arabic (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/imam-hussein-tv2-arabic.m3u8
 #EXTINF:-1 tvg-id="QudsunaTV.ps@HD" tvg-logo="https://i.imgur.com/rzRs0ed.png" group-title="Algeria",Qudsuna TV (1080i)

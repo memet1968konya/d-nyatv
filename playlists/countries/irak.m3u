@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ABNsat.iq@SD" tvg-logo="https://i.imgur.com/WhPlJzh.jpeg" group-title="Iraq",ABNsat (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/abnsat.m3u8
-#EXTINF:-1 tvg-id="AfaqTV.iq@SD" tvg-logo="https://i.imgur.com/t7CaTu3.png" group-title="Iraq",Afaq TV
-https://echo-tv.mehmetbahar196842.workers.dev/afaq-tv.m3u8
 #EXTINF:-1 tvg-id="AfarinBaxcha.iq@SD" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="Iraq",Afarin Baxcha (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/afarin-baxcha.m3u8
 #EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png" group-title="Iraq",Afarin TV (720p) [Not 24/7]
@@ -94,8 +92,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/marjaeyat-tv-persian.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mbc-iraq.m3u8
 #EXTINF:-1 tvg-id="Mixkurdy.iq@HD" tvg-logo="https://i.imgur.com/WHeH5i7.png" group-title="Iraq",Mixkurdy (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mixkurdy.m3u8
-#EXTINF:-1 tvg-id="NRTSport.iq@HD" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="Iraq",NRT Sport
-https://echo-tv.mehmetbahar196842.workers.dev/nrt-sport.m3u8
 #EXTINF:-1 tvg-id="NRTTV.iq@SD" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="Iraq",NRT TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/nrt-tv.m3u8
 #EXTINF:-1 tvg-id="PayamTV.iq@SD" tvg-logo="https://i.imgur.com/qySEibb.png" group-title="Iraq",Payam TV (1080p)

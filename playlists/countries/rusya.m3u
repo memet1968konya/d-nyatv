@@ -420,8 +420,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/nano-hd.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/nasha-tema.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-logo="https://i.imgur.com/IOxIsPj.png" group-title="Russia",Nashe Novoe Kino (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/nashe-novoe-kino.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Russia",National Geographic (Russia) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-russia.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.ru@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Russia",National Geographic Wild (Russia) HD
 https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-wild-russia-hd.m3u8
 #EXTINF:-1 tvg-id="Nauka.ru@SD" tvg-logo="https://i.imgur.com/ZZxzueO.png" group-title="Russia",Nauka (1080p)

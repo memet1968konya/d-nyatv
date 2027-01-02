@@ -277,8 +277,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/milan-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/minformo-tv.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk@IT" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Italy",Mr Bean Animated IT (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mr-bean-animated-it.m3u8
-#EXTINF:-1 tvg-id="MTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Italy",MTV (Italy)
-https://echo-tv.mehmetbahar196842.workers.dev/mtv-italy.m3u8
 #EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="Italy",Nautical Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/nautical-channel.m3u8
 #EXTINF:-1 tvg-id="NickJr.it@SD" tvg-logo="https://i.imgur.com/6p3eFgf.png" group-title="Italy",Nick Jr. (Italy) (720p)
@@ -375,7 +373,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-viaggi.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pluto-tv-western-it.m3u8
 #EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" group-title="Italy",Prima Free (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/prima-free.m3u8
-#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-logo="https://i.imgur.com/HE9c8Sk.png" group-title="Italy",Prima TV (Italy) (720p)
+#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-logo="https://i.imgur.com/HE9c8Sk.png" group-title="Italy",Prima TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/prima-tv-italy.m3u8
 #EXTINF:-1 tvg-id="PrimAntennaTV.it@SD" tvg-logo="https://i.imgur.com/4Bx2321.png" group-title="Italy",PrimAntenna TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/primantenna-tv.m3u8

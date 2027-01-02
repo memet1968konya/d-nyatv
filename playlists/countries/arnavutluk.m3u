@@ -9,8 +9,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/alpo-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/cna-albania.m3u8
 #EXTINF:-1 tvg-id="Cufo.al@SD" tvg-logo="https://i.imgur.com/GbBHtwD.png" group-title="Albania",Cufo
 https://echo-tv.mehmetbahar196842.workers.dev/cufo.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Albania",Disney Channel EMEA (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-emea.m3u8
 #EXTINF:-1 tvg-id="FieriTv.al@HD" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png" group-title="Albania",Fieri Tv (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/fieri-tv.m3u8
 #EXTINF:-1 tvg-id="News24.al@SD" tvg-logo="https://i.imgur.com/eG33jue.png" group-title="Albania",News 24 (Albania) (392p)

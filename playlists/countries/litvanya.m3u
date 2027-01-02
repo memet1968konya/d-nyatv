@@ -12,18 +12,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/info-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/kidzone-max-sd.m3u8
 #EXTINF:-1 tvg-id="LietuvosRytasTV.lt@SD" tvg-logo="https://i.imgur.com/5wpxVI0.png" group-title="Lithuania",Lietuvos Rytas TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/lietuvos-rytas-tv.m3u8
-#EXTINF:-1 tvg-id="LRTKlasika.lt@SD" tvg-logo="https://i.imgur.com/Fa8Vhu0.png" group-title="Lithuania",LRT Klasika (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/lrt-klasika.m3u8
 #EXTINF:-1 tvg-id="LRTLituanica.lt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/LRT_Lituanica_Logo_2022.svg/960px-LRT_Lituanica_Logo_2022.svg.png" group-title="Lithuania",LRT Lituanica (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/lrt-lituanica.m3u8
-#EXTINF:-1 tvg-id="LRTOpus.lt@SD" tvg-logo="https://i.imgur.com/oLuZTMH.png" group-title="Lithuania",LRT Opus (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/lrt-opus.m3u8
-#EXTINF:-1 tvg-id="LRTPlius.lt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png" group-title="Lithuania",LRT Plius (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/lrt-plius.m3u8
-#EXTINF:-1 tvg-id="LRTRadijas.lt@SD" tvg-logo="https://i.imgur.com/gYoaqju.png" group-title="Lithuania",LRT Radijas (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/lrt-radijas.m3u8
-#EXTINF:-1 tvg-id="LRTTV.lt@SD" tvg-logo="https://i.imgur.com/FL2ZuGC.png" group-title="Lithuania",LRT TV (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/lrt-tv.m3u8
 #EXTINF:-1 tvg-id="M1.lt@SD" tvg-logo="https://i.ibb.co/gb4NmNHT/M1-2025.png" group-title="Lithuania",M-1 (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/m-1.m3u8
 #EXTINF:-1 tvg-id="OTV.ee@SD" tvg-logo="https://web02.antik.sk/assets/img/channels/5c4e6aadc3255df82fedf3221570cdb5.svg" group-title="Lithuania",OTV (Estonia)

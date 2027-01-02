@@ -63,6 +63,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/90s-kids-tv-2.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/90s-throwback.m3u8
 #EXTINF:-1 tvg-id="AasthaInternational.in@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png" group-title="United States",Aastha International (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/aastha-international.m3u8
+#EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/abc.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KAAL" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KAAL (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/abc-kaal.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KATC" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="United States",ABC KATC (1080p)
@@ -573,7 +575,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/capital-city-connection-montgomery
 https://echo-tv.mehmetbahar196842.workers.dev/car-chase.m3u8
 #EXTINF:-1 tvg-id="CarsTV.us@SD" tvg-logo="https://i.imgur.com/JLSHiTp.png" group-title="United States",Cars.TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/cars-tv.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="United States",Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]
+#EXTINF:-1 tvg-id="CartoonNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="United States",Cartoon Network (United States)
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-united-states-not-24-7-geo-blocked.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="United States",Cartoon Network (United States) West (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/cartoon-network-united-states-west.m3u8
@@ -971,7 +973,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/discovery-channel-united-states.m3
 https://echo-tv.mehmetbahar196842.workers.dev/discovery-science-united-states.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png" group-title="United States",Discovery Turbo (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/discovery-turbo-united-states.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="United States",Disney Channel (United States) (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="United States",Disney Channel (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-united-states.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="United States",Disney Junior (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/disney-junior-united-states.m3u8
@@ -1005,7 +1007,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/duck-hunting-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/dungeon-tv.m3u8
 #EXTINF:-1 tvg-id="Dynasty.us@SD" tvg-logo="https://images.pluto.tv/channels/62e919ca865c590007ecd0bd/colorLogoPNG.png" group-title="United States",Dynasty
 https://echo-tv.mehmetbahar196842.workers.dev/dynasty.m3u8
-#EXTINF:-1 tvg-id="E.us@East" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="United States",E! (United States) East (1080p)
+#EXTINF:-1 tvg-id="E.us@East" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="United States",E! East (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/e-east.m3u8
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" group-title="United States",Ebony TV by Lionsgate (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/ebony-tv-by-lionsgate.m3u8
@@ -1037,9 +1039,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/esne-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/espn-2.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="United States",ESPN 2 HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/espn-2-hd.m3u8
-#EXTINF:-1 tvg-id="ESPN.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="United States",ESPN (United States) (1080p)
+#EXTINF:-1 tvg-id="ESPN.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="United States",ESPN (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/espn-united-states.m3u8
-#EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="United States",ESPN (United States) HD (720p)
+#EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="United States",ESPN HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/espn-united-states-hd.m3u8
 #EXTINF:-1 tvg-id="ESPNDeportes.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png" group-title="United States",ESPN Deportes (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/espn-deportes.m3u8
@@ -1609,8 +1611,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/living-faith-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/llbn-his-light.m3u8
 #EXTINF:-1 tvg-id="LLBNHisWord.us@SD" tvg-logo="https://i.imgur.com/GbyHlS2.png" group-title="United States",LLBN His Word (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/llbn-his-word.m3u8
-#EXTINF:-1 tvg-id="LLBNTVArabic.us@SD" tvg-logo="https://i.imgur.com/fbrQpC4.png" group-title="United States",LLBN TV Arabic (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/llbn-tv-arabic.m3u8
 #EXTINF:-1 tvg-id="LLBNTVChinese.us@SD" tvg-logo="https://i.imgur.com/C0jUDMn.png" group-title="United States",LLBN TV Chinese (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/llbn-tv-chinese.m3u8
 #EXTINF:-1 tvg-id="LLBNTVKorean.us@SD" tvg-logo="https://i.imgur.com/WsOfy19.png" group-title="United States",LLBN TV Korean (480p)
@@ -1805,12 +1805,16 @@ https://echo-tv.mehmetbahar196842.workers.dev/mtc.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-united-states.m3u8
 #EXTINF:-1 tvg-id="MTVBiggestPop.us@US" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="United States",MTV Biggest Pop (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-biggest-pop.m3u8
+#EXTINF:-1 tvg-id="MTVClassic.us@East" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="United States",MTV Classic (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-classic.m3u8
 #EXTINF:-1 tvg-id="MTVenEspanol.us@SD" tvg-logo="https://i.imgur.com/vQWWfyW.png" group-title="United States",MTV en Espanol
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-en-espanol.m3u8
 #EXTINF:-1 tvg-id="MTVFlowLatino.us@SD" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" group-title="United States",MTV Flow Latino (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-flow-latino.m3u8
 #EXTINF:-1 tvg-id="MTVLive.us@SD" tvg-logo="https://i.imgur.com/3UByLqb.png" group-title="United States",MTV Live (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-live.m3u8
+#EXTINF:-1 tvg-id="MTVLive.us@HD" tvg-logo="https://i.imgur.com/3UByLqb.png" group-title="United States",MTV Live HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/mtv-live-hd.m3u8
 #EXTINF:-1 tvg-id="MTVPlutoTV.us@US" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="United States",MTV Pluto TV
 https://echo-tv.mehmetbahar196842.workers.dev/mtv-pluto-tv.m3u8
 #EXTINF:-1 tvg-id="MTVSpankinNew.us@US" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" group-title="United States",MTV Spankin' New (1080p)
@@ -2257,6 +2261,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/pocono-television-network.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/pokergo.m3u8
 #EXTINF:-1 tvg-id="PomonaInternetStreamingChannel.us@SD" tvg-logo="https://i.imgur.com/80gaUbq.png" group-title="United States",Pomona Internet Streaming Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/pomona-internet-streaming-channel.m3u8
+#EXTINF:-1 tvg-id="Pop.us@East" tvg-logo="https://i.imgur.com/XySNnh0.png" group-title="United States",Pop (United States)
+https://echo-tv.mehmetbahar196842.workers.dev/pop-united-states.m3u8
 #EXTINF:-1 tvg-id="PopularScience.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png" group-title="United States",Popular Science (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/popular-science.m3u8
 #EXTINF:-1 tvg-id="Portlandia.us@SD" tvg-logo="https://i.imgur.com/I4KDvu9.png" group-title="United States",Portlandia (1080p)
@@ -2745,6 +2751,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/tmz.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/tnt-united-states.m3u8
 #EXTINF:-1 tvg-id="TNT.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="United States",TNT (United States) West (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tnt-united-states-west.m3u8
+#EXTINF:-1 tvg-id="TNTSports4.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true" group-title="United States",TNT Sports 4
+https://echo-tv.mehmetbahar196842.workers.dev/tnt-sports-4.m3u8
 #EXTINF:-1 tvg-id="TODAYAllDay.us@SD" tvg-logo="https://i.imgur.com/LhbQ8Mr.png" group-title="United States",TODAY All Day (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/today-all-day.m3u8
 #EXTINF:-1 tvg-id="TomAndJerry.do@HD" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="United States",Tom And Jerry (720p) [Not 24/7]

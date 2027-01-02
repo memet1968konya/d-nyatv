@@ -78,6 +78,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/cnn-turk.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/deniz-postasi-tv.m3u8
 #EXTINF:-1 tvg-id="DHA.tr@SD" tvg-logo="https://i.imgur.com/VZhag2x.png" group-title="Turkiye",DHA (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/dha.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Turkiye",Discovery Channel (Turkiye)
+https://echo-tv.mehmetbahar196842.workers.dev/discovery-channel-turkiye.m3u8
 #EXTINF:-1 tvg-id="DisneyJr.tr@SD" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" group-title="Turkiye",Disney Jr. (Turkiye) (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/disney-jr-turkiye.m3u8
 #EXTINF:-1 tvg-id="DiyanetTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="Turkiye",Diyanet TV (1080p)
@@ -206,6 +208,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/minika-go.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/moj-tv.m3u8
 #EXTINF:-1 tvg-id="MTurkTV.tr@SD" tvg-logo="https://i.imgur.com/xj1gvrq.png" group-title="Turkiye",MTurk TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/mturk-tv.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Turkiye",National Geographic (Turkiye)
+https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-turkiye.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Turkiye",National Geographic Wild (Turkiye)
+https://echo-tv.mehmetbahar196842.workers.dev/national-geographic-wild-turkiye.m3u8
 #EXTINF:-1 tvg-id="NOW.tr@SD" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Turkiye",NOW (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/now.m3u8
 #EXTINF:-1 tvg-id="NTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Turkiye",NTV (Turkiye) (1080p)

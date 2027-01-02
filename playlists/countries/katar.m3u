@@ -7,8 +7,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/al-maaref-tv.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/al-rayyan-old-tv.m3u8
 #EXTINF:-1 tvg-id="AlRayyanTV.qa@SD" tvg-logo="https://i.imgur.com/Ts3RjTV.png" group-title="Qatar",Al Rayyan TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/al-rayyan-tv.m3u8
-#EXTINF:-1 tvg-id="beINSportsEnglish2.qa@SD" tvg-logo="https://i.imgur.com/dWNbCyx.png" group-title="Qatar",beIN Sports English 2
-https://echo-tv.mehmetbahar196842.workers.dev/bein-sports-english-2.m3u8
 #EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Qatar",BTL TV (Netherlands) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/btl-tv-netherlands.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV2Arabic.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Qatar",Imam Hussein TV2 Arabic (1080p)

@@ -9,8 +9,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/ant1-cyprus.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/brt-1.m3u8
 #EXTINF:-1 tvg-id="CityChannel.cy@SD" tvg-logo="https://i.imgur.com/oo2fxta.png" group-title="Cyprus",City Channel (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/city-channel.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Cyprus",Disney Channel EMEA (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/disney-channel-emea.m3u8
 #EXTINF:-1 tvg-id="ERTCosmosCyprus.cy@HD" tvg-logo="https://www.ert.gr/wp-content/uploads/2026/05/ert-cosmos-cyprus.svg" group-title="Cyprus",ERT Cosmos Cyprus (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/ert-cosmos-cyprus.m3u8
 #EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Cyprus",FX (Turkiye) [Geo-blocked]
@@ -35,7 +33,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/sat-7-kids.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/sat-7-pars.m3u8
 #EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-logo="https://i.imgur.com/cKQIK4i.png" group-title="Cyprus",Sat 7 Turk (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/sat-7-turk.m3u8
-#EXTINF:-1 tvg-id="SigmaTV.cy@SD" tvg-logo="https://i.imgur.com/DXKx102.png" group-title="Cyprus",Sigma TV (576p) [Not 24/7]
+#EXTINF:-1 tvg-id="SigmaTV.cy@SD" tvg-logo="https://i.imgur.com/DXKx102.png" group-title="Cyprus",Sigma TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/sigma-tv.m3u8
 #EXTINF:-1 tvg-id="VouliTV.cy@SD" tvg-logo="https://i.ibb.co/tzQ3jCR/cropped-VOULI-TV-LOGO-HIGH-RESOLUTION-BLUE.png" group-title="Cyprus",Vouli TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/vouli-tv.m3u8

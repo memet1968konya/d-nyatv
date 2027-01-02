@@ -116,7 +116,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/investigation-discovery-czech-repu
 https://echo-tv.mehmetbahar196842.workers.dev/jc1.m3u8
 #EXTINF:-1 tvg-id="Jihoceskatelevize.cz@SD" tvg-logo="https://i.imgur.com/Hi8hZzl.png" group-title="Czech Republic",Jihoceska televize (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/jihoceska-televize.m3u8
-#EXTINF:-1 tvg-id="JimJam.hu@Czechia" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Czech Republic",JimJam (Hungary) Czechia
+#EXTINF:-1 tvg-id="JimJam.hu@Czechia" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Czech Republic",JimJam Czechia
 https://echo-tv.mehmetbahar196842.workers.dev/jimjam-czechia.m3u8
 #EXTINF:-1 tvg-id="KinoBarrandov.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kino_Barrandov_logo.png/960px-Kino_Barrandov_logo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Czech Republic",Kino Barrandov
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -257,7 +257,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/viasat-nature-czech-republic.m3u8
 https://echo-tv.mehmetbahar196842.workers.dev/viasat-true-crime-czechia.m3u8
 #EXTINF:-1 tvg-id="VychodoceskaTV.cz@SD" tvg-logo="https://i.imgur.com/4Wwptd3.png" group-title="Czech Republic",Vychodoceska TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/vychodoceska-tv.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" group-title="Czech Republic",Warner TV (Czech Republic)
-https://echo-tv.mehmetbahar196842.workers.dev/warner-tv-czech-republic.m3u8
 #EXTINF:-1 tvg-id="YachtingTV.cz@SD" tvg-logo="https://i.imgur.com/YxO60B1.png" group-title="Czech Republic",Yachting TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/yachting-tv.m3u8
